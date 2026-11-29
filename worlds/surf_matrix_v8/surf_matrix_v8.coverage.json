@@ -7,20 +7,16 @@
   "looked_up": 27,
   "drawn": 27,
   "by_tier": {
-   "addon": 11,
-   "default": 16
+   "addon": 16,
+   "default": 11
   },
   "free_by_tier": {
-   "addon": 19,
-   "default": 8
+   "addon": 20,
+   "default": 7
   },
   "nearest_photo": [
-   "cs_assault/assault_skybox_building02",
    "cs_havana/curb04",
-   "cs_italy/boxsides_t01",
    "custommaterials/matrixcode",
-   "dev/valuesand10",
-   "metal/citadel_metalwall063a",
    "models/props/de_nuke/light_red1_glass",
    "models/props_combine/citadel_cable"
   ]
@@ -99,23 +95,20 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 2,
-   "input_unimplemented": 2,
+   "input_unimplemented": 1,
    "parent_dangling": 5,
    "target_dangling": 2,
    "volume_follows": 5
   },
   "severity": {
-   "class_unsupported": "unsupported",
    "input_unimplemented": "unsupported",
    "parent_dangling": "source",
    "target_dangling": "source",
    "volume_follows": "handled"
   },
   "classes": {
-   "approximated": 2,
    "ignored": 1,
-   "implemented": 48
+   "implemented": 50
   }
  },
  "lists": {
@@ -145,7 +138,6 @@
    "func_button.OnPressed->Sign"
   ],
   "inputs_unimplemented": [
-   "env_entity_maker.ForceSpawn",
    "func_monitor.SetCamera"
   ],
   "surfaces_opaque": [
@@ -153,9 +145,6 @@
    "models/props_combine/citadel_cable"
   ],
   "gameplay_lost": [
-   "class_unsupported:env_entity_maker (approximated)",
-   "class_unsupported:env_fire (approximated)",
-   "input_unimplemented:env_entity_maker.ForceSpawn",
    "input_unimplemented:func_monitor.SetCamera"
   ]
  },
@@ -167,8 +156,13 @@
   "classes_unmapped": 0,
   "keys_unmapped": 15,
   "links_unresolved": 1,
-  "inputs_unimplemented": 2,
+  "inputs_unimplemented": 1,
   "surfaces_opaque": 2,
-  "gameplay_lost": 4
+  "gameplay_lost": 1
+ },
+ "prop_fit": {
+  "rescaled": 30,
+  "fits": 24,
+  "unmeasured": 102
  }
 }

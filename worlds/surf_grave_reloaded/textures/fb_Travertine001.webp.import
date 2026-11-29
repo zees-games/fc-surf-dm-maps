@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://brebf8hpg5x4b"
-path="res://.godot/imported/fb_Travertine001.webp-8d7c2df61e19fa09dd60eb9874315646.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds/surf_grave_reloaded/textures/fb_Travertine001.webp"
-dest_files=["res://.godot/imported/fb_Travertine001.webp-8d7c2df61e19fa09dd60eb9874315646.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

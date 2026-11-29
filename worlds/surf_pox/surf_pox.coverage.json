@@ -7,16 +7,15 @@
   "looked_up": 11,
   "drawn": 11,
   "by_tier": {
-   "addon": 1,
-   "default": 10
+   "addon": 3,
+   "default": 8
   },
   "free_by_tier": {
-   "addon": 6,
-   "default": 5
+   "addon": 7,
+   "default": 4
   },
   "nearest_photo": [
    "customs/hellblau_neon",
-   "customs/metal_002",
    "customs/texblau",
    "customs/texweiss_1",
    "customs/weiss_neon"
@@ -78,17 +77,16 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 8,
-   "input_unimplemented": 4
+   "class_unsupported": 5,
+   "input_unimplemented": 2
   },
   "severity": {
    "class_unsupported": "unsupported",
    "input_unimplemented": "unsupported"
   },
   "classes": {
-   "approximated": 8,
-   "ignored": 2,
-   "implemented": 23
+   "approximated": 5,
+   "implemented": 28
   }
  },
  "lists": {
@@ -113,23 +111,16 @@
   ],
   "links_unresolved": [],
   "inputs_unimplemented": [
-   "game_player_equip.Use",
-   "player_weaponstrip.Strip",
    "point_spotlight.LightOff",
    "point_spotlight.LightOn"
   ],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unsupported:env_entity_maker (ignored)",
-   "class_unsupported:player_weaponstrip (approximated)",
-   "class_unsupported:point_viewcontrol (ignored)",
    "class_unsupported:weapon_ak47 (approximated)",
    "class_unsupported:weapon_deagle (approximated)",
    "class_unsupported:weapon_hegrenade (approximated)",
    "class_unsupported:weapon_m4a1 (approximated)",
    "class_unsupported:weapon_mp5navy (approximated)",
-   "input_unimplemented:game_player_equip.Use",
-   "input_unimplemented:player_weaponstrip.Strip",
    "input_unimplemented:point_spotlight.LightOff",
    "input_unimplemented:point_spotlight.LightOn"
   ]
@@ -142,8 +133,14 @@
   "classes_unmapped": 0,
   "keys_unmapped": 10,
   "links_unresolved": 0,
-  "inputs_unimplemented": 4,
+  "inputs_unimplemented": 2,
   "surfaces_opaque": 0,
-  "gameplay_lost": 12
+  "gameplay_lost": 7
+ },
+ "prop_fit": {
+  "unmeasured": 12,
+  "rescaled": 2,
+  "boxed": 1,
+  "fits": 16
  }
 }

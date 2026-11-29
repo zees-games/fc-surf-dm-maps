@@ -5,28 +5,21 @@
  "sha256": "6256bd99085f6a1c2b705f8a8f13b6e098ae384413546a0720c5ca9ccf5b4f69",
  "textures": {
   "looked_up": 79,
-  "drawn": 67,
+  "drawn": 80,
   "by_tier": {
-   "addon": 53,
-   "default": 26
+   "addon": 72,
+   "default": 7
   },
   "free_by_tier": {
-   "addon": 64,
-   "default": 3
+   "addon": 73,
+   "default": 7
   },
   "nearest_photo": [
-   "cs_havana/tunnelplaster02",
-   "cs_havana/tunnelplaster02d",
-   "de_chateau/{cxarrow01",
-   "de_nuke/nukfloora",
-   "de_nuke/nukmetwallab",
    "de_prodigy/floor01",
    "metal/metalpipe006a",
-   "models/props/de_nuke/light_red1_glass_on",
+   "metal/standin_rail",
    "models/props/de_nuke/pipeset_metal02",
-   "models/props_canal/metalcrate001d",
-   "plaster/plasterwall005a",
-   "plaster/plasterwall017a"
+   "models/props_canal/metalcrate001d"
   ]
  },
  "models": {
@@ -61,8 +54,8 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 6,
-   "input_unimplemented": 4,
+   "class_unsupported": 3,
+   "input_unimplemented": 2,
    "target_dangling": 4,
    "volume_follows": 24,
    "volume_parented": 2
@@ -75,9 +68,9 @@
    "volume_parented": "unsupported"
   },
   "classes": {
-   "approximated": 4,
-   "ignored": 3,
-   "implemented": 42
+   "approximated": 2,
+   "ignored": 2,
+   "implemented": 45
   }
  },
  "lists": {
@@ -96,25 +89,19 @@
    "trigger_once.OnTrigger->player"
   ],
   "inputs_unimplemented": [
-   "game_player_equip.Use",
    "phys_thruster.Activate",
-   "phys_thruster.Deactivate",
-   "player_weaponstrip.Strip"
+   "phys_thruster.Deactivate"
   ],
   "surfaces_opaque": [
+   "decals/decal_signroute004b",
    "models/props/de_nuke/light_red1_glass_on"
   ],
   "gameplay_lost": [
    "class_unsupported:path_track (ignored)",
-   "class_unsupported:phys_constraint (approximated)",
    "class_unsupported:phys_thruster (approximated)",
-   "class_unsupported:player_weaponstrip (approximated)",
-   "class_unsupported:point_viewcontrol (ignored)",
    "class_unsupported:weapon_m249 (approximated)",
-   "input_unimplemented:game_player_equip.Use",
    "input_unimplemented:phys_thruster.Activate",
    "input_unimplemented:phys_thruster.Deactivate",
-   "input_unimplemented:player_weaponstrip.Strip",
    "volume_parented:trigger_hurt#1674 -> balling_1",
    "volume_parented:trigger_hurt#1675 -> balling_2"
   ]
@@ -127,8 +114,14 @@
   "classes_unmapped": 0,
   "keys_unmapped": 1,
   "links_unresolved": 4,
-  "inputs_unimplemented": 4,
-  "surfaces_opaque": 1,
-  "gameplay_lost": 12
+  "inputs_unimplemented": 2,
+  "surfaces_opaque": 2,
+  "gameplay_lost": 7
+ },
+ "prop_fit": {
+  "rescaled": 54,
+  "unmeasured": 8,
+  "fits": 49,
+  "boxed": 4
  }
 }

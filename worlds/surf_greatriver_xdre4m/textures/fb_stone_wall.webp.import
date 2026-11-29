@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ndfw5perl7dv"
-path="res://.godot/imported/fb_stone_wall.webp-62906809e40e2a51c575795895285321.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds/surf_greatriver_xdre4m/textures/fb_stone_wall.webp"
-dest_files=["res://.godot/imported/fb_stone_wall.webp-62906809e40e2a51c575795895285321.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

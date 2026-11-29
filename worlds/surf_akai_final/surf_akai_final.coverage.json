@@ -5,27 +5,21 @@
  "sha256": "b5938c011dce9e0acee703530b297d07c990691d3a12f039541e45da918365f7",
  "textures": {
   "looked_up": 18,
-  "drawn": 17,
+  "drawn": 18,
   "by_tier": {
-   "addon": 4,
-   "default": 14
+   "addon": 10,
+   "default": 8
   },
   "free_by_tier": {
    "addon": 15,
-   "default": 2
+   "default": 3
   },
   "nearest_photo": [
    "dev/dev_measurebarrel",
    "dev/dev_measurecomputer01",
    "dev/dev_measurecrate03",
    "dev/dev_measuredoor01",
-   "dev/dev_measurehall01",
-   "dev/dev_measureladder01",
-   "dev/dev_measurerails01",
-   "dev/dev_measureswitch01",
-   "dev/dev_measureswitch02",
-   "dev/dev_measureswitch03",
-   "dev/dev_measurewall01d"
+   "dev/dev_measureswitch02"
   ]
  },
  "models": {
@@ -77,6 +71,20 @@
   "total": 164,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 1,
+   "input_unimplemented": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported"
+  },
+  "classes": {
+   "approximated": 1,
+   "implemented": 48
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -108,15 +116,14 @@
   ],
   "links_unresolved": [],
   "inputs_unimplemented": [
-   "ai_changetarget.Activate",
-   "game_player_equip.Use"
+   "ai_changetarget.Activate"
   ],
-  "surfaces_opaque": [],
+  "surfaces_opaque": [
+   "dev/dev_measureladder01"
+  ],
   "gameplay_lost": [
    "class_unsupported:ai_changetarget (approximated)",
-   "class_unsupported:point_viewcontrol (ignored)",
-   "input_unimplemented:ai_changetarget.Activate",
-   "input_unimplemented:game_player_equip.Use"
+   "input_unimplemented:ai_changetarget.Activate"
   ]
  },
  "counts": {
@@ -127,23 +134,14 @@
   "classes_unmapped": 0,
   "keys_unmapped": 19,
   "links_unresolved": 0,
-  "inputs_unimplemented": 2,
-  "surfaces_opaque": 0,
-  "gameplay_lost": 4
+  "inputs_unimplemented": 1,
+  "surfaces_opaque": 1,
+  "gameplay_lost": 2
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 2,
-   "input_unimplemented": 2
-  },
-  "severity": {
-   "class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported"
-  },
-  "classes": {
-   "approximated": 3,
-   "ignored": 1,
-   "implemented": 45
-  }
+ "prop_fit": {
+  "unmeasured": 14,
+  "rescaled": 6,
+  "boxed": 2,
+  "fits": 2
  }
 }

@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cj5k6yrpv3dd8"
-path="res://.godot/imported/fb_Fabric070.webp-9af61d662d06cbaad0cb0122ea0e5b17.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds/surf_fruits/textures/fb_Fabric070.webp"
-dest_files=["res://.godot/imported/fb_Fabric070.webp-9af61d662d06cbaad0cb0122ea0e5b17.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

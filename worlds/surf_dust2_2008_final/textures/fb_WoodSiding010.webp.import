@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://clq4fivhht81f"
-path="res://.godot/imported/fb_WoodSiding010.webp-72be21b3e9167f32c60592903d6c9b3b.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds/surf_dust2_2008_final/textures/fb_WoodSiding010.webp"
-dest_files=["res://.godot/imported/fb_WoodSiding010.webp-72be21b3e9167f32c60592903d6c9b3b.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

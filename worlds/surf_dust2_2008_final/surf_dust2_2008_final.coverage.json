@@ -5,35 +5,30 @@
  "sha256": "83a7b483e280bb1c524f686af55c01c5223dee64bb9db75ce854a49ecc3d900c",
  "textures": {
   "looked_up": 61,
-  "drawn": 61,
+  "drawn": 62,
   "by_tier": {
-   "addon": 10,
-   "default": 51
+   "addon": 24,
+   "default": 37
   },
   "free_by_tier": {
-   "addon": 57,
-   "default": 4
+   "addon": 59,
+   "default": 3
   },
   "nearest_photo": [
    "cs_italy/marketwall04",
    "cs_italy/marketwall04b",
-   "de_dust/door04",
    "de_dust/door05",
    "de_dust/door10",
    "de_dust/groundsand_blend",
    "de_dust/residbwall03",
-   "de_dust/residbwall03a",
    "de_dust/residbwall03b",
    "de_dust/residbwall04b",
-   "de_dust/residwall01",
-   "de_dust/residwall01a",
    "de_dust/residwall01b",
    "de_dust/residwall06",
    "de_dust/residwall06a",
    "de_dust/residwall06b",
    "de_dust/sandwlldoor2",
    "de_dust/sitebwall01",
-   "de_dust/sitebwall01a",
    "de_dust/sitebwall01b",
    "de_dust/sitebwall05",
    "de_dust/sitebwall05a",
@@ -44,7 +39,7 @@
    "de_dust/sitebwall12a",
    "de_dust/stonestep02",
    "de_dust/templewall04b",
-   "de_dust/tilefloor01",
+   "metal/standin_car",
    "textury/floor",
    "textury/sand",
    "textury/zz12",
@@ -100,17 +95,16 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 4,
-   "input_unimplemented": 3
+   "class_unsupported": 2,
+   "input_unimplemented": 1
   },
   "severity": {
    "class_unsupported": "unsupported",
    "input_unimplemented": "unsupported"
   },
   "classes": {
-   "approximated": 2,
    "ignored": 2,
-   "implemented": 28
+   "implemented": 30
   }
  },
  "lists": {
@@ -130,19 +124,13 @@
   ],
   "links_unresolved": [],
   "inputs_unimplemented": [
-   "env_entity_maker.ForceSpawn",
-   "game_player_equip.",
-   "player_weaponstrip.Strip"
+   "game_player_equip."
   ],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unsupported:env_entity_maker (approximated)",
    "class_unsupported:func_bomb_target (ignored)",
    "class_unsupported:func_buyzone (ignored)",
-   "class_unsupported:player_weaponstrip (approximated)",
-   "input_unimplemented:env_entity_maker.ForceSpawn",
-   "input_unimplemented:game_player_equip.",
-   "input_unimplemented:player_weaponstrip.Strip"
+   "input_unimplemented:game_player_equip."
   ]
  },
  "counts": {
@@ -153,8 +141,14 @@
   "classes_unmapped": 0,
   "keys_unmapped": 7,
   "links_unresolved": 0,
-  "inputs_unimplemented": 3,
+  "inputs_unimplemented": 1,
   "surfaces_opaque": 0,
-  "gameplay_lost": 7
+  "gameplay_lost": 3
+ },
+ "prop_fit": {
+  "fits": 75,
+  "rescaled": 66,
+  "unmeasured": 94,
+  "boxed": 4
  }
 }

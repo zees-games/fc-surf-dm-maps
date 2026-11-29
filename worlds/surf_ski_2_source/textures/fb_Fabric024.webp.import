@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c0ujyk788c5qf"
-path="res://.godot/imported/fb_Fabric024.webp-c2033b7fd134ff1f64b6ee2fa2e98da2.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds/surf_ski_2_source/textures/fb_Fabric024.webp"
-dest_files=["res://.godot/imported/fb_Fabric024.webp-c2033b7fd134ff1f64b6ee2fa2e98da2.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

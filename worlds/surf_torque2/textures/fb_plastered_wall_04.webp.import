@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cwfkdgk1u8rw6"
-path="res://.godot/imported/fb_plastered_wall_04.webp-1d6104c5834f6cee9e2c1f62928827a6.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds/surf_torque2/textures/fb_plastered_wall_04.webp"
-dest_files=["res://.godot/imported/fb_plastered_wall_04.webp-1d6104c5834f6cee9e2c1f62928827a6.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

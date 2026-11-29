@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dpgpsbwpa6u2r"
-path="res://.godot/imported/fb_Wallpaper001A.webp-7704f2e6a660a397c0bd904ec26e8797.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds/surf_forbidden_ways_2nd/textures/fb_Wallpaper001A.webp"
-dest_files=["res://.godot/imported/fb_Wallpaper001A.webp-7704f2e6a660a397c0bd904ec26e8797.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

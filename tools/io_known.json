@@ -8,7 +8,6 @@
  "surf_110b_austinpowers": [
   "class_unsupported:path_track",
   "input_unimplemented:func_monitor.SetCamera",
-  "input_unimplemented:game_player_equip.Use",
   "volume_parented:trigger_multiple"
  ],
  "surf_2012_beta12": [
@@ -22,21 +21,14 @@
   "player_input:color",
   "player_input:setdamagefilter"
  ],
- "surf_29_12_06": [
-  "class_unsupported:env_entity_maker",
-  "input_unimplemented:env_entity_maker.ForceSpawn"
- ],
  "surf_2heaven_b1": [
   "class_unsupported:env_entity_maker",
   "class_unsupported:path_track",
   "input_unimplemented:env_entity_maker.ForceSpawn"
  ],
  "surf_adverse": [
-  "class_unsupported:env_entity_maker",
-  "class_unsupported:point_viewcontrol",
   "class_unsupported:weapon_ak47",
   "class_unsupported:weapon_m4a1",
-  "input_unimplemented:env_entity_maker.ForceSpawn",
   "player_input:setdamagefilter"
  ],
  "surf_ag_texture_final": [
@@ -57,9 +49,7 @@
  ],
  "surf_akai_final": [
   "class_unsupported:ai_changetarget",
-  "class_unsupported:point_viewcontrol",
-  "input_unimplemented:ai_changetarget.Activate",
-  "input_unimplemented:game_player_equip.Use"
+  "input_unimplemented:ai_changetarget.Activate"
  ],
  "surf_amplitude_encore": [
   "class_unsupported:env_entity_maker",
@@ -80,7 +70,6 @@
   "input_unimplemented:func_water_analog.Close",
   "input_unimplemented:func_water_analog.Open",
   "input_unimplemented:func_water_analog.SetPosition",
-  "input_unimplemented:game_player_equip.Use",
   "volume_key_unread:func_water_analog.movedistance=36",
   "volume_key_unread:func_water_analog.movedistance=48",
   "volume_key_unread:func_water_analog.movedistance=96"
@@ -99,7 +88,6 @@
  "surf_buck_wild": [
   "class_unsupported:func_bomb_target",
   "class_unsupported:func_buyzone",
-  "class_unsupported:point_viewcontrol",
   "class_unsupported:weapon_m3"
  ],
  "surf_buzzkill2": [
@@ -125,13 +113,9 @@
   "class_unsupported:point_viewcontrol"
  ],
  "surf_dust2_2008_final": [
-  "class_unsupported:env_entity_maker",
   "class_unsupported:func_bomb_target",
   "class_unsupported:func_buyzone",
-  "class_unsupported:player_weaponstrip",
-  "input_unimplemented:env_entity_maker.ForceSpawn",
-  "input_unimplemented:game_player_equip.",
-  "input_unimplemented:player_weaponstrip.Strip"
+  "input_unimplemented:game_player_equip."
  ],
  "surf_dusty_roads": [
   "class_unsupported:func_bomb_target",
@@ -142,8 +126,7 @@
   "class_unsupported:point_viewcontrol"
  ],
  "surf_fastspiral_retro": [
-  "class_unsupported:path_track",
-  "class_unsupported:point_viewcontrol"
+  "class_unsupported:path_track"
  ],
  "surf_flowing": [
   "class_unsupported:func_bomb_target",
@@ -160,23 +143,13 @@
   "class_unsupported:weapon_tmp"
  ],
  "surf_forbidden_ways_2nd": [
-  "class_unsupported:env_entity_maker",
-  "class_unsupported:func_buyzone",
-  "class_unsupported:player_weaponstrip",
-  "class_unsupported:point_viewcontrol",
-  "input_unimplemented:env_entity_maker.ForceSpawn"
+  "class_unsupported:func_buyzone"
  ],
  "surf_forbidden_ways_reloaded": [
-  "class_unsupported:func_buyzone",
-  "class_unsupported:player_weaponstrip",
-  "class_unsupported:point_viewcontrol"
+  "class_unsupported:func_buyzone"
  ],
  "surf_fruits": [
-  "class_unsupported:player_weaponstrip",
-  "class_unsupported:point_viewcontrol",
   "class_unsupported:weapon_hegrenade",
-  "input_unimplemented:game_player_equip.Use",
-  "input_unimplemented:player_weaponstrip.Strip",
   "player_input:setdamagefilter"
  ],
  "surf_funpark_reloaded_v1": [
@@ -193,22 +166,15 @@
   "class_unsupported:func_bomb_target"
  ],
  "surf_greatriver_v4": [
-  "class_unsupported:env_entity_maker",
   "class_unsupported:func_bomb_target",
-  "class_unsupported:path_track",
-  "input_unimplemented:env_entity_maker.ForceSpawn"
+  "class_unsupported:path_track"
  ],
  "surf_greatriver_xdre4m": [
-  "class_unsupported:env_entity_maker",
   "class_unsupported:func_buyzone",
   "class_unsupported:path_track",
-  "class_unsupported:player_weaponstrip",
-  "class_unsupported:point_viewcontrol",
   "class_unsupported:weapon_awp",
   "class_unsupported:weapon_hegrenade",
-  "class_unsupported:weapon_knife",
-  "input_unimplemented:env_entity_maker.ForceSpawn",
-  "input_unimplemented:player_weaponstrip.Strip"
+  "class_unsupported:weapon_knife"
  ],
  "surf_i_hate_campers": [
   "class_unsupported:func_bomb_target",
@@ -222,53 +188,38 @@
   "class_unsupported:prop_ragdoll",
   "class_unsupported:weapon_awp",
   "class_unsupported:weapon_deagle",
-  "input_unimplemented:env_hudhint.ShowHudHint",
   "input_unimplemented:point_spotlight.LightOff",
   "input_unimplemented:prop_ragdoll.ignite",
   "player_input:addoutput health"
  ],
  "surf_legends": [
-  "class_unsupported:env_entity_maker",
-  "class_unsupported:point_viewcontrol",
-  "input_unimplemented:env_entity_maker.ForceSpawn",
   "input_unimplemented:func_water_analog.Close",
   "input_unimplemented:func_water_analog.Open",
   "volume_key_unread:func_water_analog.movedistance=255"
  ],
  "surf_machine2": [
-  "class_unsupported:env_entity_maker",
-  "class_unsupported:point_teleport",
-  "input_unimplemented:env_entity_maker.ForceSpawn"
+  "class_unsupported:point_teleport"
  ],
  "surf_machine_remix_final": [
   "class_unsupported:func_buyzone",
   "class_unsupported:path_track"
  ],
  "surf_mai_redone_final2": [
-  "class_unsupported:env_entity_maker",
   "class_unsupported:func_buyzone",
   "class_unsupported:item_kevlar",
   "class_unsupported:path_track",
-  "class_unsupported:point_viewcontrol",
   "class_unsupported:weapon_aug",
   "class_unsupported:weapon_sg552",
-  "input_unimplemented:env_entity_maker.ForceSpawn",
-  "input_unimplemented:env_hudhint.ShowHudHint",
   "player_input:setdamagefilter",
   "volume_parented:trigger_once"
  ],
  "surf_mai_remix": [
-  "class_unsupported:env_entity_maker",
-  "class_unsupported:func_bomb_target",
-  "input_unimplemented:env_entity_maker.ForceSpawn"
+  "class_unsupported:func_bomb_target"
  ],
  "surf_matrix_v8": [
-  "class_unsupported:env_entity_maker",
-  "input_unimplemented:env_entity_maker.ForceSpawn",
   "input_unimplemented:func_monitor.SetCamera"
  ],
  "surf_megamachine": [
-  "class_unsupported:env_entity_maker",
   "class_unsupported:path_track",
   "class_unsupported:point_teleport",
   "class_unsupported:weapon_elite",
@@ -277,8 +228,7 @@
   "class_unsupported:weapon_m249",
   "class_unsupported:weapon_p228",
   "class_unsupported:weapon_smokegrenade",
-  "input_unimplemented:env_beam.StrikeOnce",
-  "input_unimplemented:env_entity_maker.ForceSpawn"
+  "input_unimplemented:env_beam.StrikeOnce"
  ],
  "surf_meister_v3_final2": [
   "class_unsupported:ai_changetarget",
@@ -316,7 +266,6 @@
  ],
  "surf_ny_advance": [
   "class_unsupported:phys_thruster",
-  "input_unimplemented:game_player_equip.Use",
   "input_unimplemented:phys_thruster.Activate",
   "input_unimplemented:phys_thruster.Deactivate",
   "player_input:setdamagefilter",
@@ -332,31 +281,20 @@
   "player_input:setdamagefilter"
  ],
  "surf_parrot_selector": [
-  "class_unsupported:env_entity_maker",
   "class_unsupported:info_teleport_destination",
-  "class_unsupported:player_weaponstrip",
-  "class_unsupported:point_viewcontrol",
   "class_unsupported:weapon_ak47",
   "class_unsupported:weapon_awp",
   "class_unsupported:weapon_m3",
   "class_unsupported:weapon_m4a1",
-  "input_unimplemented:env_entity_maker.ForceSpawn",
-  "input_unimplemented:env_hudhint.ShowHudHint",
-  "input_unimplemented:game_player_equip.Use",
-  "input_unimplemented:player_weaponstrip.Strip",
   "player_input:color",
   "player_input:setdamagefilter"
  ],
  "surf_pavilion": [
   "class_unsupported:path_track",
   "class_unsupported:phys_thruster",
-  "class_unsupported:player_weaponstrip",
-  "class_unsupported:point_viewcontrol",
   "class_unsupported:weapon_m249",
-  "input_unimplemented:game_player_equip.Use",
   "input_unimplemented:phys_thruster.Activate",
   "input_unimplemented:phys_thruster.Deactivate",
-  "input_unimplemented:player_weaponstrip.Strip",
   "volume_parented:trigger_hurt"
  ],
  "surf_phenomenon": [
@@ -367,30 +305,22 @@
   "class_unsupported:func_buyzone"
  ],
  "surf_pox": [
-  "class_unsupported:env_entity_maker",
-  "class_unsupported:player_weaponstrip",
-  "class_unsupported:point_viewcontrol",
   "class_unsupported:weapon_ak47",
   "class_unsupported:weapon_deagle",
   "class_unsupported:weapon_hegrenade",
   "class_unsupported:weapon_m4a1",
   "class_unsupported:weapon_mp5navy",
-  "input_unimplemented:game_player_equip.Use",
-  "input_unimplemented:player_weaponstrip.Strip",
   "input_unimplemented:point_spotlight.LightOff",
   "input_unimplemented:point_spotlight.LightOn"
  ],
  "surf_rebel_resistance_final3": [
-  "class_unsupported:env_entity_maker",
   "class_unsupported:game_weapon_manager",
   "class_unsupported:path_track",
   "class_unsupported:weapon_mp5navy",
-  "input_unimplemented:env_entity_maker.ForceSpawn",
   "input_unimplemented:func_monitor.SetCamera"
  ],
  "surf_ski_2": [
   "class_unsupported:func_buyzone",
-  "class_unsupported:point_viewcontrol",
   "input_unimplemented:prop_physics.Skin"
  ],
  "surf_ski_2_source": [
@@ -404,14 +334,9 @@
  "surf_snowycave": [
   "class_unsupported:func_buyzone"
  ],
- "surf_the_flow": [
-  "class_unsupported:point_viewcontrol"
- ],
  "surf_the_gloaming": [
-  "class_unsupported:env_entity_maker",
   "class_unsupported:env_muzzleflash",
   "class_unsupported:point_teleport",
-  "class_unsupported:point_viewcontrol",
   "class_unsupported:weapon_ak47",
   "class_unsupported:weapon_awp",
   "class_unsupported:weapon_deagle",
@@ -419,10 +344,7 @@
   "class_unsupported:weapon_m3",
   "class_unsupported:weapon_m4a1",
   "class_unsupported:weapon_ump45",
-  "input_unimplemented:env_entity_maker.ForceSpawn",
-  "input_unimplemented:env_hudhint.ShowHudHint",
   "input_unimplemented:env_muzzleflash.Fire",
-  "input_unimplemented:game_player_equip.Use",
   "input_unimplemented:point_spotlight.LightOff",
   "input_unimplemented:point_spotlight.LightOn",
   "input_unimplemented:point_teleport.Teleport",
@@ -430,21 +352,15 @@
   "volume_parented:trigger_hurt"
  ],
  "surf_thriller": [
-  "class_unsupported:func_buyzone",
-  "input_unimplemented:game_player_equip.Use"
+  "class_unsupported:func_buyzone"
  ],
  "surf_torque2": [
   "class_unsupported:player_speedmod",
-  "class_unsupported:player_weaponstrip",
-  "class_unsupported:point_viewcontrol",
   "class_unsupported:weapon_hegrenade",
   "class_unsupported:weapon_knife",
   "class_unsupported:weapon_scout",
   "class_unsupported:weapon_smokegrenade",
-  "input_unimplemented:env_hudhint.ShowHudHint",
-  "input_unimplemented:game_player_equip.Use",
   "input_unimplemented:player_speedmod.ModifySpeed",
-  "input_unimplemented:player_weaponstrip.Strip",
   "player_input:addoutput targetname",
   "player_input:color",
   "player_input:setdamagefilter",
@@ -453,14 +369,9 @@
  "surf_velocity": [
   "class_unsupported:func_buyzone",
   "class_unsupported:phys_thruster",
-  "class_unsupported:player_weaponstrip",
-  "class_unsupported:point_viewcontrol",
   "class_unsupported:weapon_hegrenade",
-  "input_unimplemented:env_hudhint.ShowHudHint",
-  "input_unimplemented:game_player_equip.Use",
   "input_unimplemented:phys_thruster.Activate",
   "input_unimplemented:phys_thruster.Deactivate",
-  "input_unimplemented:player_weaponstrip.Strip",
   "player_input:addoutput health",
   "player_input:addoutput targetname",
   "player_input:color",

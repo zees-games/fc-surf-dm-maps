@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://4s3gq27gko6a"
-path="res://.godot/imported/fb_concrete_pavers.webp-e115f0f2a93e12420af8a17fb8a7949c.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds/surf_10x_reloaded_fixed/textures/fb_concrete_pavers.webp"
-dest_files=["res://.godot/imported/fb_concrete_pavers.webp-e115f0f2a93e12420af8a17fb8a7949c.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

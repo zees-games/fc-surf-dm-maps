@@ -5,17 +5,16 @@
  "sha256": "d444507bcf279e74408b5e1cb2df0a988e7cac0e6de17d6c0ac687a4fdf62242",
  "textures": {
   "looked_up": 15,
-  "drawn": 13,
+  "drawn": 14,
   "by_tier": {
-   "addon": 5,
-   "default": 10
+   "addon": 7,
+   "default": 8
   },
   "free_by_tier": {
-   "addon": 9,
+   "addon": 10,
    "default": 4
   },
   "nearest_photo": [
-   "metal/citadel_metalwall063a",
    "surf_parrot_selector/castiron",
    "surf_parrot_selector/parrot",
    "surf_parrot_selector/ps1",
@@ -67,21 +66,19 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 9,
-   "input_unimplemented": 4,
+   "class_unsupported": 5,
    "player_input": 2,
    "target_dangling": 5
   },
   "severity": {
    "class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported",
    "player_input": "unsupported",
    "target_dangling": "source"
   },
   "classes": {
-   "approximated": 14,
-   "ignored": 2,
-   "implemented": 25
+   "approximated": 6,
+   "ignored": 1,
+   "implemented": 34
   }
  },
  "lists": {
@@ -105,27 +102,14 @@
    "trigger_once.OnStartTouch->secret1_door",
    "trigger_teleport.OnStartTouch->fade"
   ],
-  "inputs_unimplemented": [
-   "env_entity_maker.ForceSpawn",
-   "env_hudhint.ShowHudHint",
-   "game_player_equip.Use",
-   "player_weaponstrip.Strip"
-  ],
+  "inputs_unimplemented": [],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unsupported:env_entity_maker (approximated)",
    "class_unsupported:info_teleport_destination (approximated)",
-   "class_unsupported:player_weaponstrip (approximated)",
-   "class_unsupported:point_tesla (approximated)",
-   "class_unsupported:point_viewcontrol (ignored)",
    "class_unsupported:weapon_ak47 (approximated)",
    "class_unsupported:weapon_awp (approximated)",
    "class_unsupported:weapon_m3 (approximated)",
    "class_unsupported:weapon_m4a1 (approximated)",
-   "input_unimplemented:env_entity_maker.ForceSpawn",
-   "input_unimplemented:env_hudhint.ShowHudHint",
-   "input_unimplemented:game_player_equip.Use",
-   "input_unimplemented:player_weaponstrip.Strip",
    "player_input:color x4",
    "player_input:setdamagefilter x3"
   ]
@@ -138,8 +122,12 @@
   "classes_unmapped": 0,
   "keys_unmapped": 7,
   "links_unresolved": 4,
-  "inputs_unimplemented": 4,
+  "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 15
+  "gameplay_lost": 7
+ },
+ "prop_fit": {
+  "rescaled": 3,
+  "fits": 3
  }
 }

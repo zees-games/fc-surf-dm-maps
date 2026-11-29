@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://df14st2k6l52x"
-path="res://.godot/imported/fb_Metal007.webp-2ff9acae297b4857e35c30ba166d589e.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds/surf_akai_final/textures/fb_Metal007.webp"
-dest_files=["res://.godot/imported/fb_Metal007.webp-2ff9acae297b4857e35c30ba166d589e.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

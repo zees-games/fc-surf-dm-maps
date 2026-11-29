@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dlj730m6y3oys"
-path="res://.godot/imported/fb_exterior_wall_cladding_03.webp-e3b36c2be3e1bb10b2eae71368d05f7a.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds/surf_ski_2_source/textures/fb_exterior_wall_cladding_03.webp"
-dest_files=["res://.godot/imported/fb_exterior_wall_cladding_03.webp-e3b36c2be3e1bb10b2eae71368d05f7a.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

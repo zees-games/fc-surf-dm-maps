@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d3ov31hy5ssc8"
-path="res://.godot/imported/fb_PavingStones025.webp-9484a805ea7fc16fee69d0285a1c7162.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds/surf_greatriver/textures/fb_PavingStones025.webp"
-dest_files=["res://.godot/imported/fb_PavingStones025.webp-9484a805ea7fc16fee69d0285a1c7162.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

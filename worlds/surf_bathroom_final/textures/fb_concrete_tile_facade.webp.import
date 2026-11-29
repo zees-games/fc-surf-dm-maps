@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dkiwpusd35n5"
-path="res://.godot/imported/fb_concrete_tile_facade.webp-dcd3614f302d28f6e7ddc2eee8902807.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds/surf_bathroom_final/textures/fb_concrete_tile_facade.webp"
-dest_files=["res://.godot/imported/fb_concrete_tile_facade.webp-dcd3614f302d28f6e7ddc2eee8902807.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

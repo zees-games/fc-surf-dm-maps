@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dgamxkdb482xs"
-path="res://.godot/imported/fb_marble_tiles.webp-2888ee165cf8e9ece82e9355095adf1a.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds/surf_bathroom_final/textures/fb_marble_tiles.webp"
-dest_files=["res://.godot/imported/fb_marble_tiles.webp-2888ee165cf8e9ece82e9355095adf1a.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

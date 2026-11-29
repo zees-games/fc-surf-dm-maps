@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cjvb6keak178r"
-path="res://.godot/imported/fb_Concrete042B.webp-0504dbd05ee03dcd964c1c0015821e7f.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds/surf_ski_2_source/textures/fb_Concrete042B.webp"
-dest_files=["res://.godot/imported/fb_Concrete042B.webp-0504dbd05ee03dcd964c1c0015821e7f.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

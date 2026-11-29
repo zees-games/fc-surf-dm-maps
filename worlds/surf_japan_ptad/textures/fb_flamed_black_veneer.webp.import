@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://coc5to0b1w18f"
-path="res://.godot/imported/fb_flamed_black_veneer.webp-8717205753191ba34660d5a37b28e003.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds/surf_japan_ptad/textures/fb_flamed_black_veneer.webp"
-dest_files=["res://.godot/imported/fb_flamed_black_veneer.webp-8717205753191ba34660d5a37b28e003.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

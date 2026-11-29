@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cofxo8c47yf4q"
-path="res://.godot/imported/fb_patterned_clay_plaster.webp-f8b7c6a406a6c72177a5174c00838efc.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds/surf_japan_ptad/textures/fb_patterned_clay_plaster.webp"
-dest_files=["res://.godot/imported/fb_patterned_clay_plaster.webp-f8b7c6a406a6c72177a5174c00838efc.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

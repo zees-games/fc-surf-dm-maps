@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://0jouy0d6xdet"
-path="res://.godot/imported/fb_climbing_wall.webp-cd7aa9dc267f31a191eeac22768e0708.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds/surf_japan_ptad/textures/fb_climbing_wall.webp"
-dest_files=["res://.godot/imported/fb_climbing_wall.webp-cd7aa9dc267f31a191eeac22768e0708.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

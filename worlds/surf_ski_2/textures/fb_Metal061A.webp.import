@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://baixy71a3qfly"
-path="res://.godot/imported/fb_Metal061A.webp-85347f5b09bca0e93a64969505ed203b.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds/surf_ski_2/textures/fb_Metal061A.webp"
-dest_files=["res://.godot/imported/fb_Metal061A.webp-85347f5b09bca0e93a64969505ed203b.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

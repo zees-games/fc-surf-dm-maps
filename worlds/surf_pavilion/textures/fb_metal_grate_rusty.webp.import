@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://w6435wnpdb8v"
-path="res://.godot/imported/fb_metal_grate_rusty.webp-803dfd93767849c238a5404f012dd6e3.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds/surf_pavilion/textures/fb_metal_grate_rusty.webp"
-dest_files=["res://.godot/imported/fb_metal_grate_rusty.webp-803dfd93767849c238a5404f012dd6e3.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://crjeochx4ix6e"
-path="res://.godot/imported/fb_long_white_tiles.webp-d3d887fe5856a95df04c16a460d8154d.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds/surf_poolday/textures/fb_long_white_tiles.webp"
-dest_files=["res://.godot/imported/fb_long_white_tiles.webp-d3d887fe5856a95df04c16a460d8154d.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

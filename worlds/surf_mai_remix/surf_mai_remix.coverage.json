@@ -5,21 +5,21 @@
  "sha256": "f6faca2893c94e38c3c0b298bb14bf7e92572052d636638a86aba42d77204190",
  "textures": {
   "looked_up": 24,
-  "drawn": 23,
+  "drawn": 24,
   "by_tier": {
-   "addon": 13,
-   "default": 11
+   "addon": 15,
+   "default": 9
   },
   "free_by_tier": {
-   "addon": 17,
-   "default": 6
+   "addon": 19,
+   "default": 5
   },
   "nearest_photo": [
-   "brick/brickwall038a",
    "de_train/train_abombsite_02",
    "effects/bluelaser1",
    "halflife/c3a2a_telred1d",
-   "nature/cavewall005a"
+   "nature/cavewall005a",
+   "nature/water_dx70_beneath"
   ]
  },
  "models": {
@@ -51,17 +51,14 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 2,
-   "input_unimplemented": 1
+   "class_unsupported": 1
   },
   "severity": {
-   "class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported"
+   "class_unsupported": "unsupported"
   },
   "classes": {
-   "approximated": 2,
    "ignored": 2,
-   "implemented": 43
+   "implemented": 45
   }
  },
  "lists": {
@@ -72,16 +69,12 @@
   "classes_unmapped": [],
   "keys_unmapped": [],
   "links_unresolved": [],
-  "inputs_unimplemented": [
-   "env_entity_maker.ForceSpawn"
-  ],
+  "inputs_unimplemented": [],
   "surfaces_opaque": [
    "de_train/train_abombsite_02"
   ],
   "gameplay_lost": [
-   "class_unsupported:env_entity_maker (approximated)",
-   "class_unsupported:func_bomb_target (ignored)",
-   "input_unimplemented:env_entity_maker.ForceSpawn"
+   "class_unsupported:func_bomb_target (ignored)"
   ]
  },
  "counts": {
@@ -92,8 +85,13 @@
   "classes_unmapped": 0,
   "keys_unmapped": 0,
   "links_unresolved": 0,
-  "inputs_unimplemented": 1,
+  "inputs_unimplemented": 0,
   "surfaces_opaque": 1,
-  "gameplay_lost": 3
+  "gameplay_lost": 1
+ },
+ "prop_fit": {
+  "rescaled": 11,
+  "unmeasured": 6,
+  "fits": 11
  }
 }

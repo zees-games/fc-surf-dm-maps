@@ -5,20 +5,17 @@
  "sha256": "e2f826dcccd49f5092db07e21fcd71f81817a0fa3c034eb8ed210f9fc22ed550",
  "textures": {
   "looked_up": 51,
-  "drawn": 55,
+  "drawn": 60,
   "by_tier": {
-   "addon": 20,
-   "default": 31
+   "addon": 29,
+   "default": 22
   },
   "free_by_tier": {
-   "addon": 45,
-   "default": 10
+   "addon": 51,
+   "default": 9
   },
   "nearest_photo": [
-   "concrete/concretewall015c",
-   "customs/metal_002",
    "de_nuke/nukwater_movingplane",
-   "de_tides/tides_roof_1",
    "grueddi/credits_machine",
    "grueddi/ct_machine",
    "grueddi/jail_machine",
@@ -96,17 +93,17 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 10,
-   "input_unimplemented": 2
+   "class_unsupported": 8,
+   "input_unimplemented": 1
   },
   "severity": {
    "class_unsupported": "unsupported",
    "input_unimplemented": "unsupported"
   },
   "classes": {
-   "approximated": 11,
+   "approximated": 7,
    "ignored": 4,
-   "implemented": 47
+   "implemented": 51
   }
  },
  "lists": {
@@ -128,25 +125,22 @@
   ],
   "links_unresolved": [],
   "inputs_unimplemented": [
-   "env_beam.StrikeOnce",
-   "env_entity_maker.ForceSpawn"
+   "env_beam.StrikeOnce"
   ],
   "surfaces_opaque": [
+   "models/effects/portalfunnel_sheet",
    "models/props_c17/frostedglass_01a_dx60"
   ],
   "gameplay_lost": [
-   "class_unsupported:env_entity_maker (approximated)",
    "class_unsupported:path_track (ignored)",
    "class_unsupported:point_teleport (ignored)",
-   "class_unsupported:point_tesla (approximated)",
    "class_unsupported:weapon_elite (approximated)",
    "class_unsupported:weapon_fiveseven (approximated)",
    "class_unsupported:weapon_flashbang (approximated)",
    "class_unsupported:weapon_m249 (approximated)",
    "class_unsupported:weapon_p228 (approximated)",
    "class_unsupported:weapon_smokegrenade (approximated)",
-   "input_unimplemented:env_beam.StrikeOnce",
-   "input_unimplemented:env_entity_maker.ForceSpawn"
+   "input_unimplemented:env_beam.StrikeOnce"
   ]
  },
  "counts": {
@@ -157,8 +151,13 @@
   "classes_unmapped": 0,
   "keys_unmapped": 9,
   "links_unresolved": 0,
-  "inputs_unimplemented": 2,
-  "surfaces_opaque": 1,
-  "gameplay_lost": 12
+  "inputs_unimplemented": 1,
+  "surfaces_opaque": 2,
+  "gameplay_lost": 9
+ },
+ "prop_fit": {
+  "rescaled": 6,
+  "fits": 14,
+  "boxed": 1
  }
 }

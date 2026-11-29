@@ -3,15 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ccm5dv1kspk4t"
-path="res://.godot/imported/fb_Facade018A.webp-5d724c0e0cf563f997066e5c7fb1f059.ctex"
-metadata={
-"vram_texture": false
-}
-
-[deps]
-
-source_file="res://worlds/surf_110b_austinpowers/textures/fb_Facade018A.webp"
-dest_files=["res://.godot/imported/fb_Facade018A.webp-5d724c0e0cf563f997066e5c7fb1f059.ctex"]
 
 [params]
 
@@ -23,7 +14,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""
