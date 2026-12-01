@@ -23,6 +23,8 @@ jobs:
               env:
                   GS_MAP_CONVERT_PATH: gs-map-convert-src
             - run: python3 tools/test_check_packs.py
+              env:
+                  GS_MAP_CONVERT_PATH: gs-map-convert-src
 
     # Every spawn and teleport destination lands in playable space: not in a solid, not out
     # of bounds, over a floor, not in a pit; failures the importer has not fixed yet are held
