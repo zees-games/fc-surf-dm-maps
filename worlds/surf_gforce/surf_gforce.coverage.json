@@ -48,21 +48,19 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 3,
+   "class_unsupported": 2,
    "filter_dangling": 2,
-   "input_unimplemented": 1,
    "volume_follows": 3
   },
   "severity": {
    "class_unsupported": "unsupported",
    "filter_dangling": "source",
-   "input_unimplemented": "unsupported",
    "volume_follows": "handled"
   },
   "classes": {
-   "approximated": 4,
-   "ignored": 3,
-   "implemented": 21
+   "approximated": 1,
+   "ignored": 2,
+   "implemented": 25
   }
  },
  "lists": {
@@ -78,15 +76,11 @@
   "classes_unmapped": [],
   "keys_unmapped": [],
   "links_unresolved": [],
-  "inputs_unimplemented": [
-   "env_hudhint.ShowHudHint"
-  ],
+  "inputs_unimplemented": [],
   "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:func_buyzone (ignored)",
-   "class_unsupported:path_track (approximated)",
-   "class_unsupported:point_viewcontrol (ignored)",
-   "input_unimplemented:env_hudhint.ShowHudHint"
+   "class_unsupported:path_track (approximated)"
   ]
  },
  "counts": {
@@ -97,9 +91,9 @@
   "classes_unmapped": 0,
   "keys_unmapped": 0,
   "links_unresolved": 0,
-  "inputs_unimplemented": 1,
+  "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 4
+  "gameplay_lost": 2
  },
  "prop_fit": {}
 }

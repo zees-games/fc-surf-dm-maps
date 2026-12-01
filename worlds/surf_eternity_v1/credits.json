@@ -17,11 +17,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal056C",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_sand_01",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal056C",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/sand_01",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 492
   },

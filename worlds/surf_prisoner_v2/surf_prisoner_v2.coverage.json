@@ -5,14 +5,14 @@
  "sha256": "d07e9f0d55f3c223cca2eedc8fc7830706d73b57c78b1fb3c28a00c7e88dcab5",
  "textures": {
   "looked_up": 35,
-  "drawn": 36,
+  "drawn": 35,
   "by_tier": {
    "addon": 15,
    "default": 4,
    "fallback": 16
   },
   "free_by_tier": {
-   "addon": 33,
+   "addon": 32,
    "default": 3
   },
   "nearest_photo": [
@@ -32,8 +32,7 @@
    "custom/tele-ct",
    "custom/tele-t2",
    "custom/tele-top",
-   "effects/tp_eyefx/tpeye",
-   "metal/standin_fence"
+   "effects/tp_eyefx/tpeye"
   ]
  },
  "models": {

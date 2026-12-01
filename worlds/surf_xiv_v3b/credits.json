@@ -367,11 +367,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal056C",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_sand_01",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal056C",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/sand_01",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 2
   },
@@ -947,10 +947,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_tile_facade",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_worn_tile_floor",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_tile_facade",
+   "url": "https://polyhaven.com/a/worn_tile_floor",
    "source": "polyhaven",
    "attribution": false,
    "uses": 11

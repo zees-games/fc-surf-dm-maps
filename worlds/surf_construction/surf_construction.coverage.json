@@ -5,13 +5,13 @@
  "sha256": "ad773270069a3bf459ccff82aaa83cf0d76015f96b90a49d39a3edea3f822466",
  "textures": {
   "looked_up": 18,
-  "drawn": 19,
+  "drawn": 18,
   "by_tier": {
    "addon": 13,
    "default": 5
   },
   "free_by_tier": {
-   "addon": 14,
+   "addon": 13,
    "default": 5
   },
   "nearest_photo": [
@@ -57,8 +57,8 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 5,
-   "input_unimplemented": 6,
+   "class_unsupported": 3,
+   "input_unimplemented": 2,
    "player_input": 1
   },
   "severity": {
@@ -67,8 +67,8 @@
    "player_input": "unsupported"
   },
   "classes": {
-   "approximated": 7,
-   "implemented": 28
+   "approximated": 3,
+   "implemented": 32
   }
  },
  "lists": {
@@ -91,25 +91,15 @@
   "links_unresolved": [],
   "inputs_unimplemented": [
    "ai_changetarget.Activate",
-   "env_hudhint.ShowHudHint",
-   "game_player_equip.Use",
-   "player_speedmod.ModifySpeed",
-   "player_weaponstrip.Strip",
-   "point_servercommand.Command"
+   "player_speedmod.ModifySpeed"
   ],
   "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:ai_changetarget (approximated)",
    "class_unsupported:player_speedmod (approximated)",
-   "class_unsupported:player_weaponstrip (approximated)",
-   "class_unsupported:point_tesla (approximated)",
    "class_unsupported:weapon_m249 (approximated)",
    "input_unimplemented:ai_changetarget.Activate",
-   "input_unimplemented:env_hudhint.ShowHudHint",
-   "input_unimplemented:game_player_equip.Use",
    "input_unimplemented:player_speedmod.ModifySpeed",
-   "input_unimplemented:player_weaponstrip.Strip",
-   "input_unimplemented:point_servercommand.Command",
    "player_input:setdamagefilter x4"
   ]
  },
@@ -121,9 +111,9 @@
   "classes_unmapped": 0,
   "keys_unmapped": 9,
   "links_unresolved": 0,
-  "inputs_unimplemented": 6,
+  "inputs_unimplemented": 2,
   "surfaces_opaque": 0,
-  "gameplay_lost": 12
+  "gameplay_lost": 6
  },
  "prop_fit": {}
 }

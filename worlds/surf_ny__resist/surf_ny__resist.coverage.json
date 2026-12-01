@@ -107,19 +107,17 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 2,
-   "input_unimplemented": 2,
+   "class_unsupported": 1,
    "volume_follows": 5
   },
   "severity": {
    "class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported",
    "volume_follows": "handled"
   },
   "classes": {
-   "approximated": 2,
+   "approximated": 1,
    "ignored": 1,
-   "implemented": 41
+   "implemented": 42
   }
  },
  "lists": {
@@ -154,16 +152,10 @@
    "weapon_xm1014.ammo"
   ],
   "links_unresolved": [],
-  "inputs_unimplemented": [
-   "func_rot_button.Press",
-   "game_player_equip.Use"
-  ],
+  "inputs_unimplemented": [],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unsupported:point_tesla (approximated)",
-   "class_unsupported:weapon_awp (approximated)",
-   "input_unimplemented:func_rot_button.Press",
-   "input_unimplemented:game_player_equip.Use"
+   "class_unsupported:weapon_awp (approximated)"
   ]
  },
  "counts": {
@@ -174,9 +166,9 @@
   "classes_unmapped": 0,
   "keys_unmapped": 23,
   "links_unresolved": 0,
-  "inputs_unimplemented": 2,
+  "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 4
+  "gameplay_lost": 1
  },
  "prop_fit": {}
 }

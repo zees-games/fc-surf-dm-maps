@@ -5,13 +5,13 @@
  "sha256": "25e465721043970a502e936ea039890f2a36d98b26d805827e8181416582113a",
  "textures": {
   "looked_up": 29,
-  "drawn": 32,
+  "drawn": 29,
   "by_tier": {
    "addon": 25,
    "default": 4
   },
   "free_by_tier": {
-   "addon": 28,
+   "addon": 25,
    "default": 4
   },
   "nearest_photo": [
@@ -65,19 +65,13 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 1,
-   "input_unimplemented": 1,
    "player_input": 2
   },
   "severity": {
-   "class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported",
    "player_input": "unsupported"
   },
   "classes": {
-   "approximated": 1,
-   "ignored": 1,
-   "implemented": 24
+   "implemented": 26
   }
  },
  "lists": {
@@ -105,13 +99,9 @@
    "game_player_equip.weapon_tmp"
   ],
   "links_unresolved": [],
-  "inputs_unimplemented": [
-   "game_player_equip.Use"
-  ],
+  "inputs_unimplemented": [],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unsupported:point_viewcontrol (ignored)",
-   "input_unimplemented:game_player_equip.Use",
    "player_input:color x3",
    "player_input:setdamagefilter x1"
   ]
@@ -124,9 +114,9 @@
   "classes_unmapped": 0,
   "keys_unmapped": 14,
   "links_unresolved": 0,
-  "inputs_unimplemented": 1,
+  "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 4
+  "gameplay_lost": 2
  },
  "prop_fit": {
   "fits": 54,

@@ -15,10 +15,12 @@
    "default": 5
   },
   "nearest_photo": [
+   "dev/dev_blendmeasure2",
    "dev/dev_measurebarrel",
    "dev/dev_measurecounter",
    "dev/dev_measurecrate03",
-   "dev/dev_measureswitch02"
+   "dev/dev_measureswitch02",
+   "dev/dev_measurewall01d"
   ]
  },
  "models": {
@@ -55,17 +57,17 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 12,
-   "input_unimplemented": 2
+   "class_unsupported": 11,
+   "input_unimplemented": 1
   },
   "severity": {
    "class_unsupported": "unsupported",
    "input_unimplemented": "unsupported"
   },
   "classes": {
-   "approximated": 14,
-   "ignored": 2,
-   "implemented": 36
+   "approximated": 11,
+   "ignored": 1,
+   "implemented": 40
   }
  },
  "lists": {
@@ -82,7 +84,6 @@
   ],
   "links_unresolved": [],
   "inputs_unimplemented": [
-   "env_entity_maker.ForceSpawn",
    "prop_physics.Wake"
   ],
   "surfaces_opaque": [
@@ -99,9 +100,7 @@
    "class_unsupported:ammo_762mm (approximated)",
    "class_unsupported:ammo_9mm (approximated)",
    "class_unsupported:ammo_buckshot (approximated)",
-   "class_unsupported:env_entity_maker (approximated)",
    "class_unsupported:item_assaultsuit (approximated)",
-   "input_unimplemented:env_entity_maker.ForceSpawn",
    "input_unimplemented:prop_physics.Wake"
   ]
  },
@@ -113,9 +112,9 @@
   "classes_unmapped": 0,
   "keys_unmapped": 4,
   "links_unresolved": 0,
-  "inputs_unimplemented": 2,
+  "inputs_unimplemented": 1,
   "surfaces_opaque": 1,
-  "gameplay_lost": 14
+  "gameplay_lost": 12
  },
  "prop_fit": {
   "rescaled": 13,

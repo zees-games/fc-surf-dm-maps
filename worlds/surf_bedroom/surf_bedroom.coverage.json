@@ -5,19 +5,18 @@
  "sha256": "b6240dc413ec8223a870454f8a6fc85685802c116210f46264025326abc4695c",
  "textures": {
   "looked_up": 37,
-  "drawn": 38,
+  "drawn": 34,
   "by_tier": {
    "addon": 9,
    "default": 7,
    "fallback": 21
   },
   "free_by_tier": {
-   "addon": 35,
+   "addon": 31,
    "default": 3
   },
   "nearest_photo": [
    "cs_havana/white",
-   "metal/standin_car",
    "models/props_c17/furniturefabric003a",
    "mytexes/blue",
    "mytexes/cards",
@@ -79,8 +78,7 @@
   "findings": {},
   "severity": {},
   "classes": {
-   "approximated": 1,
-   "implemented": 24
+   "implemented": 25
   }
  },
  "lists": {

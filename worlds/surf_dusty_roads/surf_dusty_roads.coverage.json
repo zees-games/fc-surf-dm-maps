@@ -5,13 +5,13 @@
  "sha256": "d64674c133f66674ffe5283f33500ee98ed5a2f1f63e6162f491063287cd3e84",
  "textures": {
   "looked_up": 59,
-  "drawn": 60,
+  "drawn": 59,
   "by_tier": {
    "addon": 26,
    "default": 33
   },
   "free_by_tier": {
-   "addon": 57,
+   "addon": 56,
    "default": 3
   },
   "nearest_photo": [
@@ -44,8 +44,8 @@
    "de_dust/templewall02e",
    "de_dust/templewall03",
    "de_dust/templewall03b",
-   "de_train/train_abombsite_01",
-   "metal/standin_pole"
+   "de_dust/templewall04a",
+   "de_train/train_abombsite_01"
   ]
  },
  "models": {
@@ -85,16 +85,14 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 2,
-   "input_unimplemented": 1
+   "class_unsupported": 1
   },
   "severity": {
-   "class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported"
+   "class_unsupported": "unsupported"
   },
   "classes": {
-   "ignored": 5,
-   "implemented": 43
+   "ignored": 3,
+   "implemented": 45
   }
  },
  "lists": {
@@ -110,16 +108,12 @@
    "game_player_equip.weapon_usp"
   ],
   "links_unresolved": [],
-  "inputs_unimplemented": [
-   "game_player_equip.use"
-  ],
+  "inputs_unimplemented": [],
   "surfaces_opaque": [
    "de_train/train_abombsite_01"
   ],
   "gameplay_lost": [
-   "class_unsupported:func_bomb_target (ignored)",
-   "class_unsupported:point_viewcontrol (ignored)",
-   "input_unimplemented:game_player_equip.use"
+   "class_unsupported:func_bomb_target (ignored)"
   ]
  },
  "counts": {
@@ -130,15 +124,15 @@
   "classes_unmapped": 0,
   "keys_unmapped": 4,
   "links_unresolved": 0,
-  "inputs_unimplemented": 1,
+  "inputs_unimplemented": 0,
   "surfaces_opaque": 1,
-  "gameplay_lost": 3
+  "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 168,
-  "fits": 173,
+  "rescaled": 178,
+  "fits": 176,
   "boxed": 11,
-  "unmeasured": 85,
+  "unmeasured": 75,
   "fitted_in": 7
  }
 }

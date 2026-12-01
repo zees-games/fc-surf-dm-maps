@@ -5,13 +5,13 @@
  "sha256": "59906c79e6e257cb6da02380df94bf5ac0a547d67ca0ad3b824430e84f79028b",
  "textures": {
   "looked_up": 9,
-  "drawn": 9,
+  "drawn": 8,
   "by_tier": {
    "addon": 7,
    "default": 2
   },
   "free_by_tier": {
-   "addon": 7,
+   "addon": 6,
    "default": 2
   },
   "nearest_photo": []
@@ -76,15 +76,10 @@
   "unresolved": 0
  },
  "gameplay": {
-  "findings": {
-   "class_unsupported": 1
-  },
-  "severity": {
-   "class_unsupported": "unsupported"
-  },
+  "findings": {},
+  "severity": {},
   "classes": {
-   "approximated": 2,
-   "implemented": 29
+   "implemented": 31
   }
  },
  "lists": {
@@ -109,9 +104,7 @@
   "links_unresolved": [],
   "inputs_unimplemented": [],
   "surfaces_opaque": [],
-  "gameplay_lost": [
-   "class_unsupported:point_tesla (approximated)"
-  ]
+  "gameplay_lost": []
  },
  "counts": {
   "textures_unmapped": 0,
@@ -123,7 +116,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 1
+  "gameplay_lost": 0
  },
  "prop_fit": {}
 }

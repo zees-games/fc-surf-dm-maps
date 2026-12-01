@@ -5,14 +5,14 @@
  "sha256": "15e3e4c34ee5b3b7eff134a1945ab5b48885742586d9226086aaaedaef4ce331",
  "textures": {
   "looked_up": 149,
-  "drawn": 155,
+  "drawn": 153,
   "by_tier": {
    "addon": 87,
    "default": 48,
    "fallback": 14
   },
   "free_by_tier": {
-   "addon": 138,
+   "addon": 136,
    "default": 17
   },
   "nearest_photo": [
@@ -179,8 +179,8 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 4,
-   "input_unimplemented": 7,
+   "class_unsupported": 3,
+   "input_unimplemented": 2,
    "player_input": 1,
    "target_dangling": 22,
    "teleport_dangling": 2,
@@ -195,9 +195,9 @@
    "volume_follows": "handled"
   },
   "classes": {
-   "approximated": 4,
+   "approximated": 1,
    "ignored": 2,
-   "implemented": 55
+   "implemented": 58
   }
  },
  "lists": {
@@ -281,29 +281,18 @@
    "trigger_teleport.OnStartTouch->fade_eternal"
   ],
   "inputs_unimplemented": [
-   "env_hudhint.HideHudHint",
-   "env_hudhint.ShowHudHint",
    "env_screenoverlay.StopOverlays",
-   "func_button.Press",
-   "func_conveyor.SetSpeed",
-   "func_rot_button.Press",
-   "game_player_equip.Use"
+   "func_conveyor.SetSpeed"
   ],
   "surfaces_opaque": [
    "de_train/train_bombsite_arrow_01"
   ],
   "gameplay_lost": [
-   "class_unsupported:env_laser (approximated)",
    "class_unsupported:func_bomb_target (ignored)",
    "class_unsupported:func_buyzone (ignored)",
    "class_unsupported:trigger_wind (approximated)",
-   "input_unimplemented:env_hudhint.HideHudHint",
-   "input_unimplemented:env_hudhint.ShowHudHint",
    "input_unimplemented:env_screenoverlay.StopOverlays",
-   "input_unimplemented:func_button.Press",
    "input_unimplemented:func_conveyor.SetSpeed",
-   "input_unimplemented:func_rot_button.Press",
-   "input_unimplemented:game_player_equip.Use",
    "player_input:color x30"
   ]
  },
@@ -315,9 +304,9 @@
   "classes_unmapped": 0,
   "keys_unmapped": 38,
   "links_unresolved": 15,
-  "inputs_unimplemented": 7,
+  "inputs_unimplemented": 2,
   "surfaces_opaque": 1,
-  "gameplay_lost": 12
+  "gameplay_lost": 6
  },
  "prop_fit": {
   "fits": 16,

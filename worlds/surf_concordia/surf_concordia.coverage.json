@@ -5,13 +5,13 @@
  "sha256": "ce2bc666df181a42b91e2353832da4ea300b763b3cf6c7cd0cd00b61add941e1",
  "textures": {
   "looked_up": 30,
-  "drawn": 49,
+  "drawn": 48,
   "by_tier": {
    "addon": 14,
    "default": 16
   },
   "free_by_tier": {
-   "addon": 45,
+   "addon": 44,
    "default": 4
   },
   "nearest_photo": [
@@ -21,7 +21,6 @@
    "concrete/concrete_ext_14b",
    "concrete/concrete_floor_02_blue",
    "concrete/concrete_floor_05",
-   "concrete/concrete_floor_06",
    "concrete/vertigo_concretefloora",
    "effects/combinemuzzle2_dark",
    "lights/white002",

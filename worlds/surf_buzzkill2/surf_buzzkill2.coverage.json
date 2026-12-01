@@ -5,18 +5,19 @@
  "sha256": "48b59abe9ea42a71425cfbd04c4a18faea6d98ee79a3f863b9cbdc17d18341c3",
  "textures": {
   "looked_up": 20,
-  "drawn": 20,
+  "drawn": 18,
   "by_tier": {
    "addon": 13,
    "default": 6,
    "fallback": 1
   },
   "free_by_tier": {
-   "addon": 16,
+   "addon": 14,
    "default": 4
   },
   "nearest_photo": [
-   "de_dust/ducrtlrgsd"
+   "de_dust/ducrtlrgsd",
+   "de_dust/picrate2"
   ]
  },
  "models": {
@@ -56,17 +57,14 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 4,
-   "input_unimplemented": 1
+   "class_unsupported": 2
   },
   "severity": {
-   "class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported"
+   "class_unsupported": "unsupported"
   },
   "classes": {
-   "approximated": 1,
-   "ignored": 7,
-   "implemented": 36
+   "ignored": 6,
+   "implemented": 38
   }
  },
  "lists": {
@@ -85,19 +83,14 @@
    "weapon_scout.ammo"
   ],
   "links_unresolved": [],
-  "inputs_unimplemented": [
-   "env_entity_maker.ForceSpawn"
-  ],
+  "inputs_unimplemented": [],
   "surfaces_opaque": [
    "decals/decalmetalspeaker002a",
    "halflife/c1a3yellow"
   ],
   "gameplay_lost": [
-   "class_unsupported:env_entity_maker (approximated)",
    "class_unsupported:func_bomb_target (ignored)",
-   "class_unsupported:func_buyzone (ignored)",
-   "class_unsupported:point_viewcontrol (ignored)",
-   "input_unimplemented:env_entity_maker.ForceSpawn"
+   "class_unsupported:func_buyzone (ignored)"
   ]
  },
  "counts": {
@@ -108,9 +101,9 @@
   "classes_unmapped": 0,
   "keys_unmapped": 5,
   "links_unresolved": 0,
-  "inputs_unimplemented": 1,
+  "inputs_unimplemented": 0,
   "surfaces_opaque": 2,
-  "gameplay_lost": 5
+  "gameplay_lost": 2
  },
  "prop_fit": {
   "rescaled": 12,

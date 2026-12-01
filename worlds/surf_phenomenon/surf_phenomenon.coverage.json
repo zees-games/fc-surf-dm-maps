@@ -5,19 +5,18 @@
  "sha256": "d1ec101b41280628e5da926c4a8203f38343444dcb8304cbdc74b4bf369145f7",
  "textures": {
   "looked_up": 11,
-  "drawn": 11,
+  "drawn": 10,
   "by_tier": {
    "addon": 7,
    "default": 3,
    "fallback": 1
   },
   "free_by_tier": {
-   "addon": 8,
+   "addon": 7,
    "default": 3
   },
   "nearest_photo": [
-   "effects/ar2_altfire1",
-   "nature/water_dx70_beneath"
+   "effects/ar2_altfire1"
   ]
  },
  "models": {
@@ -83,15 +82,10 @@
   "unresolved": 0
  },
  "gameplay": {
-  "findings": {
-   "class_unsupported": 1
-  },
-  "severity": {
-   "class_unsupported": "unsupported"
-  },
+  "findings": {},
+  "severity": {},
   "classes": {
-   "ignored": 1,
-   "implemented": 30
+   "implemented": 31
   }
  },
  "lists": {
@@ -119,9 +113,7 @@
   "links_unresolved": [],
   "inputs_unimplemented": [],
   "surfaces_opaque": [],
-  "gameplay_lost": [
-   "class_unsupported:point_viewcontrol (ignored)"
-  ]
+  "gameplay_lost": []
  },
  "counts": {
   "textures_unmapped": 1,
@@ -133,7 +125,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 1
+  "gameplay_lost": 0
  },
  "prop_fit": {
   "rescaled": 4,

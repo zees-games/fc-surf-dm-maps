@@ -5,13 +5,13 @@
  "sha256": "84d8c3704d95eac07a2a7d93e227f5e4efe881ef26b0369bb8b464c96216c0cd",
  "textures": {
   "looked_up": 28,
-  "drawn": 28,
+  "drawn": 26,
   "by_tier": {
    "addon": 22,
    "default": 6
   },
   "free_by_tier": {
-   "addon": 24,
+   "addon": 22,
    "default": 4
   },
   "nearest_photo": [
@@ -61,18 +61,11 @@
   "unresolved": 0
  },
  "gameplay": {
-  "findings": {
-   "class_unsupported": 1,
-   "input_unimplemented": 1
-  },
-  "severity": {
-   "class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported"
-  },
+  "findings": {},
+  "severity": {},
   "classes": {
-   "approximated": 2,
    "ignored": 2,
-   "implemented": 23
+   "implemented": 25
   }
  },
  "lists": {
@@ -89,14 +82,9 @@
    "weapon_m4a1.ammo"
   ],
   "links_unresolved": [],
-  "inputs_unimplemented": [
-   "env_entity_maker.ForceSpawn"
-  ],
+  "inputs_unimplemented": [],
   "surfaces_opaque": [],
-  "gameplay_lost": [
-   "class_unsupported:env_entity_maker (approximated)",
-   "input_unimplemented:env_entity_maker.ForceSpawn"
-  ]
+  "gameplay_lost": []
  },
  "counts": {
   "textures_unmapped": 0,
@@ -106,9 +94,9 @@
   "classes_unmapped": 0,
   "keys_unmapped": 5,
   "links_unresolved": 0,
-  "inputs_unimplemented": 1,
+  "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 2
+  "gameplay_lost": 0
  },
  "prop_fit": {
   "rescaled": 4,

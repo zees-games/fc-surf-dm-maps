@@ -5,14 +5,14 @@
  "sha256": "8efddb0d4a4f8f90857e27de47fb69903658448d440bd0697e9b0213146ea348",
  "textures": {
   "looked_up": 13,
-  "drawn": 13,
+  "drawn": 12,
   "by_tier": {
    "addon": 7,
    "default": 3,
    "fallback": 3
   },
   "free_by_tier": {
-   "addon": 10,
+   "addon": 9,
    "default": 3
   },
   "nearest_photo": [
@@ -84,7 +84,7 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 11,
+   "class_unsupported": 10,
    "input_unimplemented": 2
   },
   "severity": {
@@ -92,9 +92,9 @@
    "input_unimplemented": "unsupported"
   },
   "classes": {
-   "approximated": 11,
-   "ignored": 2,
-   "implemented": 29
+   "approximated": 9,
+   "ignored": 1,
+   "implemented": 32
   }
  },
  "lists": {
@@ -130,7 +130,6 @@
   ],
   "gameplay_lost": [
    "class_unsupported:func_buyzone (ignored)",
-   "class_unsupported:point_viewcontrol (ignored)",
    "class_unsupported:weapon_ak47 (approximated)",
    "class_unsupported:weapon_deagle (approximated)",
    "class_unsupported:weapon_m3 (approximated)",
@@ -154,7 +153,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 2,
   "surfaces_opaque": 1,
-  "gameplay_lost": 13
+  "gameplay_lost": 12
  },
  "prop_fit": {
   "unmeasured": 24,

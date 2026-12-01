@@ -19,7 +19,8 @@
    "dev/dev_measurecomputer01",
    "dev/dev_measurecrate03",
    "dev/dev_measuredoor01",
-   "dev/dev_measureswitch02"
+   "dev/dev_measureswitch02",
+   "dev/dev_measurewall01d"
   ]
  },
  "models": {

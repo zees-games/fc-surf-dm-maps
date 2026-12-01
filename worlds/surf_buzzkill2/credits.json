@@ -23,7 +23,7 @@
    "url": "https://polyhaven.com/a/sand_01",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 91
+   "uses": 92
   },
   {
    "kind": "texture",
@@ -44,16 +44,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 27
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_marble_01",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/marble_01",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "texture",
@@ -97,10 +87,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rectangular_facade_tiles",
+   "name": "pbr_herringbone_concrete_tile_03",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rectangular_facade_tiles",
+   "url": "https://polyhaven.com/a/herringbone_concrete_tile_03",
    "source": "polyhaven",
    "attribution": false,
    "uses": 5

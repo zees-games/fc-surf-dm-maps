@@ -5,13 +5,13 @@
  "sha256": "579e5cf27505a2c10d918f7077e418aaea2443920fd95c94e8686116876d5c61",
  "textures": {
   "looked_up": 109,
-  "drawn": 109,
+  "drawn": 99,
   "by_tier": {
    "addon": 80,
    "default": 29
   },
   "free_by_tier": {
-   "addon": 103,
+   "addon": 93,
    "default": 6
   },
   "nearest_photo": [
@@ -21,23 +21,13 @@
    "de_dust/rockwall_blend",
    "de_piranesi/marblefloor04",
    "de_prodigy/ceiling01",
-   "decals/infnum1",
-   "decals/infnum2",
-   "decals/infnum3",
-   "decals/infnum4",
-   "decals/infnum5",
-   "decals/infnum6",
-   "decals/infnum7",
-   "decals/infnum8",
-   "decals/infnum9",
    "metal/industrialbellbottomon02",
    "metal/metalwall001b_cheap",
    "metal/metalwall021a_cheap",
    "metal/metalwall042a",
    "metal/metalwall066a",
    "metal/metalwall068a",
-   "nature/dirtfloor003a",
-   "nature/water_canals_waterbeneath_clear"
+   "nature/dirtfloor003a"
   ]
  },
  "models": {
@@ -147,8 +137,8 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 11,
-   "input_unimplemented": 12,
+   "class_unsupported": 9,
+   "input_unimplemented": 7,
    "player_input": 1,
    "target_dangling": 10,
    "teleport_dangling": 1,
@@ -165,9 +155,9 @@
    "volume_key_unread": "unsupported"
   },
   "classes": {
-   "approximated": 13,
-   "ignored": 5,
-   "implemented": 65
+   "approximated": 8,
+   "ignored": 4,
+   "implemented": 71
   }
  },
  "lists": {
@@ -218,45 +208,33 @@
   ],
   "inputs_unimplemented": [
    "ai_changetarget.Activate",
-   "env_entity_maker.ForceSpawn",
-   "filter_activator_team.TestActivator",
-   "func_button.Press",
    "func_water_analog.Close",
    "func_water_analog.Open",
-   "game_player_equip.Use",
    "light.FadeToPattern",
    "light_spot.FadeToPattern",
    "logic_branch_listener.Test",
-   "point_hurt.Hurt",
-   "point_servercommand.Command"
+   "point_hurt.Hurt"
   ],
   "surfaces_opaque": [
    "models/props_combine/portalball001_sheet"
   ],
   "gameplay_lost": [
    "class_unsupported:ai_changetarget (approximated)",
-   "class_unsupported:env_entity_maker (approximated)",
    "class_unsupported:func_fish_pool (approximated)",
    "class_unsupported:item_assaultsuit (approximated)",
    "class_unsupported:logic_branch_listener (approximated)",
    "class_unsupported:logic_multicompare (ignored)",
    "class_unsupported:path_track (ignored)",
    "class_unsupported:player_speedmod (ignored)",
-   "class_unsupported:player_weaponstrip (ignored)",
    "class_unsupported:point_hurt (approximated)",
    "class_unsupported:weapon_hegrenade (approximated)",
    "input_unimplemented:ai_changetarget.Activate",
-   "input_unimplemented:env_entity_maker.ForceSpawn",
-   "input_unimplemented:filter_activator_team.TestActivator",
-   "input_unimplemented:func_button.Press",
    "input_unimplemented:func_water_analog.Close",
    "input_unimplemented:func_water_analog.Open",
-   "input_unimplemented:game_player_equip.Use",
    "input_unimplemented:light.FadeToPattern",
    "input_unimplemented:light_spot.FadeToPattern",
    "input_unimplemented:logic_branch_listener.Test",
    "input_unimplemented:point_hurt.Hurt",
-   "input_unimplemented:point_servercommand.Command",
    "player_input:sethealth x2",
    "volume_key_unread:func_water_analog.movedistance=384"
   ]
@@ -269,9 +247,9 @@
   "classes_unmapped": 0,
   "keys_unmapped": 28,
   "links_unresolved": 8,
-  "inputs_unimplemented": 12,
+  "inputs_unimplemented": 7,
   "surfaces_opaque": 1,
-  "gameplay_lost": 25
+  "gameplay_lost": 18
  },
  "prop_fit": {
   "unmeasured": 124,

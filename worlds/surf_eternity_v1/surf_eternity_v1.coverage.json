@@ -75,15 +75,10 @@
   "unresolved": 0
  },
  "gameplay": {
-  "findings": {
-   "class_unsupported": 1
-  },
-  "severity": {
-   "class_unsupported": "unsupported"
-  },
+  "findings": {},
+  "severity": {},
   "classes": {
-   "ignored": 1,
-   "implemented": 22
+   "implemented": 23
   }
  },
  "lists": {
@@ -111,9 +106,7 @@
   "surfaces_opaque": [
    "models/props_combine/portalball001_sheet"
   ],
-  "gameplay_lost": [
-   "class_unsupported:point_viewcontrol (ignored)"
-  ]
+  "gameplay_lost": []
  },
  "counts": {
   "textures_unmapped": 0,
@@ -125,7 +118,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 1,
-  "gameplay_lost": 1
+  "gameplay_lost": 0
  },
  "prop_fit": {}
 }
