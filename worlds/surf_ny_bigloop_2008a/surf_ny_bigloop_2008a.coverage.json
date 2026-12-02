@@ -5,18 +5,17 @@
  "sha256": "fc1ed83f2f8c1228327c413577b80e2c972442e8032682c2daf5655a93238031",
  "textures": {
   "looked_up": 8,
-  "drawn": 8,
+  "drawn": 7,
   "by_tier": {
    "addon": 5,
    "default": 3
   },
   "free_by_tier": {
-   "addon": 6,
+   "addon": 5,
    "default": 2
   },
   "nearest_photo": [
-   "cs_italy/marketwall01e",
-   "nature/water_dx70_beneath"
+   "cs_italy/marketwall01e"
   ]
  },
  "models": {

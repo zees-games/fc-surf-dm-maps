@@ -1,6 +1,6 @@
 {
  "id": "surf_ny_advance",
- "source": "surf_ny_advance.bsp",
+ "source": "source.bsp",
  "units": "genre units (Source units), Godot axes; x metres = x * 0.01905",
  "tier": 3,
  "bounds": {
@@ -1133,7 +1133,8 @@
    8195.62,
    1225.66
   ],
-  "yaw": 0.0
+  "yaw": 0.0,
+  "team": "blue"
  },
  "spawns": [
   {
@@ -1142,7 +1143,8 @@
     8195.62,
     1353.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "blue"
   },
   {
    "origin": [
@@ -1150,7 +1152,8 @@
     8195.62,
     1353.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "blue"
   },
   {
    "origin": [
@@ -1158,7 +1161,8 @@
     8195.62,
     1353.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "blue"
   },
   {
    "origin": [
@@ -1166,7 +1170,8 @@
     8195.62,
     1353.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "blue"
   },
   {
    "origin": [
@@ -1174,7 +1179,8 @@
     8195.62,
     1289.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "blue"
   },
   {
    "origin": [
@@ -1182,7 +1188,8 @@
     8195.62,
     1289.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "blue"
   },
   {
    "origin": [
@@ -1190,7 +1197,8 @@
     8195.62,
     1289.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "blue"
   },
   {
    "origin": [
@@ -1198,7 +1206,8 @@
     8195.62,
     1289.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "blue"
   },
   {
    "origin": [
@@ -1206,7 +1215,8 @@
     8195.62,
     1225.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "blue"
   },
   {
    "origin": [
@@ -1214,7 +1224,8 @@
     8195.62,
     1225.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "blue"
   },
   {
    "origin": [
@@ -1222,7 +1233,8 @@
     8195.62,
     1225.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "blue"
   },
   {
    "origin": [
@@ -1230,7 +1242,8 @@
     8195.62,
     1225.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "blue"
   },
   {
    "origin": [
@@ -1238,7 +1251,8 @@
     8195.62,
     1161.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "blue"
   },
   {
    "origin": [
@@ -1246,7 +1260,8 @@
     8195.62,
     1161.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "blue"
   },
   {
    "origin": [
@@ -1254,7 +1269,8 @@
     8195.62,
     1161.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "blue"
   },
   {
    "origin": [
@@ -1262,7 +1278,8 @@
     8195.62,
     1097.66
    ],
-   "yaw": 0.0
+   "yaw": -45.0,
+   "team": "blue"
   },
   {
    "origin": [
@@ -1270,7 +1287,8 @@
     8195.62,
     1097.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "blue"
   },
   {
    "origin": [
@@ -1278,7 +1296,8 @@
     8195.62,
     1097.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "blue"
   },
   {
    "origin": [
@@ -1286,7 +1305,8 @@
     8195.62,
     1353.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "red"
   },
   {
    "origin": [
@@ -1294,7 +1314,8 @@
     8195.62,
     1353.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "red"
   },
   {
    "origin": [
@@ -1302,7 +1323,8 @@
     8195.62,
     1353.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "red"
   },
   {
    "origin": [
@@ -1310,7 +1332,8 @@
     8195.62,
     1289.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "red"
   },
   {
    "origin": [
@@ -1318,7 +1341,8 @@
     8195.62,
     1289.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "red"
   },
   {
    "origin": [
@@ -1326,7 +1350,8 @@
     8195.62,
     1289.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "red"
   },
   {
    "origin": [
@@ -1334,7 +1359,8 @@
     8195.62,
     1225.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "red"
   },
   {
    "origin": [
@@ -1342,7 +1368,8 @@
     8195.62,
     1225.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "red"
   },
   {
    "origin": [
@@ -1350,7 +1377,8 @@
     8195.62,
     1225.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "red"
   },
   {
    "origin": [
@@ -1358,7 +1386,8 @@
     8195.62,
     1161.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "red"
   },
   {
    "origin": [
@@ -1366,7 +1395,8 @@
     8195.62,
     1161.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "red"
   },
   {
    "origin": [
@@ -1374,7 +1404,8 @@
     8195.62,
     1161.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "red"
   },
   {
    "origin": [
@@ -1382,7 +1413,8 @@
     8195.62,
     1353.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "red"
   },
   {
    "origin": [
@@ -1390,7 +1422,8 @@
     8195.62,
     1289.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "red"
   },
   {
    "origin": [
@@ -1398,7 +1431,8 @@
     8195.62,
     1225.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "red"
   },
   {
    "origin": [
@@ -1406,7 +1440,8 @@
     8195.62,
     1097.66
    ],
-   "yaw": 0.0
+   "yaw": 45.0,
+   "team": "red"
   },
   {
    "origin": [
@@ -1414,7 +1449,8 @@
     8195.62,
     1097.66
    ],
-   "yaw": 0.0
+   "yaw": 0.0,
+   "team": "red"
   },
   {
    "origin": [
@@ -1422,15 +1458,8 @@
     8195.62,
     1097.66
    ],
-   "yaw": 0.0
-  },
-  {
-   "origin": [
-    544.0,
-    8784.0,
-    1400.0
-   ],
-   "yaw": -63.0
+   "yaw": 0.0,
+   "team": "red"
   }
  ],
  "min_zone_thickness": 192.0,
@@ -18630,12 +18659,270 @@
    }
   ]
  },
- "author": "faj",
- "kind": "arena",
- "notes": "Credit only, and deliberately no zones: a race-and-fight surf round, not a timed route. 18 team spawns a side, 6 game_player_equip, four func_rot_buttons and a cart (death_kart, deposit_cart); its 71 trigger_teleports aim at nine section starts (p1s1..p3s3) and a last room (p4), and ten start-disabled jail_dest_* teleports that the round enables over each section once somebody wins. This importer runs no outputs, so there is no route to time without inventing one. gb-maps-2. Not published.",
  "modes": [
   "ffa",
   "tdm",
   "gungame"
+ ],
+ "author": "faj",
+ "kind": "arena",
+ "notes": "Combat surf map for game-fatal-contact (owner's Surf Combat list): the map's own spawns; textures and models are free replacements; published as a credited community map with a removal offer.",
+ "ffa_spawns": [
+  {
+   "origin": [
+    1010.6,
+    8193.0,
+    534.4
+   ],
+   "yaw": 45.0
+  },
+  {
+   "origin": [
+    1483.0,
+    8190.4,
+    586.9
+   ],
+   "yaw": 157.5
+  },
+  {
+   "origin": [
+    538.2,
+    8193.0,
+    586.9
+   ],
+   "yaw": -90.0
+  },
+  {
+   "origin": [
+    1010.6,
+    8193.0,
+    1636.7
+   ],
+   "yaw": 22.5
+  },
+  {
+   "origin": [
+    1220.6,
+    8193.0,
+    796.9
+   ],
+   "yaw": 90.0
+  },
+  {
+   "origin": [
+    800.6,
+    8190.4,
+    796.9
+   ],
+   "yaw": -45.0
+  },
+  {
+   "origin": [
+    1483.0,
+    8193.0,
+    849.3
+   ],
+   "yaw": 135.0
+  },
+  {
+   "origin": [
+    538.2,
+    8190.4,
+    849.3
+   ],
+   "yaw": -90.0
+  },
+  {
+   "origin": [
+    1273.1,
+    8190.4,
+    1584.3
+   ],
+   "yaw": 45.0
+  },
+  {
+   "origin": [
+    800.6,
+    8190.4,
+    1584.3
+   ],
+   "yaw": -45.0
+  },
+  {
+   "origin": [
+    1010.6,
+    8190.4,
+    1111.8
+   ],
+   "yaw": -180.0
+  },
+  {
+   "origin": [
+    748.1,
+    8193.0,
+    586.9
+   ],
+   "yaw": -180.0
+  },
+  {
+   "origin": [
+    1010.6,
+    8190.4,
+    796.9
+   ],
+   "yaw": -67.5
+  },
+  {
+   "origin": [
+    1273.1,
+    8190.4,
+    586.9
+   ],
+   "yaw": 112.5
+  },
+  {
+   "origin": [
+    1010.6,
+    8193.0,
+    1426.8
+   ],
+   "yaw": -45.0
+  },
+  {
+   "origin": [
+    1010.6,
+    8190.4,
+    1269.3
+   ],
+   "yaw": 45.0
+  },
+  {
+   "origin": [
+    695.6,
+    8193.0,
+    954.3
+   ],
+   "yaw": -67.5
+  },
+  {
+   "origin": [
+    1115.6,
+    8190.4,
+    1531.8
+   ],
+   "yaw": -22.5
+  },
+  {
+   "origin": [
+    1115.6,
+    8190.4,
+    639.4
+   ],
+   "yaw": 135.0
+  },
+  {
+   "origin": [
+    1325.6,
+    8193.0,
+    901.8
+   ],
+   "yaw": 67.5
+  },
+  {
+   "origin": [
+    643.1,
+    8190.4,
+    744.4
+   ],
+   "yaw": -157.5
+  },
+  {
+   "origin": [
+    1378.1,
+    8193.0,
+    744.4
+   ],
+   "yaw": 90.0
+  },
+  {
+   "origin": [
+    905.6,
+    8190.4,
+    691.9
+   ],
+   "yaw": -22.5
+  },
+  {
+   "origin": [
+    695.6,
+    8190.4,
+    1479.3
+   ],
+   "yaw": 0.0
+  },
+  {
+   "origin": [
+    1378.1,
+    8190.4,
+    1479.3
+   ],
+   "yaw": 0.0
+  },
+  {
+   "origin": [
+    1168.1,
+    8190.4,
+    1111.8
+   ],
+   "yaw": 112.5
+  },
+  {
+   "origin": [
+    853.1,
+    8193.0,
+    1479.3
+   ],
+   "yaw": -45.0
+  },
+  {
+   "origin": [
+    1220.6,
+    8193.0,
+    1479.3
+   ],
+   "yaw": 45.0
+  },
+  {
+   "origin": [
+    1430.6,
+    8190.4,
+    954.3
+   ],
+   "yaw": 67.5
+  },
+  {
+   "origin": [
+    958.1,
+    8190.4,
+    1531.8
+   ],
+   "yaw": 22.5
+  },
+  {
+   "origin": [
+    853.1,
+    8193.0,
+    901.8
+   ],
+   "yaw": -67.5
+  },
+  {
+   "origin": [
+    1168.1,
+    8190.4,
+    901.8
+   ],
+   "yaw": 22.5
+  }
  ]
 }
