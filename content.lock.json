@@ -111,9 +111,9 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_bathroom_final",
 			"into": "maps/surf_bathroom_final",
 			"kind": "store",
-			"manifest_sha256": "ae142450efe704f86b65aabd386c1c3aca853aaf5546dcb115b7ddd4797efabb",
+			"manifest_sha256": "80d8c3a03398031f46f5d47b04d4ef0e56c114ce989b76e8b039f2ee39b33d82",
 			"optional": true,
-			"version": "1.2.6"
+			"version": "1.2.7"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_bedroom",
@@ -399,17 +399,17 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_ny_advance",
 			"into": "maps/surf_ny_advance",
 			"kind": "store",
-			"manifest_sha256": "8131f13e7133e21579453bfc2839c69332ffedc0f5454f3c433d53b3135ad280",
+			"manifest_sha256": "0f171b1675956539f6365c8f5523239fa7097a2cef7d6d07971e5fd8ed24bcc7",
 			"optional": true,
-			"version": "1.2.6"
+			"version": "1.2.7"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_ny_bigloop_2008a",
 			"into": "maps/surf_ny_bigloop_2008a",
 			"kind": "store",
-			"manifest_sha256": "a2835d454cba4966b94844b47779822438e6d9c31d64f9e2aec2aa3ceab80576",
+			"manifest_sha256": "fa2efad8d4643110111a1a175f447d3dcb6e71b46a48cb198739c4245e1fca59",
 			"optional": true,
-			"version": "1.2.6"
+			"version": "1.2.7"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_ny_exploder_prime",
@@ -479,9 +479,9 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_rebel_resistance_final3",
 			"into": "maps/surf_rebel_resistance_final3",
 			"kind": "store",
-			"manifest_sha256": "908c7b295ac663a7bd81a76075806d7eb7f63eb5f67da645a7b2eb82139c29b0",
+			"manifest_sha256": "a78d7ebad5d24833de693b2d6be7cefa07a38aaec53e3b0afb2b80f8e616ba0f",
 			"optional": true,
-			"version": "1.2.6"
+			"version": "1.2.7"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_skate_park_v2",
@@ -567,9 +567,9 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_torque2",
 			"into": "maps/surf_torque2",
 			"kind": "store",
-			"manifest_sha256": "eea21c647f22c4468cafc4105c1d13e28431417a80aa99eea42a51ac8872dc63",
+			"manifest_sha256": "bb3104d718758bc9b0c4782a8931ef8c59c76f716c92c347a8394195e4c87561",
 			"optional": true,
-			"version": "1.2.6"
+			"version": "1.2.7"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_velocity",
