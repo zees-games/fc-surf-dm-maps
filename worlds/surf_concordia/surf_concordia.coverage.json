@@ -5,13 +5,13 @@
  "sha256": "ce2bc666df181a42b91e2353832da4ea300b763b3cf6c7cd0cd00b61add941e1",
  "textures": {
   "looked_up": 30,
-  "drawn": 48,
+  "drawn": 32,
   "by_tier": {
    "addon": 14,
    "default": 16
   },
   "free_by_tier": {
-   "addon": 44,
+   "addon": 28,
    "default": 4
   },
   "nearest_photo": [
@@ -24,25 +24,9 @@
    "concrete/vertigo_concretefloora",
    "effects/combinemuzzle2_dark",
    "lights/white002",
-   "models/models/razermodels/concordiaramp_3/concretefloor008a",
    "models/models/razermodels/concordiaramp_3/infwllf2",
-   "models/models/razermodels/concordiaramp_3/train_metalceiling_02",
-   "models/razermodels/concordiaboost1/train_metalceiling_02",
-   "models/razermodels/concordiaboost2/concretefloor008a",
-   "models/razermodels/concordiaboost2/train_metalceiling_02",
-   "models/razermodels/concordiaboost3/train_metalceiling_02",
-   "models/razermodels/concordiaboost4/train_metalceiling_02",
-   "models/razermodels/concordiaboost5/train_metalceiling_02",
-   "models/razermodels/concordiaramp5/concretefloor008a",
    "models/razermodels/concordiaramp5/infwllf2",
-   "models/razermodels/concordiaramp5/train_metalceiling_02",
-   "models/razermodels/concordiaramp_2/concretefloor008a",
    "models/razermodels/concordiaramp_2/infwllf2",
-   "models/razermodels/concordiaramp_2/train_metalceiling_02",
-   "models/razermodels/explodingprimus01/nuke_metaltrims_01",
-   "models/razermodels/explodingprimus01/train_metalceiling_02",
-   "models/razermodels/razer_logo448x208/metalcombine002",
-   "models/razermodels/razer_logo448x208/train_metalceiling_02",
    "nature/blend_grass_gravel_02_wvt_patch",
    "stone/infwllf2"
   ]
