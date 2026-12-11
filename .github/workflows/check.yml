@@ -24,7 +24,7 @@ jobs:
               with:
                   repository: gamespice-platform/bootstrap
                   path: gs-bootstrap-src
-            - run: gs-bootstrap-src/tools/fetch_lock.sh content.lock.json --root . --jobs 16
+            - run: gs-bootstrap-src/tools/fetch_lock.sh content.lock.json --root . --jobs 4 || gs-bootstrap-src/tools/fetch_lock.sh content.lock.json --root . --jobs 2
             - run: python3 tools/build_provides.py --check
               env:
                   GS_MAP_CONVERT_PATH: gs-map-convert-src
@@ -51,7 +51,7 @@ jobs:
               with:
                   repository: gamespice-platform/bootstrap
                   path: gs-bootstrap-src
-            - run: gs-bootstrap-src/tools/fetch_lock.sh content.lock.json --root . --jobs 16
+            - run: gs-bootstrap-src/tools/fetch_lock.sh content.lock.json --root . --jobs 4 || gs-bootstrap-src/tools/fetch_lock.sh content.lock.json --root . --jobs 2
             - run: python3 tools/check_playable.py
               env:
                   GS_MAP_CONVERT_PATH: gs-map-convert-src
