@@ -111,9 +111,9 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_bathroom_final",
 			"into": "maps/surf_bathroom_final",
 			"kind": "store",
-			"manifest_sha256": "80d8c3a03398031f46f5d47b04d4ef0e56c114ce989b76e8b039f2ee39b33d82",
+			"manifest_sha256": "95d6679adbbab6ca22c3f3a314990948fa36f74d6fb6174fedfb7d119ae07621",
 			"optional": true,
-			"version": "1.2.7"
+			"version": "1.2.8"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_bedroom",
