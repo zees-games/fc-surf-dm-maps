@@ -5,14 +5,14 @@
  "sha256": "f3f249b3f8fbfe400c05195bf0adf4149d2af3990848b14deca436c55e735cac",
  "textures": {
   "looked_up": 87,
-  "drawn": 90,
+  "drawn": 89,
   "by_tier": {
    "addon": 30,
    "default": 57
   },
   "free_by_tier": {
    "addon": 81,
-   "default": 9
+   "default": 8
   },
   "nearest_photo": [
    "building_template/building_template002j",
@@ -209,8 +209,8 @@
   "gameplay_lost": 8
  },
  "prop_fit": {
-  "rescaled": 17,
-  "boxed": 2,
+  "rescaled": 27,
+  "boxed": 12,
   "unmeasured": 18,
   "rescaled_upright": 1,
   "fits": 10
