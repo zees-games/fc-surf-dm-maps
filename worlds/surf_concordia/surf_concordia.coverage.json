@@ -7,8 +7,9 @@
   "looked_up": 30,
   "drawn": 32,
   "by_tier": {
-   "addon": 14,
-   "default": 16
+   "addon": 13,
+   "default": 16,
+   "map": 1
   },
   "free_by_tier": {
    "addon": 28,
@@ -21,7 +22,6 @@
    "concrete/concrete_ext_14b",
    "concrete/concrete_floor_02_blue",
    "concrete/concrete_floor_05",
-   "concrete/vertigo_concretefloora",
    "effects/combinemuzzle2_dark",
    "lights/white002",
    "models/models/razermodels/concordiaramp_3/infwllf2",

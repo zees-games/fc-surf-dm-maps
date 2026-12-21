@@ -77,13 +77,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Terrazzo010",
+   "name": "pbr_Concrete002",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Terrazzo010",
+   "url": "https://ambientcg.com/view?id=Concrete002",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 192
+   "uses": 200
   },
   {
    "kind": "texture",
@@ -117,10 +117,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Tiles071",
+   "name": "pbr_Fabric032",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles071",
+   "url": "https://ambientcg.com/view?id=Fabric032",
    "source": "ambientCG",
    "attribution": false,
    "uses": 10
@@ -152,16 +152,6 @@
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/concrete_pavement_02",
    "source": "polyhaven",
-   "attribution": false,
-   "uses": 8
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Concrete002",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete002",
-   "source": "ambientCG",
    "attribution": false,
    "uses": 8
   },
