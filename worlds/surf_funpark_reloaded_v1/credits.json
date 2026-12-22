@@ -7,21 +7,21 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Concrete042B",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_dirty_concrete",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete042B",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/dirty_concrete",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 118
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedMetal009",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_caution_yellow",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedMetal009",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
+   "source": "GameSpice",
    "attribution": false,
    "uses": 12
   },
@@ -67,50 +67,40 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_sand_01",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/sand_01",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 495
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_plastered_wall_04",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/plastered_wall_04",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 68
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Gravel031",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=Gravel031",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 307
+   "uses": 802
   },
   {
    "kind": "texture",
-   "name": "pbr_beige_wall_001",
-   "author": "Dimitrios Savva, Rico Cilliers",
+   "name": "pbr_PaintedPlaster015",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/beige_wall_001",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster015",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 68
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_plaster_stone_wall_01",
+   "author": "Charlotte Baglioni",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/plaster_stone_wall_01",
    "source": "polyhaven",
    "attribution": false,
    "uses": 281
   },
   {
    "kind": "texture",
-   "name": "pbr_rough_plaster_brick_02",
+   "name": "pbr_rough_plaster_brick_04",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rough_plaster_brick_02",
+   "url": "https://polyhaven.com/a/rough_plaster_brick_04",
    "source": "polyhaven",
    "attribution": false,
    "uses": 167
@@ -177,11 +167,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Bricks053",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_white_sandstone_blocks_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Bricks053",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/white_sandstone_blocks_02",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 27
   },

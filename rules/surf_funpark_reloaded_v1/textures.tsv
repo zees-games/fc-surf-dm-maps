@@ -1,8 +1,14 @@
-# Map tier for surf_funpark_reloaded_v1: flat black took grey gravel on the largest area, brick walls took mosaic tile and pitted plaster,
-# the smooth sand wall took ashlar, the gravel floor flat ripples, the dark metal wall speckled sheet.
-cs_italy/black	pbr_Asphalt027A	#303030
-de_dust/residbwall01	pbr_rough_plaster_brick_02	
-de_dust/residbwall01a	pbr_rough_plaster_brick_02	
-de_dust/residbwall04	pbr_beige_wall_001	
+# Map tier for surf_funpark_reloaded_v1, picked against the original: flat black stays near black, the fine brown sand floors take fine gravel,
+# the tan mottled wall pitted plaster, the small-brick walls low-contrast plaster brick, the temple wall sandstone blocks,
+# the floor stained dark concrete, the ceiling peeling grey plaster, the dark metal wall speckled sheet.
+cs_italy/black	pbr_Asphalt027A	#141414
+de_dust/residbwall01	pbr_rough_plaster_brick_04	
+de_dust/residbwall01a	pbr_rough_plaster_brick_04	
+de_dust/residbwall04	pbr_plaster_stone_wall_01	
+de_dust/groundsand_blend	pbr_Gravel031	#ece4cc
+de_dust/groundsand03	pbr_Gravel031	#ece4cc
 de_dust/groundsand03a	pbr_Gravel031	
+de_dust/templewall02	pbr_white_sandstone_blocks_02	#f4e4c0
+concrete/concretefloor008a	pbr_dirty_concrete	#80786a
+concrete/concreteceiling001a	pbr_PaintedPlaster015	
 metal/citadel_metalwall078a	pbr_Metal027	
