@@ -27,16 +27,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_CorrugatedSteel008A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=CorrugatedSteel008A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 35
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Concrete035",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -54,16 +44,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 67
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Fabric070",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Fabric070",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 13
   },
   {
    "kind": "texture",
@@ -173,7 +153,7 @@
    "url": "https://ambientcg.com/view?id=Concrete008",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 215
+   "uses": 244
   },
   {
    "kind": "texture",
@@ -227,16 +207,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_DiamondPlate006A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=DiamondPlate006A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 66
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Metal046B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -283,7 +253,7 @@
    "url": "https://polyhaven.com/a/concrete_tiles_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 224
+   "uses": 251
   },
   {
    "kind": "texture",
@@ -303,7 +273,7 @@
    "url": "https://ambientcg.com/view?id=Paint001",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 46
+   "uses": 5
   },
   {
    "kind": "texture",
@@ -417,26 +387,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Tiles091",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles091",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 27
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_rock_tile_floor",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rock_tile_floor",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 29
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Rock060",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -514,16 +464,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 8
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_SheetMetal003",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=SheetMetal003",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 25
   },
   {
    "kind": "texture",
@@ -762,6 +702,16 @@
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/brown_planks_09",
    "source": "polyhaven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_SheetMetal003",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=SheetMetal003",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 2
   },

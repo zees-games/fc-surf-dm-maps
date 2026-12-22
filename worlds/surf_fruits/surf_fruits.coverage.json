@@ -7,29 +7,23 @@
   "looked_up": 131,
   "drawn": 124,
   "by_tier": {
-   "addon": 61,
+   "addon": 58,
    "default": 50,
-   "map": 20
+   "map": 23
   },
   "free_by_tier": {
-   "addon": 98,
+   "addon": 92,
    "default": 23
   },
   "nearest_photo": [
-   "360g/kiwi",
-   "color/golden yellow",
-   "color/green yellow",
    "cs_havana/floor02",
    "cs_italy/cellarwall01",
-   "cs_italy/orange",
    "custom/banana",
-   "custom/lemon",
    "custom/lemonsliced",
    "custom/lime",
    "custom/limesliced",
    "customs/fr\u00fcchte/jackfrucht",
    "customs/logos/spraylogo",
-   "customs/orange",
    "de_dust/rockwall_blend",
    "halflife/+0~white",
    "icecreamlock/rainbow1",
