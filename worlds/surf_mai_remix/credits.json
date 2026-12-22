@@ -7,21 +7,21 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_PavingStones025",
+   "name": "pbr_Rock022",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones025",
+   "url": "https://ambientcg.com/view?id=Rock022",
    "source": "ambientCG",
    "attribution": false,
    "uses": 92
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock021",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_white_sandstone_blocks_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock021",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/white_sandstone_blocks_02",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 46
   },
@@ -57,10 +57,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_slab_tiles",
-   "author": "Dario Barresi, Dimitrios Savva",
+   "name": "pbr_granite_tile",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/slab_tiles",
+   "url": "https://polyhaven.com/a/granite_tile",
    "source": "polyhaven",
    "attribution": false,
    "uses": 37
@@ -73,7 +73,7 @@
    "url": "https://polyhaven.com/a/blue_plaster_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 30
+   "uses": 19
   },
   {
    "kind": "texture",

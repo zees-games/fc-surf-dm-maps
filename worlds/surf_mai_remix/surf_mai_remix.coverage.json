@@ -5,21 +5,20 @@
  "sha256": "f6faca2893c94e38c3c0b298bb14bf7e92572052d636638a86aba42d77204190",
  "textures": {
   "looked_up": 24,
-  "drawn": 24,
+  "drawn": 22,
   "by_tier": {
-   "addon": 15,
-   "default": 9
+   "addon": 13,
+   "default": 8,
+   "map": 3
   },
   "free_by_tier": {
-   "addon": 19,
+   "addon": 17,
    "default": 5
   },
   "nearest_photo": [
    "de_train/train_abombsite_02",
    "effects/bluelaser1",
-   "halflife/c3a2a_telred1d",
-   "nature/cavewall005a",
-   "nature/water_dx70_beneath"
+   "halflife/c3a2a_telred1d"
   ]
  },
  "models": {
@@ -91,7 +90,6 @@
  },
  "prop_fit": {
   "rescaled": 11,
-  "unmeasured": 6,
-  "fits": 11
+  "fits": 17
  }
 }
