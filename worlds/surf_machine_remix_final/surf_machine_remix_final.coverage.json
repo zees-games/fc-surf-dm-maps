@@ -7,13 +7,13 @@
   "looked_up": 22,
   "drawn": 20,
   "by_tier": {
-   "addon": 7,
+   "addon": 4,
    "default": 10,
-   "map": 5
+   "map": 8
   },
   "free_by_tier": {
-   "addon": 14,
-   "default": 6
+   "addon": 13,
+   "default": 7
   },
   "nearest_photo": [
    "building_template/building_template022a",
@@ -144,9 +144,7 @@
   ],
   "links_unresolved": [],
   "inputs_unimplemented": [],
-  "surfaces_opaque": [
-   "models/props_combine/portalball001_sheet"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:func_buyzone (ignored)",
    "class_unsupported:path_track (ignored)"
@@ -161,13 +159,13 @@
   "keys_unmapped": 18,
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 2
  },
  "prop_fit": {
-  "rescaled": 45,
+  "rescaled": 41,
   "boxed": 5,
-  "fitted_in": 8,
-  "fits": 18
+  "fitted_in": 4,
+  "fits": 22
  }
 }

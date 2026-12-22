@@ -1,6 +1,9 @@
-# Map tier: the colour match drew the black/tan checker as plain granite, the plain concrete wall as lined cladding, the floor as mouldy concrete, the dark-square white floor as brickwork and flat black as light gravel.
+# Map tier: the colour match drew the black/tan checker as plain granite, the plain concrete wall as lined cladding, the floor as mouldy concrete, the dark-square white floor as brickwork and flat black as light gravel. Also: rusty spots on the plain dark floor, rusty yellow metal for the green glow ball, corrugated iron for the grey double door.
 tile/tilefloor001a	pbr_checkered_pavement_tiles	
 concrete/concretewall001a	pbr_Concrete034	
 cs_assault/concretefloor026a	pbr_Concrete023	
 tile/tilefloor012b	pbr_Tiles038	
 cs_italy/black	pbr_Asphalt027A	#303030
+concrete/concretefloor008a	pbr_Concrete044C	
+models/props_combine/portalball001_sheet	pbr_white_rough_plaster	#78b890
+de_nuke/nukdoorsb	pbr_Concrete015	#808480
