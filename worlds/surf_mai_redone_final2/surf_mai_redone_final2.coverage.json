@@ -5,26 +5,29 @@
  "sha256": "206ad9f0c0b8ff24da25a78c16418538fc19d81424e8d149c22d939b8aa0500a",
  "textures": {
   "looked_up": 31,
-  "drawn": 30,
+  "drawn": 28,
   "by_tier": {
-   "addon": 23,
-   "default": 8
+   "addon": 19,
+   "default": 9,
+   "map": 3
   },
   "free_by_tier": {
-   "addon": 26,
+   "addon": 23,
    "default": 4
   },
   "nearest_photo": [
    "customs/mai_redone_credits",
+   "effects/bluelaser1",
    "effects/tp_eyefx/tpeye",
    "sprites/strider_bluebeam"
   ]
  },
  "models": {
-  "looked_up": 14,
+  "looked_up": 15,
   "by_tier": {
    "category": 1,
-   "default": 13
+   "default": 13,
+   "dropped": 1
   }
  },
  "sounds": {
@@ -121,8 +124,8 @@
   "gameplay_lost": 7
  },
  "prop_fit": {
-  "fits": 142,
-  "unmeasured": 80,
-  "rescaled": 67
+  "fits": 184,
+  "unmeasured": 2,
+  "rescaled": 103
  }
 }

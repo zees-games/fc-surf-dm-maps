@@ -1,0 +1,4 @@
+# Map tier for surf_mai_redone_final2: the colour match gave mossy plaster for clean concrete and flagstone for small dark tiles. The carpet keeps the red Fabric054 (the current default, Carpet015, fails the colour gate).
+concrete/concretewall011c	pbr_concrete_wall_009	
+tile/tilefloor005a	pbr_granite_tile	
+props/carpetfloor008a	pbr_Fabric054	
