@@ -1,0 +1,5 @@
+# source	set. Metal036: Metal022 drew the plain walls heavily rusted; metal_plate_02: panels, not corrugated iron
+metal/metalwall030a	pbr_Metal036
+metal/metalwall005b	pbr_metal_plate_02
+cs_havana/white	pbr_OfficeCeiling001
+dev/dev_waterbeneath2	pbr_Concrete007
