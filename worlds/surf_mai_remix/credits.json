@@ -7,11 +7,11 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Rock022",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_marble_rock_02",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock022",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/marble_rock_02",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 92
   },
@@ -27,11 +27,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete034",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_concrete_layers_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete034",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/concrete_layers_02",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 9
   },
