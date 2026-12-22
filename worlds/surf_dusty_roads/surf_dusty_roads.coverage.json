@@ -7,9 +7,9 @@
   "looked_up": 59,
   "drawn": 58,
   "by_tier": {
-   "addon": 19,
-   "default": 29,
-   "map": 11
+   "addon": 11,
+   "default": 9,
+   "map": 39
   },
   "free_by_tier": {
    "addon": 52,
@@ -19,36 +19,15 @@
    "de_dust/door05",
    "de_dust/door10",
    "de_dust/groundsand_blend",
-   "de_dust/residbwall02",
-   "de_dust/residbwall02a",
-   "de_dust/residbwall03",
-   "de_dust/residbwall04",
-   "de_dust/residbwall04a",
-   "de_dust/residbwall04b",
-   "de_dust/residwall01b",
-   "de_dust/sitebwall05c",
-   "de_dust/sitebwall10",
-   "de_dust/sitebwall10a",
-   "de_dust/sitebwall10b",
-   "de_dust/sitebwall11",
-   "de_dust/sitebwall12",
-   "de_dust/sitebwall12a",
-   "de_dust/sitebwall12b",
-   "de_dust/sitebwall13b",
-   "de_dust/sitebwall14",
-   "de_dust/sitebwall14b",
-   "de_dust/stonestep02",
-   "de_dust/stonestep03",
-   "de_dust/templewall02a",
-   "de_dust/templewall02e"
+   "de_dust/residbwall02a"
   ]
  },
  "models": {
   "looked_up": 36,
   "by_tier": {
    "category": 7,
-   "default": 28,
-   "map": 1
+   "default": 27,
+   "map": 2
   }
  },
  "sounds": {
@@ -123,10 +102,10 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 195,
-  "fits": 278,
+  "rescaled": 205,
   "boxed": 11,
   "fitted_in": 10,
+  "fits": 268,
   "unmeasured": 44
  }
 }

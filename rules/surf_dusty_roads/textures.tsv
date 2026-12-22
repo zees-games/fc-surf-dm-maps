@@ -2,11 +2,40 @@
 de_dust/stonewall02	pbr_white_sandstone_blocks_02
 de_dust/stonewall02a	pbr_white_sandstone_blocks_02
 de_dust/stonewall02b	pbr_white_sandstone_blocks_02
-de_dust/templewall04a	pbr_white_sandstone_blocks_02
-de_dust/sitebwall13	pbr_medieval_wall_01
-de_dust/sitebwall13a	pbr_medieval_wall_01
-de_dust/residbwall03b	pbr_medieval_wall_01
-de_dust/residwall01	pbr_rough_plaster_brick_02
-de_dust/residwall01a	pbr_rough_plaster_brick_02
-de_dust/templewall03	pbr_Bricks030
-de_dust/templewall03b	pbr_Bricks030
+de_dust/residwall01	pbr_rough_plaster_brick_02	0.72,0.74,0.68
+de_dust/residwall01a	pbr_rough_plaster_brick_02	0.72,0.74,0.68
+# pass 2: templewall04/02* had guessed wood planks, speckled green granite and marble; 03 was bright red brick; 13 orange-mottled
+de_dust/sitebwall13	pbr_Plaster003	0.9,0.84,0.7
+de_dust/sitebwall13a	pbr_Plaster003	0.82,0.76,0.64
+de_dust/sitebwall13b	pbr_Plaster003	0.87,0.82,0.67
+de_dust/residbwall03b	pbr_Plaster003	0.87,0.81,0.68
+de_dust/templewall03	pbr_Bricks030	0.74,0.83,0.83
+de_dust/templewall03b	pbr_Bricks030	0.78,0.88,0.88
+de_dust/templewall02	pbr_white_sandstone_blocks_02	1.0,1.0,0.96
+de_dust/templewall02a	pbr_white_sandstone_blocks_02	1.0,1.0,0.95
+de_dust/templewall02b	pbr_white_sandstone_blocks_02	1.0,1.0,0.96
+de_dust/templewall02d	pbr_white_sandstone_blocks_02	1.0,1.0,0.96
+de_dust/templewall02e	pbr_white_sandstone_blocks_02	1.0,1.0,0.95
+de_dust/templewall04	pbr_white_sandstone_blocks_02	0.98,0.96,0.9
+de_dust/templewall04a	pbr_white_sandstone_blocks_02	0.95,0.94,0.88
+de_dust/sitebwall10	pbr_Plaster003	0.88,0.82,0.63
+de_dust/sitebwall10a	pbr_Plaster003	0.86,0.81,0.63
+de_dust/sitebwall10b	pbr_Plaster003	0.87,0.81,0.64
+de_dust/sitebwall12	pbr_Plaster003	0.72,0.61,0.43
+de_dust/sitebwall12a	pbr_Plaster003	0.66,0.55,0.39
+de_dust/sitebwall12b	pbr_Plaster003	0.75,0.64,0.46
+de_dust/residbwall03a	pbr_Plaster003	0.77,0.75,0.65
+de_dust/residbwall04	pbr_Plaster003	0.75,0.7,0.58
+de_dust/residbwall04b	pbr_Plaster003	0.79,0.75,0.63
+de_dust/sitebwall05a	pbr_Plaster003	0.68,0.63,0.54
+de_dust/sitebwall11	pbr_white_sandstone_blocks_02	0.88,0.77,0.58
+de_dust/sitebwall05c	pbr_Plaster003	0.6,0.56,0.48
+de_dust/stonestep02	pbr_Plaster003	0.62,0.57,0.46
+de_dust/stonestep03	pbr_Plaster003	0.66,0.62,0.52
+de_dust/residbwall04a	pbr_Plaster003	0.76,0.7,0.56
+de_dust/residwall01b	pbr_Plaster003	0.64,0.54,0.39
+de_dust/sitebwall14	pbr_Plaster003	0.96,0.9,0.76
+de_dust/sitebwall14b	pbr_Plaster003	0.96,0.9,0.76
+de_dust/residbwall02	pbr_Plaster003	0.85,0.83,0.77
+de_dust/residbwall03	pbr_Plaster003	0.84,0.81,0.71
+de_dust/tilefloor02	pbr_pavement_01	0.72,0.78,0.76
