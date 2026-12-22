@@ -237,16 +237,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/fxwallbarsteel",
-   "author": "Gamespice (modelled for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map",
-   "source": "Modelled for Gamespice map",
-   "attribution": false,
-   "uses": 56
-  },
-  {
-   "kind": "model",
    "name": "lib/kenney_pirate-kit_palm-straight",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -264,6 +254,16 @@
    "source": "Kenney Retro Fantasy Kit",
    "attribution": false,
    "uses": 47
+  },
+  {
+   "kind": "model",
+   "name": "lib/own_box_61x124x2_8a8a88",
+   "author": "Gamespice (generated for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Gamespice generated model",
+   "attribution": false,
+   "uses": 44
   },
   {
    "kind": "model",
@@ -294,6 +294,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_industrial_wall_lamp",
+   "author": "Kuutti Siitonen",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/industrial_wall_lamp",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 12
   },
   {
    "kind": "model",
