@@ -7,21 +7,20 @@
   "looked_up": 18,
   "drawn": 17,
   "by_tier": {
-   "addon": 9,
+   "addon": 5,
    "default": 8,
-   "map": 1
+   "map": 5
   },
   "free_by_tier": {
-   "addon": 14,
-   "default": 3
+   "addon": 12,
+   "default": 4
   },
   "nearest_photo": [
    "dev/dev_measurebarrel",
    "dev/dev_measurecomputer01",
    "dev/dev_measurecrate03",
    "dev/dev_measuredoor01",
-   "dev/dev_measureswitch02",
-   "dev/dev_measurewall01d"
+   "dev/dev_measureswitch02"
   ]
  },
  "models": {
@@ -120,9 +119,7 @@
   "inputs_unimplemented": [
    "ai_changetarget.Activate"
   ],
-  "surfaces_opaque": [
-   "dev/dev_measureladder01"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:ai_changetarget (approximated)",
    "input_unimplemented:ai_changetarget.Activate"
@@ -137,7 +134,7 @@
   "keys_unmapped": 19,
   "links_unresolved": 0,
   "inputs_unimplemented": 1,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 2
  },
  "prop_fit": {
