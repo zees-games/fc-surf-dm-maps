@@ -7,9 +7,10 @@
   "looked_up": 13,
   "drawn": 12,
   "by_tier": {
-   "addon": 7,
+   "addon": 3,
    "default": 3,
-   "fallback": 3
+   "fallback": 3,
+   "map": 4
   },
   "free_by_tier": {
    "addon": 9,
@@ -22,9 +23,10 @@
   ]
  },
  "models": {
-  "looked_up": 9,
+  "looked_up": 10,
   "by_tier": {
-   "default": 9
+   "default": 9,
+   "dropped": 1
   }
  },
  "sounds": {
