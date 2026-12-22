@@ -5,18 +5,18 @@
  "sha256": "15e3e4c34ee5b3b7eff134a1945ab5b48885742586d9226086aaaedaef4ce331",
  "textures": {
   "looked_up": 149,
-  "drawn": 153,
+  "drawn": 149,
   "by_tier": {
-   "addon": 87,
-   "default": 48,
-   "fallback": 14
+   "addon": 80,
+   "default": 46,
+   "fallback": 14,
+   "map": 9
   },
   "free_by_tier": {
-   "addon": 136,
-   "default": 17
+   "addon": 133,
+   "default": 16
   },
   "nearest_photo": [
-   "brick/brickwall056a",
    "collab/bano_thumb",
    "collab/bigloop_thumb",
    "collab/blockfort_thumb",
@@ -50,9 +50,6 @@
    "cs_italy/tileroof01trim",
    "de_cbble/rooftile02",
    "de_dust/groundsand_blend_wvt_patch",
-   "de_dust/residwall06",
-   "de_piranesi/marblefloor04",
-   "de_piranesi/marblefloor10",
    "de_piranesi/pi_grnmetal",
    "de_piranesi/pi_sign03",
    "de_tides/blend_concrete_dirt",
@@ -310,8 +307,9 @@
  },
  "prop_fit": {
   "fits": 16,
-  "rescaled": 10,
+  "rescaled": 34,
   "rescaled_upright": 2,
-  "unmeasured": 26
+  "fitted_in": 24,
+  "unmeasured": 2
  }
 }

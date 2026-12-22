@@ -1,0 +1,10 @@
+# Map tier for surf_xiv_v3b: walls and floors the shared picks drew as another material (mossy rubble for red brick, cladding and block lines for plain concrete, paving for plaster, turf for stone); pin what the originals show.
+brick/brickwall056a	pbr_Bricks082B	
+concrete/concretewall001a	pbr_Concrete034	
+metal/metalwall020a	pbr_Metal041A	
+cs_assault/pavement001a	pbr_Asphalt003	
+concrete/concretefloor008a	pbr_Asphalt020L	
+de_dust/residwall06	pbr_white_plaster_02	
+de_piranesi/castle01	pbr_stone_wall_04	
+concrete/concretefloor026a	pbr_Concrete044D	
+concrete/concretefloor028a_c17	pbr_Concrete023	
