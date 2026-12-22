@@ -107,16 +107,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Plaster005",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Plaster005",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 15
-  },
-  {
-   "kind": "texture",
    "name": "pbr_worn_mossy_plasterwall",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",

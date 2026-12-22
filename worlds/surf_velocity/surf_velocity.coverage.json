@@ -12,8 +12,8 @@
    "map": 11
   },
   "free_by_tier": {
-   "addon": 60,
-   "default": 15
+   "addon": 58,
+   "default": 17
   },
   "nearest_photo": [
    "360g/spraylogo",
@@ -132,10 +132,7 @@
    "phys_thruster.Activate",
    "phys_thruster.Deactivate"
   ],
-  "surfaces_opaque": [
-   "effects/flicker_128",
-   "effects/flicker_256"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:func_buyzone (ignored)",
    "class_unsupported:phys_thruster (approximated)",
@@ -159,7 +156,7 @@
   "keys_unmapped": 10,
   "links_unresolved": 4,
   "inputs_unimplemented": 2,
-  "surfaces_opaque": 2,
+  "surfaces_opaque": 0,
   "gameplay_lost": 11
  },
  "prop_fit": {
