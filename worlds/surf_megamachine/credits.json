@@ -7,20 +7,20 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Tiles045",
+   "name": "pbr_Tiles108",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles045",
+   "url": "https://ambientcg.com/view?id=Tiles108",
    "source": "ambientCG",
    "attribution": false,
    "uses": 238
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedPlaster006",
+   "name": "pbr_Plaster005",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster006",
+   "url": "https://ambientcg.com/view?id=Plaster005",
    "source": "ambientCG",
    "attribution": false,
    "uses": 67
@@ -47,10 +47,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete035",
+   "name": "pbr_Concrete015",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete035",
+   "url": "https://ambientcg.com/view?id=Concrete015",
    "source": "ambientCG",
    "attribution": false,
    "uses": 91
@@ -61,16 +61,6 @@
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=MetalWalkway007",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal037",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal037",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
@@ -117,23 +107,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal040",
+   "name": "pbr_Metal031",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal040",
+   "url": "https://ambientcg.com/view?id=Metal031",
    "source": "ambientCG",
    "attribution": false,
    "uses": 6
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock046L",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_rocks_ground_04",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock046L",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/rocks_ground_04",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 7
+   "uses": 11
   },
   {
    "kind": "texture",
@@ -157,16 +147,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_aerial_ground_rock",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/aerial_ground_rock",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 4
-  },
-  {
-   "kind": "texture",
    "name": "pbr_MetalWalkway012",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -177,10 +157,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Tiles011",
+   "name": "pbr_Metal039",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles011",
+   "url": "https://ambientcg.com/view?id=Metal039",
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
@@ -204,16 +184,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_SheetMetal001",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=SheetMetal001",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 6
   },
   {
    "kind": "texture",
@@ -247,63 +217,73 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_flamed_black_veneer",
-   "author": "Jenelle van Heerden",
+   "name": "pbr_rusty_metal_03",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/flamed_black_veneer",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 9
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_rusty_metal",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rusty_metal",
+   "url": "https://polyhaven.com/a/rusty_metal_03",
    "source": "polyhaven",
    "attribution": false,
    "uses": 2
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal035",
+   "name": "pbr_Wood085A",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal035",
+   "url": "https://ambientcg.com/view?id=Wood085A",
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
   },
   {
    "kind": "texture",
-   "name": "pbr_OfficeCeiling001",
+   "name": "pbr_Metal027",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=OfficeCeiling001",
+   "url": "https://ambientcg.com/view?id=Metal027",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Metal024",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal024",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },
   {
    "kind": "texture",
-   "name": "pbr_Fabric048",
+   "name": "pbr_PavingStones013",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Fabric048",
+   "url": "https://ambientcg.com/view?id=PavingStones013",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_PavingStones001",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=PavingStones001",
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
   },
   {
    "kind": "texture",
-   "name": "pbr_OfficeCeiling005",
+   "name": "pbr_Ground032",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=OfficeCeiling005",
+   "url": "https://ambientcg.com/view?id=Ground032",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 4
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -313,7 +293,7 @@
    "url": "https://ambientcg.com/view?id=Ground014",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 0
+   "uses": 1
   },
   {
    "kind": "model",

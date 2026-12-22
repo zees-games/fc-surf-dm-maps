@@ -7,16 +7,15 @@
   "looked_up": 51,
   "drawn": 55,
   "by_tier": {
-   "addon": 23,
+   "addon": 18,
    "default": 24,
-   "map": 4
+   "map": 9
   },
   "free_by_tier": {
-   "addon": 44,
-   "default": 9
+   "addon": 41,
+   "default": 11
   },
   "nearest_photo": [
-   "de_nuke/nukwater_movingplane",
    "grueddi/credits_machine",
    "grueddi/ct_machine",
    "grueddi/jail_machine",
@@ -27,7 +26,6 @@
    "hud/t_victories_counter-terrorist-eliminated",
    "kloetengott/ente",
    "metal/citadel_metaldoor_core01",
-   "models/props_c17/frostedglass_01a_dx60",
    "nature/blendgrassgravel001a",
    "nature/blendgrassgravel002a",
    "nature/blendgrassgravel003a",
@@ -129,10 +127,7 @@
   "inputs_unimplemented": [
    "env_beam.StrikeOnce"
   ],
-  "surfaces_opaque": [
-   "models/effects/portalfunnel_sheet",
-   "models/props_c17/frostedglass_01a_dx60"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:path_track (ignored)",
    "class_unsupported:point_teleport (ignored)",
@@ -154,7 +149,7 @@
   "keys_unmapped": 9,
   "links_unresolved": 0,
   "inputs_unimplemented": 1,
-  "surfaces_opaque": 2,
+  "surfaces_opaque": 0,
   "gameplay_lost": 9
  },
  "prop_fit": {
