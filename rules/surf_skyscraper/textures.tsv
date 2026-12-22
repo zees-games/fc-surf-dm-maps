@@ -1,0 +1,9 @@
+# surf_skyscraper: the colour match drew the red brick as mossy grey blocks, the black floor as pale terrazzo, the
+# dirt as sandstone paving, the ribbed wall as flat metal and the tiled floor as plaster; picked against the originals.
+brick/brickwall031a	pbr_Bricks082B	
+brick/brickwall031b	pbr_Bricks082B	
+brick/brickwall031g	pbr_Bricks082B	
+metal/citadel_tilefloor016a	pbr_Metal029	
+de_tides/blend_concrete_dirt	pbr_brown_mud	
+metal/metalwall018a	pbr_corrugated_iron	
+concrete/concretefloor001a	pbr_Tiles007	

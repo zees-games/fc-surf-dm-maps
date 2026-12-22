@@ -7,17 +7,15 @@
   "looked_up": 21,
   "drawn": 21,
   "by_tier": {
-   "addon": 17,
-   "default": 4
+   "addon": 12,
+   "default": 2,
+   "map": 7
   },
   "free_by_tier": {
    "addon": 20,
    "default": 1
   },
-  "nearest_photo": [
-   "brick/brickwall031g",
-   "metal/metalwall018a"
-  ]
+  "nearest_photo": []
  },
  "models": {
   "looked_up": 0,
