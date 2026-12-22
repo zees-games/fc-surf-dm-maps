@@ -1,0 +1,5 @@
+# surf_prisoner_v2: sets picked beside the source sheet, each within texture_gate's colour limit.
+cs_italy/stonewall02	pbr_stone_wall_05	
+de_train/train_cement_floor_01	pbr_brushed_concrete	
+concrete/concretefloor008a	pbr_granular_concrete	
+cs_italy/black	pbr_black_painted_planks	

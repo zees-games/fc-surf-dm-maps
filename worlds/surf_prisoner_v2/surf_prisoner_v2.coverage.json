@@ -7,16 +7,16 @@
   "looked_up": 35,
   "drawn": 35,
   "by_tier": {
-   "addon": 15,
+   "addon": 11,
    "default": 4,
-   "fallback": 16
+   "fallback": 16,
+   "map": 4
   },
   "free_by_tier": {
    "addon": 32,
    "default": 3
   },
   "nearest_photo": [
-   "custom/beliar",
    "custom/brokensurfbanner2",
    "custom/chrisx",
    "custom/creditarea",
@@ -29,9 +29,7 @@
    "custom/omega",
    "custom/perojr",
    "custom/release",
-   "custom/tele-ct",
    "custom/tele-t2",
-   "custom/tele-top",
    "effects/tp_eyefx/tpeye"
   ]
  },
@@ -119,7 +117,8 @@
   "gameplay_lost": 0
  },
  "prop_fit": {
-  "unmeasured": 34,
-  "fits": 2
+  "rescaled": 17,
+  "fits": 19,
+  "boxed": 14
  }
 }
