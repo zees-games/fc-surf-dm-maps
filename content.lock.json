@@ -159,9 +159,9 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_concordia",
 			"into": "maps/surf_concordia",
 			"kind": "store",
-			"manifest_sha256": "5e6a7e1dcf76a06d060e9d54894efe3c18eaf1ab16b9d66db5521a8550f79885",
+			"manifest_sha256": "bd06b2031a367822546f0fd37e4857c4da6732f827c4633fc9347ea60d3cdd3f",
 			"optional": true,
-			"version": "1.2.10"
+			"version": "1.2.11"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_construction",
@@ -175,17 +175,17 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_crzyfrog_reloaded",
 			"into": "maps/surf_crzyfrog_reloaded",
 			"kind": "store",
-			"manifest_sha256": "6cb65aa8fef30944876a771ffdfeee314fc5e2d025ae0759190b4a533d665fed",
+			"manifest_sha256": "91f89d1fd5d396d5f1be303f58fd4be26483174b14da4510cb91e0c482221c28",
 			"optional": true,
-			"version": "1.2.10"
+			"version": "1.2.11"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_dust2_2008_final",
 			"into": "maps/surf_dust2_2008_final",
 			"kind": "store",
-			"manifest_sha256": "5da1c0e2103b643df6b58170f6db44e6eeeadf2c7eb87dd62180883c864396c8",
+			"manifest_sha256": "f18964a2f61bdf1581404409e637dc2bd58f3c254edc7d59d1b93f3ed087bf0e",
 			"optional": true,
-			"version": "1.2.10"
+			"version": "1.2.11"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_dusty_roads",
