@@ -7,10 +7,10 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_MetalPlates012",
+   "name": "pbr_Metal025",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalPlates012",
+   "url": "https://ambientcg.com/view?id=Metal025",
    "source": "ambientCG",
    "attribution": false,
    "uses": 226

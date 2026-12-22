@@ -1,4 +1,5 @@
-# Map tier for surf_machinery: the main floor took a wooden barrel the void-black brush took gravel and pure white took grey wallpaper; pin a rusty tread plate, a near-black and a white.
-metal/metalfloor005a	pbr_metal_plate	
-cs_italy/black	pbr_Metal028	
+# surf_machinery pins against the original: brown rusty tread floor, mottled rust for havana/metal02, near-black and white.
+metal/metalfloor005a	pbr_metal_plate	0.9,0.83,1.7
+cs_italy/black	pbr_Metal028	0.2,0.2,0.2
 cs_havana/white	pbr_OfficeCeiling001	
+cs_havana/metal02	pbr_Metal025	1.12,0.88,0.64
