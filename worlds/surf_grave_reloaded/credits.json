@@ -7,11 +7,11 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_stone_wall_05",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Rock062",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_wall_05",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Rock062",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 282
   },
@@ -27,30 +27,30 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones011",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_cobblestone_floor_08",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones011",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/cobblestone_floor_08",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 15
   },
   {
    "kind": "texture",
-   "name": "pbr_volcanic_herringbone_01",
+   "name": "pbr_stone_wall_05",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/volcanic_herringbone_01",
+   "url": "https://polyhaven.com/a/stone_wall_05",
    "source": "polyhaven",
    "attribution": false,
    "uses": 65
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones070",
+   "name": "pbr_Bricks008",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones070",
+   "url": "https://ambientcg.com/view?id=Bricks008",
    "source": "ambientCG",
    "attribution": false,
    "uses": 28
@@ -257,10 +257,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_old_mosaic_floor",
+   "name": "pbr_stone_pavers",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/old_mosaic_floor",
+   "url": "https://polyhaven.com/a/stone_pavers",
    "source": "polyhaven",
    "attribution": false,
    "uses": 15
@@ -307,10 +307,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalWalkway006",
+   "name": "pbr_Metal031",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway006",
+   "url": "https://ambientcg.com/view?id=Metal031",
    "source": "ambientCG",
    "attribution": false,
    "uses": 21
@@ -337,10 +337,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Tiles007",
+   "name": "pbr_Metal029",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles007",
+   "url": "https://ambientcg.com/view?id=Metal029",
    "source": "ambientCG",
    "attribution": false,
    "uses": 3
