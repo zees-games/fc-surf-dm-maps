@@ -7,30 +7,30 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Rocks023",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_rock_tile_floor",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rocks023",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/rock_tile_floor",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 182
   },
   {
    "kind": "texture",
-   "name": "pbr_Marble018",
+   "name": "pbr_Tiles141",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Marble018",
+   "url": "https://ambientcg.com/view?id=Tiles141",
    "source": "ambientCG",
    "attribution": false,
    "uses": 9
   },
   {
    "kind": "texture",
-   "name": "pbr_Wood080",
+   "name": "pbr_CorrugatedSteel009",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wood080",
+   "url": "https://ambientcg.com/view?id=CorrugatedSteel009",
    "source": "ambientCG",
    "attribution": false,
    "uses": 8
@@ -47,33 +47,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_floor_painted",
-   "author": "Rob Tuytel",
+   "name": "pbr_stone_wall_05",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_floor_painted",
+   "url": "https://polyhaven.com/a/stone_wall_05",
    "source": "polyhaven",
    "attribution": false,
    "uses": 50
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock060",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_granite_tile",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock060",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/granite_tile",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 32
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Ground014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 0
   }
  ]
 }

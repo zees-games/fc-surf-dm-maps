@@ -5,18 +5,17 @@
  "sha256": "79574688692e5f2c3cca5fbd6d5b87ba47da920d7b06700f3cf39446cca48ea9",
  "textures": {
   "looked_up": 8,
-  "drawn": 8,
+  "drawn": 7,
   "by_tier": {
-   "addon": 7,
-   "default": 1
+   "addon": 2,
+   "default": 1,
+   "map": 5
   },
   "free_by_tier": {
-   "addon": 7,
+   "addon": 6,
    "default": 1
   },
-  "nearest_photo": [
-   "dev/dev_waterbeneath2"
-  ]
+  "nearest_photo": []
  },
  "models": {
   "looked_up": 0,
