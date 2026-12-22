@@ -93,7 +93,17 @@
    "url": "https://polyhaven.com/a/white_stucco",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 27
+   "uses": 22
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Fabric048",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Fabric048",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 5
   },
   {
    "kind": "texture",

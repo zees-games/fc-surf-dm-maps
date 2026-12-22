@@ -12,7 +12,7 @@ mytexes/dots	pbr_Fabric082B	0.61,0.54,0.98
 mytexes/gray	pbr_Wallpaper001C	0.83,0.82,0.85
 mytexes/red	pbr_white_stucco	1.0,0.07,0.07
 mytexes/redder	pbr_white_stucco	1.0,0.02,0.02
-mytexes/yellow	pbr_white_stucco	1.0,1.0,0.02
+mytexes/yellow	pbr_Fabric048	1.00,1.00,0.00
 mytexes/green	pbr_white_stucco	0.02,1.0,0.02
 mytexes/blue	pbr_white_stucco	0.02,0.02,1.0
 mytexes/orange	pbr_white_stucco	1.0,0.63,0.2

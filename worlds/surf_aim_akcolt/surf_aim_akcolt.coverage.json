@@ -8,8 +8,8 @@
   "drawn": 11,
   "by_tier": {
    "addon": 4,
-   "default": 1,
-   "map": 6
+   "default": 2,
+   "map": 5
   },
   "free_by_tier": {
    "addon": 10,

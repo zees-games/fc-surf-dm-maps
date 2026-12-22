@@ -37,11 +37,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_checkered_pavement_tiles",
-   "author": "Amal Kumar",
+   "name": "pbr_Tiles011",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/checkered_pavement_tiles",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Tiles011",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 42
   },
@@ -57,10 +57,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete030",
+   "name": "pbr_Metal049A",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete030",
+   "url": "https://ambientcg.com/view?id=Metal049A",
    "source": "ambientCG",
    "attribution": false,
    "uses": 74

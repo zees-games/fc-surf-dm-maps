@@ -1,7 +1,7 @@
 # surf_aim_akcolt (map-refill): rubble wall drew as striped pavers, red brick as square tiles,
 # crate wood as cobbles, plain yellow plaster as brickwork.
 brick/brickwall021a	pbr_stone_wall	
-brick/brickwall031a	pbr_red_bricks_04	
+brick/brickwall031a	pbr_Bricks025	0.70,0.84,0.91
 cs_italy/boxsides_t01	pbr_weathered_planks	
-building_template/building_template005a	pbr_PaintedPlaster017	
+building_template/building_template005a	pbr_PaintedPlaster017	0.99,0.95,0.68
 props/doorbutton002a	pbr_metal_plate	
