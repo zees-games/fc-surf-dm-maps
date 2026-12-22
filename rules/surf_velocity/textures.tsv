@@ -3,7 +3,10 @@ effects/flicker_256	pbr_Plaster005
 effects/flicker_128	pbr_Plaster005	
 metal/citadel_tilefloor016a	pbr_Metal029	
 metal/citadel_tilefloor016a_cheap	pbr_Metal029	
-metal/metalfloor003a	pbr_Metal038	
+metal/metalfloor003a	pbr_Concrete007	
 de_piranesi/pi_cobbles	pbr_Concrete007	
 metal/metalhull003a	pbr_hangar_concrete_floor	
-metal/metalwall016a	pbr_blue_plaster_weathered	
+metal/metalwall016a	pbr_corrugated_iron	
+de_train/train_metalceiling_02	pbr_hangar_concrete_floor	
+stone/stonewall033a	pbr_stone_tile_wall	
+de_dust/templewall02b	pbr_white_sandstone_blocks_02	

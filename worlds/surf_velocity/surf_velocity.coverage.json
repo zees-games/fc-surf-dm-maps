@@ -7,9 +7,9 @@
   "looked_up": 87,
   "drawn": 81,
   "by_tier": {
-   "addon": 42,
+   "addon": 39,
    "default": 37,
-   "map": 8
+   "map": 11
   },
   "free_by_tier": {
    "addon": 60,
@@ -25,7 +25,6 @@
    "custom/jailcircles",
    "custom/jailmaze",
    "customtextures/buttonsummary",
-   "metal/metalfloor010a",
    "metal/metalwall021a",
    "metal/metalwall066a",
    "models/extras/smile/speech_info",
