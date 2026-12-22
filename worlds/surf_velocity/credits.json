@@ -7,11 +7,11 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Metal058C",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_blue_plaster_weathered",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal058C",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/blue_plaster_weathered",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 282
   },
@@ -103,14 +103,14 @@
    "url": "https://polyhaven.com/a/rusted_shutter",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 109
+   "uses": 26
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal037",
+   "name": "pbr_Plaster005",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal037",
+   "url": "https://ambientcg.com/view?id=Plaster005",
    "source": "ambientCG",
    "attribution": false,
    "uses": 15
@@ -153,7 +153,7 @@
    "url": "https://ambientcg.com/view?id=Ground014",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 29
+   "uses": 20
   },
   {
    "kind": "texture",
@@ -203,7 +203,7 @@
    "url": "https://polyhaven.com/a/hangar_concrete_floor",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 10
+   "uses": 93
   },
   {
    "kind": "texture",
@@ -237,10 +237,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Tiles007",
+   "name": "pbr_Metal029",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles007",
+   "url": "https://ambientcg.com/view?id=Metal029",
    "source": "ambientCG",
    "attribution": false,
    "uses": 42
@@ -317,10 +317,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_DiamondPlate008D",
+   "name": "pbr_Metal038",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=DiamondPlate008D",
+   "url": "https://ambientcg.com/view?id=Metal038",
    "source": "ambientCG",
    "attribution": false,
    "uses": 360
@@ -354,16 +354,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 8
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_blue_plaster_wall",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/blue_plaster_wall",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "texture",
@@ -447,10 +437,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Rocks023",
+   "name": "pbr_Concrete007",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rocks023",
+   "url": "https://ambientcg.com/view?id=Concrete007",
    "source": "ambientCG",
    "attribution": false,
    "uses": 134
@@ -567,7 +557,17 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_135x38x220_8a9aa8",
+   "name": "lib/own_box_131x15x244_909088",
+   "author": "TMC (generated for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map",
+   "source": "TMC generated model",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "model",
+   "name": "lib/own_box_220x38x135_8a9aa8",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
@@ -584,16 +584,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "signpost",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/survival-kit",
-   "source": "Kenney Survival Kit",
-   "attribution": false,
-   "uses": 3
   },
   {
    "kind": "sound",

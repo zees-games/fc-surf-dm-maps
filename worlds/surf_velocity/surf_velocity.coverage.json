@@ -5,13 +5,14 @@
  "sha256": "7f3b800837242df2ec0d994baf6ab5147b6286fd39d38b4cf5cbb4fa3b8599e5",
  "textures": {
   "looked_up": 87,
-  "drawn": 90,
+  "drawn": 82,
   "by_tier": {
-   "addon": 56,
-   "default": 31
+   "addon": 48,
+   "default": 31,
+   "map": 8
   },
   "free_by_tier": {
-   "addon": 73,
+   "addon": 65,
    "default": 16
   },
   "nearest_photo": [
@@ -25,7 +26,6 @@
    "custom/jailmaze",
    "customtextures/buttonsummary",
    "metal/metalfloor010a",
-   "metal/metalwall016a",
    "metal/metalwall021a",
    "metal/metalwall066a",
    "models/props_lab/rotato_sheetred",
@@ -34,9 +34,11 @@
   ]
  },
  "models": {
-  "looked_up": 6,
+  "looked_up": 8,
   "by_tier": {
-   "default": 6
+   "default": 3,
+   "dropped": 2,
+   "map": 3
   }
  },
  "sounds": {
@@ -104,9 +106,7 @@
  },
  "lists": {
   "textures_unmapped": [],
-  "textures_flat": [
-   "models/my model/black"
-  ],
+  "textures_flat": [],
   "models_unmapped": [],
   "sounds_unmapped": [],
   "classes_unmapped": [],
@@ -152,7 +152,7 @@
  },
  "counts": {
   "textures_unmapped": 0,
-  "textures_flat": 1,
+  "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 0,
   "classes_unmapped": 0,
@@ -165,6 +165,7 @@
  "prop_fit": {
   "fitted_in": 1,
   "rescaled": 3,
-  "fits": 103
+  "fits": 105,
+  "unmeasured": 1
  }
 }
