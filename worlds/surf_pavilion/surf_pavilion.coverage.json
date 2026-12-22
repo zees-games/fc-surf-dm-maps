@@ -5,19 +5,19 @@
  "sha256": "6256bd99085f6a1c2b705f8a8f13b6e098ae384413546a0720c5ca9ccf5b4f69",
  "textures": {
   "looked_up": 79,
-  "drawn": 80,
+  "drawn": 78,
   "by_tier": {
-   "addon": 72,
-   "default": 7
+   "addon": 66,
+   "default": 7,
+   "map": 6
   },
   "free_by_tier": {
-   "addon": 73,
+   "addon": 71,
    "default": 7
   },
   "nearest_photo": [
    "de_prodigy/floor01",
    "metal/metalpipe006a",
-   "metal/standin_rail",
    "models/props/de_nuke/pipeset_metal02",
    "models/props_canal/metalcrate001d"
   ]
@@ -119,9 +119,9 @@
   "gameplay_lost": 7
  },
  "prop_fit": {
-  "rescaled": 54,
-  "unmeasured": 8,
-  "fits": 49,
-  "boxed": 4
+  "rescaled": 61,
+  "fits": 50,
+  "boxed": 4,
+  "fitted_in": 2
  }
 }

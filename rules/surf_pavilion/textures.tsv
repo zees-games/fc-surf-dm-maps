@@ -1,0 +1,7 @@
+# Map tier for surf_pavilion: dark and plain sources the colour match drew as gravel, block wall, rusty grate, bright brick and speckled tile.
+tools/toolsblack	pbr_Metal028	
+concrete/concretefloor026a	pbr_Concrete023	
+brick/brickwall003a	pbr_brick_wall_08	
+metal/metalwall013a	pbr_red_plaster_weathered	
+metal/citadel_tilefloor016a	pbr_Metal028	
+metal/metalwall013d	pbr_Metal009	
