@@ -127,43 +127,23 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_namaqualand_boulder_03",
-   "author": "Jenelle van Heerden, Dario Barresi",
+   "name": "lib/ph_moon_rock_01",
+   "author": "Greg Zaal, Rico Cilliers, Jenelle van Heerden, Dario Barresi",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/namaqualand_boulder_03",
+   "url": "https://polyhaven.com/a/moon_rock_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 4
+   "uses": 7
   },
   {
    "kind": "model",
-   "name": "lib/ph_namaqualand_boulder_04",
-   "author": "Jenelle van Heerden",
+   "name": "lib/ph_moon_rock_02",
+   "author": "Rico Cilliers, Greg Zaal, Jenelle van Heerden",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/namaqualand_boulder_04",
+   "url": "https://polyhaven.com/a/moon_rock_02",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_namaqualand_boulder_06",
-   "author": "Greg Zaal, Jenelle van Heerden",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/namaqualand_boulder_06",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_rock_moss_set_02",
-   "author": "Kless Gyzen",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rock_moss_set_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "model",

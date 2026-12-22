@@ -23,7 +23,8 @@
  "models": {
   "looked_up": 6,
   "by_tier": {
-   "default": 6
+   "default": 2,
+   "map": 4
   }
  },
  "sounds": {
@@ -130,8 +131,8 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 35,
+  "rescaled": 38,
   "rescaled_upright": 26,
-  "fits": 35
+  "fits": 32
  }
 }
