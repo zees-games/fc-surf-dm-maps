@@ -7,18 +7,16 @@
   "looked_up": 29,
   "drawn": 25,
   "by_tier": {
-   "addon": 16,
-   "default": 6,
+   "addon": 12,
+   "default": 5,
    "fallback": 1,
-   "map": 6
+   "map": 11
   },
   "free_by_tier": {
-   "addon": 21,
-   "default": 4
+   "addon": 20,
+   "default": 5
   },
-  "nearest_photo": [
-   "cs_italy/door_sn01"
-  ]
+  "nearest_photo": []
  },
  "models": {
   "looked_up": 10,
@@ -95,9 +93,7 @@
    "func_button.OnPressed->jail_ct"
   ],
   "inputs_unimplemented": [],
-  "surfaces_opaque": [
-   "models/props_combine/portalball001_sheet"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:path_track (approximated)"
   ]
@@ -111,7 +107,7 @@
   "keys_unmapped": 0,
   "links_unresolved": 1,
   "inputs_unimplemented": 0,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 1
  },
  "prop_fit": {
