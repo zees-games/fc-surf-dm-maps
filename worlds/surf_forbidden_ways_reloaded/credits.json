@@ -17,10 +17,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_slate_floor_03",
-   "author": "Dimitrios Savva",
+   "name": "pbr_rock_tile_floor_02",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/slate_floor_03",
+   "url": "https://polyhaven.com/a/rock_tile_floor_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 1813
@@ -37,23 +37,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Terrazzo017",
+   "name": "pbr_Metal061A",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Terrazzo017",
+   "url": "https://ambientcg.com/view?id=Metal061A",
    "source": "ambientCG",
    "attribution": false,
    "uses": 9
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_blue_plaster_wall",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/blue_plaster_wall",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 6
   },
   {
    "kind": "texture",
@@ -63,7 +53,7 @@
    "url": "https://ambientcg.com/view?id=Ground014",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 3
+   "uses": 1
   },
   {
    "kind": "texture",

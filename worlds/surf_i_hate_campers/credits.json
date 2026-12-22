@@ -47,16 +47,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_blue_plaster_wall",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/blue_plaster_wall",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 23
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Marble016",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -107,20 +97,20 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Grass001",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_grass_path_3",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Grass001",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/grass_path_3",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 1
   },
   {
    "kind": "texture",
-   "name": "pbr_flower_scattered_dirt",
+   "name": "pbr_bicolour_gravel",
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/flower_scattered_dirt",
+   "url": "https://polyhaven.com/a/bicolour_gravel",
    "source": "polyhaven",
    "attribution": false,
    "uses": 1

@@ -5,22 +5,18 @@
  "sha256": "1a4a9150afd3da7b34a3704eea7919fe79c81787f346f57f2bd541f901013213",
  "textures": {
   "looked_up": 69,
-  "drawn": 57,
+  "drawn": 56,
   "by_tier": {
-   "addon": 30,
-   "default": 36,
+   "addon": 26,
+   "default": 40,
    "map": 3
   },
   "free_by_tier": {
-   "addon": 44,
+   "addon": 37,
    "default": 13
   },
   "nearest_photo": [
    "bucknasty/10xrvmf",
-   "bucknasty/ab_spacedn",
-   "bucknasty/ab_spacelf",
-   "bucknasty/ab_spacert",
-   "bucknasty/ab_spaceup",
    "bucknasty/ampvmf",
    "bucknasty/b-wvmf",
    "bucknasty/bullseye",
@@ -35,10 +31,11 @@
   ]
  },
  "models": {
-  "looked_up": 7,
+  "looked_up": 8,
   "by_tier": {
    "category": 3,
-   "default": 4
+   "default": 4,
+   "dropped": 1
   }
  },
  "sounds": {

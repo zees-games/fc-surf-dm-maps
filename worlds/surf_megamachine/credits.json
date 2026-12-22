@@ -257,26 +257,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Fabric032",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Fabric032",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 6
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Concrete019",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete019",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "texture",
    "name": "pbr_rusty_metal",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
@@ -327,16 +307,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Wallpaper001A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wallpaper001A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 12
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Ground014",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -352,6 +322,16 @@
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/survival-kit",
    "source": "Kenney Survival Kit",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_boulder_01",
+   "author": "Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/boulder_01",
+   "source": "Poly Haven",
    "attribution": false,
    "uses": 3
   },
@@ -387,6 +367,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_namaqualand_boulder_02",
+   "author": "Greg Zaal, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/namaqualand_boulder_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_rubber_duck_toy",
    "author": "Plat251",
    "licence": "CC0-1.0",
@@ -397,13 +387,13 @@
   },
   {
    "kind": "model",
-   "name": "rock",
-   "author": "Kenney",
+   "name": "lib/ph_tree_stump_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/nature-kit",
-   "source": "Kenney Nature Kit",
+   "url": "https://polyhaven.com/a/tree_stump_02",
+   "source": "Poly Haven",
    "attribution": false,
-   "uses": 7
+   "uses": 1
   },
   {
    "kind": "sound",

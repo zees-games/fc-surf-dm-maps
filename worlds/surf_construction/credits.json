@@ -67,21 +67,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_flower_scattered_dirt",
+   "name": "pbr_bicolour_gravel",
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/flower_scattered_dirt",
+   "url": "https://polyhaven.com/a/bicolour_gravel",
    "source": "polyhaven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Ground014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
-   "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },

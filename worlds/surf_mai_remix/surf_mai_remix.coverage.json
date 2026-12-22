@@ -5,15 +5,15 @@
  "sha256": "f6faca2893c94e38c3c0b298bb14bf7e92572052d636638a86aba42d77204190",
  "textures": {
   "looked_up": 24,
-  "drawn": 22,
+  "drawn": 23,
   "by_tier": {
-   "addon": 13,
-   "default": 8,
+   "addon": 12,
+   "default": 9,
    "map": 3
   },
   "free_by_tier": {
-   "addon": 17,
-   "default": 5
+   "addon": 15,
+   "default": 6
   },
   "nearest_photo": [
    "de_train/train_abombsite_02",

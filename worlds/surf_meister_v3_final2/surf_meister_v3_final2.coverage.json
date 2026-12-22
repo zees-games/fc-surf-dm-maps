@@ -7,18 +7,17 @@
   "looked_up": 109,
   "drawn": 99,
   "by_tier": {
-   "addon": 80,
-   "default": 29
+   "addon": 73,
+   "default": 29,
+   "map": 7
   },
   "free_by_tier": {
-   "addon": 93,
+   "addon": 92,
    "default": 6
   },
   "nearest_photo": [
-   "concrete/concretewall013d",
    "concrete/concretewall028a",
    "de_chateau/stairmarble01",
-   "de_dust/rockwall_blend",
    "de_piranesi/marblefloor04",
    "de_prodigy/ceiling01",
    "metal/industrialbellbottomon02",
@@ -252,9 +251,9 @@
   "gameplay_lost": 18
  },
  "prop_fit": {
-  "unmeasured": 124,
-  "rescaled": 46,
-  "boxed": 18,
-  "fits": 61
+  "rescaled": 114,
+  "boxed": 30,
+  "fits": 117,
+  "unmeasured": 2
  }
 }

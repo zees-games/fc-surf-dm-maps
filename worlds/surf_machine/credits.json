@@ -187,16 +187,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete019",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete019",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
    "name": "pbr_concrete_wall_008",
    "author": "Dario Barresi, Charlotte Baglioni",
    "licence": "CC0-1.0",
@@ -257,6 +247,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_can_rusted",
+   "author": "Rahul Chaudhary",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/can_rusted",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_cardboard_box_01",
    "author": "Rahul Chaudhary",
    "licence": "CC0-1.0",
@@ -277,31 +277,21 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_korean_fire_extinguisher_01",
-   "author": "UM JOORIN",
+   "name": "lib/ph_propane_torch_02",
+   "author": "Divine",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/korean_fire_extinguisher_01",
+   "url": "https://polyhaven.com/a/propane_torch_02",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
   },
   {
    "kind": "model",
-   "name": "lib/ph_leather_cleaner_can",
-   "author": "James Ray Cock",
+   "name": "lib/sf_a_cologne_bottle_1da1c2",
+   "author": "Virtual Museums of Ma\u0142opolska",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/leather_cleaner_can",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "pirate/bottle",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/pirate-kit",
-   "source": "Kenney Pirate Kit",
+   "url": "https://sketchfab.com/3d-models/none-1da1c21acb1f472c927c364b8429927b",
+   "source": "Sketchfab",
    "attribution": false,
    "uses": 1
   }

@@ -37,16 +37,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Wallpaper001A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wallpaper001A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 474
-  },
-  {
-   "kind": "texture",
    "name": "pbr_corrugated_iron",
    "author": "Jenelle van Heerden, Dimitrios Savva",
    "licence": "CC0-1.0",
@@ -117,16 +107,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 59
-  },
-  {
-   "kind": "texture",
    "name": "pbr_MetalWalkway001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -154,16 +134,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 39
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_blue_plaster_wall",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/blue_plaster_wall",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "texture",

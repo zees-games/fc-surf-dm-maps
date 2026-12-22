@@ -193,7 +193,7 @@
    "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/weapons.py",
    "source": "dot-map Blender model",
    "attribution": false,
-   "uses": 4
+   "uses": 2
   },
   {
    "kind": "model",
@@ -217,13 +217,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_cyl_471x231x8_101012",
+   "name": "lib/own_box_6x11x7_5a5e5c",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 4
+   "uses": 6
   },
   {
    "kind": "model",

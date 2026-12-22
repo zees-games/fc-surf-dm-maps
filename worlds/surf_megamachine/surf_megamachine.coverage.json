@@ -5,14 +5,14 @@
  "sha256": "e2f826dcccd49f5092db07e21fcd71f81817a0fa3c034eb8ed210f9fc22ed550",
  "textures": {
   "looked_up": 51,
-  "drawn": 56,
+  "drawn": 55,
   "by_tier": {
-   "addon": 25,
-   "default": 22,
+   "addon": 23,
+   "default": 24,
    "map": 4
   },
   "free_by_tier": {
-   "addon": 47,
+   "addon": 44,
    "default": 9
   },
   "nearest_photo": [
@@ -26,7 +26,6 @@
    "grueddi/top_machine",
    "hud/t_victories_counter-terrorist-eliminated",
    "kloetengott/ente",
-   "lights/white003",
    "metal/citadel_metaldoor_core01",
    "models/props_c17/frostedglass_01a_dx60",
    "nature/blendgrassgravel001a",
@@ -159,8 +158,8 @@
   "gameplay_lost": 9
  },
  "prop_fit": {
-  "rescaled": 7,
-  "fits": 14,
+  "rescaled": 9,
+  "fits": 19,
   "boxed": 1
  }
 }

@@ -7,12 +7,12 @@
   "looked_up": 11,
   "drawn": 10,
   "by_tier": {
-   "addon": 6,
-   "default": 2,
+   "addon": 5,
+   "default": 3,
    "map": 3
   },
   "free_by_tier": {
-   "addon": 8,
+   "addon": 7,
    "default": 2
   },
   "nearest_photo": []
@@ -120,9 +120,8 @@
   "gameplay_lost": 0
  },
  "prop_fit": {
-  "unmeasured": 22,
-  "rescaled": 8,
-  "boxed": 2,
-  "fits": 4
+  "fits": 13,
+  "rescaled": 21,
+  "boxed": 6
  }
 }

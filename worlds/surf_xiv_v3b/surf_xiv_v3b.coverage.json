@@ -5,16 +5,16 @@
  "sha256": "15e3e4c34ee5b3b7eff134a1945ab5b48885742586d9226086aaaedaef4ce331",
  "textures": {
   "looked_up": 149,
-  "drawn": 149,
+  "drawn": 151,
   "by_tier": {
-   "addon": 80,
-   "default": 46,
+   "addon": 77,
+   "default": 49,
    "fallback": 14,
    "map": 9
   },
   "free_by_tier": {
-   "addon": 133,
-   "default": 16
+   "addon": 132,
+   "default": 18
   },
   "nearest_photo": [
    "collab/bano_thumb",
@@ -306,10 +306,10 @@
   "gameplay_lost": 6
  },
  "prop_fit": {
-  "fits": 16,
-  "rescaled": 34,
+  "fits": 18,
+  "rescaled": 22,
   "rescaled_upright": 2,
-  "fitted_in": 24,
-  "unmeasured": 2
+  "fitted_in": 12,
+  "unmeasured": 12
  }
 }

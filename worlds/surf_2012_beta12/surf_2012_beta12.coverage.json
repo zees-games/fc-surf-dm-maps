@@ -5,14 +5,15 @@
  "sha256": "6f096b6b819fd997027c6bd70c1e96c76a14a7f6f015ad0f1623a940023f99ea",
  "textures": {
   "looked_up": 85,
-  "drawn": 90,
+  "drawn": 86,
   "by_tier": {
-   "addon": 62,
-   "default": 18,
-   "fallback": 5
+   "addon": 56,
+   "default": 20,
+   "fallback": 4,
+   "map": 5
   },
   "free_by_tier": {
-   "addon": 78,
+   "addon": 70,
    "default": 12
   },
   "nearest_photo": [
@@ -21,22 +22,24 @@
    "concrete/concretewall075e",
    "concrete/concretewall076h",
    "concrete/concretewall076j",
-   "de_chateau/rockf_blend",
    "icecreamlock/colordblue",
    "icecreamlock/colorred",
    "metal/metalpipe006a",
    "metal/metalwall033a",
    "metal/metalwall052b",
-   "models/portal/white",
+   "models/weapons/v_models/nadea/gren_one",
+   "models/weapons/v_models/nadea/gren_two",
    "nature/blendgrassdirt001a",
    "props/signcaution002b"
   ]
  },
  "models": {
-  "looked_up": 5,
+  "looked_up": 8,
   "by_tier": {
    "category": 1,
-   "default": 4
+   "default": 4,
+   "detail": 1,
+   "dropped": 2
   }
  },
  "sounds": {
@@ -101,11 +104,10 @@
  },
  "lists": {
   "textures_unmapped": [
-   "/SURF_2012LOGO_TRY2",
    "CS_ITALY/IVY05",
    "ICECREAMLOCK/COLORDBLUE",
    "ICECREAMLOCK/COLORRED",
-   "MODELS/PORTAL/WHITE"
+   "SURF_2012LOGO_TRY2"
   ],
   "textures_flat": [],
   "models_unmapped": [],
@@ -134,7 +136,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 5,
+  "textures_unmapped": 4,
   "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 0,
@@ -146,8 +148,8 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 4,
-  "fits": 4,
-  "unmeasured": 32
+  "rescaled": 12,
+  "fits": 14,
+  "unmeasured": 14
  }
 }

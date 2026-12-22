@@ -47,16 +47,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete007",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete007",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "texture",
    "name": "pbr_OfficeCeiling001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",

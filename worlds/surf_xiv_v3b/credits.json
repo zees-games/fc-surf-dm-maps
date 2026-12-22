@@ -247,16 +247,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 17
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Concrete023",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -677,21 +667,21 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_flower_scattered_dirt",
+   "name": "pbr_bicolour_gravel",
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/flower_scattered_dirt",
+   "url": "https://polyhaven.com/a/bicolour_gravel",
    "source": "polyhaven",
    "attribution": false,
    "uses": 64
   },
   {
    "kind": "texture",
-   "name": "pbr_cobblestone_floor_08",
-   "author": "Rob Tuytel",
+   "name": "pbr_Rock046L",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/cobblestone_floor_08",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Rock046L",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 18
   },
@@ -1067,13 +1057,23 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_bolt_action_rifle_7_62",
-   "author": "Mateusz Sadek",
+   "name": "lib/own_box_245x246x65_3c4656",
+   "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/bolt_action_rifle_7_62",
-   "source": "Poly Haven",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Gamespice generated model",
    "attribution": false,
    "uses": 10
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_dead_tree_trunk",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/dead_tree_trunk",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "model",
@@ -1084,16 +1084,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_namaqualand_boulder_04",
-   "author": "Jenelle van Heerden",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/namaqualand_boulder_04",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "model",

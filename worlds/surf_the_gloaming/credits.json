@@ -63,7 +63,7 @@
    "url": "https://ambientcg.com/view?id=Wallpaper001A",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 4
+   "uses": 3
   },
   {
    "kind": "texture",
@@ -227,10 +227,10 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_street_lamp_01",
-   "author": "Josh Dean",
+   "name": "lib/ph_portable_searchlight",
+   "author": "Elijah Cragg",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/street_lamp_01",
+   "url": "https://polyhaven.com/a/portable_searchlight",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 12

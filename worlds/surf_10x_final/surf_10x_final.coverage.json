@@ -5,15 +5,15 @@
  "sha256": "8bdc37c7e420d942dfe8347e8e13d17f3f588aca5212c7b50c323cebf066bd38",
  "textures": {
   "looked_up": 70,
-  "drawn": 67,
+  "drawn": 69,
   "by_tier": {
-   "addon": 32,
-   "default": 27,
+   "addon": 31,
+   "default": 28,
    "map": 11
   },
   "free_by_tier": {
-   "addon": 63,
-   "default": 4
+   "addon": 61,
+   "default": 7
   },
   "nearest_photo": [
    "building_template/building_template024a",

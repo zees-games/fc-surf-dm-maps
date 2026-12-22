@@ -67,16 +67,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 77
-  },
-  {
-   "kind": "texture",
    "name": "pbr_PavingStones065",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -97,13 +87,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_flower_scattered_dirt",
-   "author": "Dimitrios Savva",
+   "name": "pbr_Gravel021",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/flower_scattered_dirt",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Gravel021",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 2
+   "uses": 34
   },
   {
    "kind": "texture",
@@ -727,11 +717,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rock_tile_floor_02",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Rock049",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rock_tile_floor_02",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Rock049",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 3
   },
@@ -754,16 +744,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 14
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Gravel021",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Gravel021",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 32
   },
   {
    "kind": "texture",
@@ -856,14 +836,14 @@
    "uses": 1
   },
   {
-   "kind": "model",
-   "name": "lamp",
-   "author": "Kenney",
+   "kind": "texture",
+   "name": "pbr_Ground014",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
+   "url": "https://ambientcg.com/view?id=Ground014",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 40
+   "uses": 0
   },
   {
    "kind": "model",
@@ -874,6 +854,26 @@
    "source": "Gamespice map Blender model",
    "attribution": false,
    "uses": 5
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_driftwood3",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/clutter.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_orange",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/props.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",
@@ -894,6 +894,16 @@
    "source": "Gamespice map Blender model",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_desk_lamp_arm_01",
+   "author": "Yann Kervran, Kuutti Siitonen",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/desk_lamp_arm_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 40
   },
   {
    "kind": "model",
@@ -937,16 +947,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_stone_fire_pit",
-   "author": "Sebastian Platen",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_fire_pit",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
    "name": "lib/sf_leaf_tree_ps1_low_poly_d799c0",
    "author": "Wersaus33",
    "licence": "CC-BY-4.0",
@@ -983,7 +983,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 27
+   "uses": 26
   }
  ]
 }

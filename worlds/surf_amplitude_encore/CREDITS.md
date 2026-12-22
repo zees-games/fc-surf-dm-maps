@@ -18,4 +18,4 @@ Every texture of this map is a free replacement; the original map's textures and
 
 # Model stand-ins
 
-- lib/own_box_42x227x54_e8e8e0: TMC generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map
+- lib/own_set_42x227x54_e8e8e0_lightsstudiobd3be9: TMC generated model, Gamespice (generated for map), CC0-1.0, https://github.com/gamespice-platform/map

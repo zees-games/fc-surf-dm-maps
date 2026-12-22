@@ -17,16 +17,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_blue_plaster_wall",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/blue_plaster_wall",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 19
-  },
-  {
-   "kind": "texture",
    "name": "pbr_cobblestone_floor_08",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
@@ -407,12 +397,12 @@
   },
   {
    "kind": "model",
-   "name": "lib/sf_wooden_door_8726b6",
-   "author": "HASSAN",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-8726b6c219a54ed585e096f267c2a35e",
-   "source": "Sketchfab",
-   "attribution": true,
+   "name": "lib/ph_large_castle_door",
+   "author": "Tina",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/large_castle_door",
+   "source": "Poly Haven",
+   "attribution": false,
    "uses": 1
   },
   {

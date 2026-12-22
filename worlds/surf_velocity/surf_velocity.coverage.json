@@ -5,15 +5,15 @@
  "sha256": "7f3b800837242df2ec0d994baf6ab5147b6286fd39d38b4cf5cbb4fa3b8599e5",
  "textures": {
   "looked_up": 87,
-  "drawn": 82,
+  "drawn": 81,
   "by_tier": {
-   "addon": 48,
-   "default": 31,
+   "addon": 42,
+   "default": 37,
    "map": 8
   },
   "free_by_tier": {
-   "addon": 65,
-   "default": 16
+   "addon": 60,
+   "default": 15
   },
   "nearest_photo": [
    "360g/spraylogo",
@@ -28,6 +28,7 @@
    "metal/metalfloor010a",
    "metal/metalwall021a",
    "metal/metalwall066a",
+   "models/extras/smile/speech_info",
    "models/props_lab/rotato_sheetred",
    "props/metalcrate004d",
    "stone/stonestair001a"

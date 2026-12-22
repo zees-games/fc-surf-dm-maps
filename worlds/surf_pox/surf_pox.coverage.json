@@ -5,14 +5,14 @@
  "sha256": "149f4077a682725849a4f2622ef833d845b9c06f8b0db95a4ea9e55bc20ef802",
  "textures": {
   "looked_up": 11,
-  "drawn": 11,
+  "drawn": 10,
   "by_tier": {
-   "addon": 2,
-   "default": 8,
+   "addon": 1,
+   "default": 9,
    "map": 1
   },
   "free_by_tier": {
-   "addon": 7,
+   "addon": 6,
    "default": 4
   },
   "nearest_photo": [
@@ -139,9 +139,9 @@
   "gameplay_lost": 7
  },
  "prop_fit": {
-  "unmeasured": 12,
-  "rescaled": 2,
+  "fits": 20,
+  "rescaled": 7,
   "boxed": 1,
-  "fits": 16
+  "unmeasured": 3
  }
 }

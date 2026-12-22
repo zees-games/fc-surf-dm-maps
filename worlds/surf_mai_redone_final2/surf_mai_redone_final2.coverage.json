@@ -5,15 +5,15 @@
  "sha256": "206ad9f0c0b8ff24da25a78c16418538fc19d81424e8d149c22d939b8aa0500a",
  "textures": {
   "looked_up": 31,
-  "drawn": 28,
+  "drawn": 29,
   "by_tier": {
-   "addon": 19,
-   "default": 9,
+   "addon": 18,
+   "default": 10,
    "map": 3
   },
   "free_by_tier": {
-   "addon": 23,
-   "default": 4
+   "addon": 21,
+   "default": 5
   },
   "nearest_photo": [
    "customs/mai_redone_credits",
@@ -125,7 +125,6 @@
  },
  "prop_fit": {
   "fits": 184,
-  "unmeasured": 2,
-  "rescaled": 103
+  "rescaled": 105
  }
 }

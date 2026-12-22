@@ -7,13 +7,13 @@
   "looked_up": 87,
   "drawn": 89,
   "by_tier": {
-   "addon": 26,
-   "default": 52,
+   "addon": 25,
+   "default": 53,
    "map": 9
   },
   "free_by_tier": {
-   "addon": 81,
-   "default": 8
+   "addon": 78,
+   "default": 9
   },
   "nearest_photo": [
    "building_template/building_template004f",
@@ -21,6 +21,9 @@
    "dev/dev_measurecolorscale01",
    "halflife/+aexit",
    "metal/metalroof008a_cheap",
+   "models/weapons/w_models/eod.h4wk.spas12/map1_h4wk",
+   "models/weapons/w_models/eod.h4wk.spas12/map2_h4wk",
+   "models/weapons/w_models/eod.h4wk.spas12/map3_h4wk",
    "props/cardboardbox001a",
    "surf_bathroom/akron",
    "surf_bathroom/blowdryer_logo",
@@ -204,10 +207,10 @@
   "gameplay_lost": 8
  },
  "prop_fit": {
-  "rescaled": 27,
+  "rescaled": 35,
   "boxed": 12,
-  "unmeasured": 18,
   "rescaled_upright": 1,
-  "fits": 10
+  "fits": 10,
+  "unmeasured": 10
  }
 }

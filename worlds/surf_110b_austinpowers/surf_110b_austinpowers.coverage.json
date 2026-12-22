@@ -5,14 +5,14 @@
  "sha256": "23d2c56976882579d1814e6d291f724f2136313c198f26046f9aada92d790efc",
  "textures": {
   "looked_up": 53,
-  "drawn": 53,
+  "drawn": 52,
   "by_tier": {
-   "addon": 8,
-   "default": 41,
+   "addon": 7,
+   "default": 42,
    "map": 4
   },
   "free_by_tier": {
-   "addon": 44,
+   "addon": 43,
    "default": 8
   },
   "nearest_photo": [
@@ -45,6 +45,7 @@
    "austinpowerstex/start",
    "austinpowerstex/top",
    "austinpowerstex/topsecretlair",
+   "austinpowerstex/walltex1",
    "de_piranesi/walltrim01",
    "nippertextures/westwood/nm_gas_floor1",
    "nippertextures/westwood/nmww_wall1"
@@ -194,7 +195,8 @@
  },
  "prop_fit": {
   "fits": 88,
-  "rescaled": 94,
-  "fitted_in": 52
+  "rescaled": 70,
+  "fitted_in": 28,
+  "unmeasured": 24
  }
 }

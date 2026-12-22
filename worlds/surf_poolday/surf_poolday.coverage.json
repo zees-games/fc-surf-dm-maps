@@ -7,12 +7,12 @@
   "looked_up": 35,
   "drawn": 34,
   "by_tier": {
-   "addon": 19,
-   "default": 9,
+   "addon": 18,
+   "default": 10,
    "map": 7
   },
   "free_by_tier": {
-   "addon": 31,
+   "addon": 30,
    "default": 3
   },
   "nearest_photo": [

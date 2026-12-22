@@ -5,15 +5,15 @@
  "sha256": "da9b65917c6635189f1e734ea9d836073b95bc05007c25798aae2335a13f38b9",
  "textures": {
   "looked_up": 27,
-  "drawn": 25,
+  "drawn": 26,
   "by_tier": {
-   "addon": 12,
-   "default": 11,
+   "addon": 11,
+   "default": 12,
    "map": 4
   },
   "free_by_tier": {
    "addon": 18,
-   "default": 6
+   "default": 7
   },
   "nearest_photo": [
    "cs_havana/curb04",
@@ -162,8 +162,8 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 86,
+  "rescaled": 118,
   "fits": 24,
-  "unmeasured": 46
+  "unmeasured": 14
  }
 }

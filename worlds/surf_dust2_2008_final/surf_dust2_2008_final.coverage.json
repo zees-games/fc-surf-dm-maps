@@ -7,8 +7,8 @@
   "looked_up": 61,
   "drawn": 60,
   "by_tier": {
-   "addon": 10,
-   "default": 15,
+   "addon": 9,
+   "default": 16,
    "map": 36
   },
   "free_by_tier": {
@@ -130,9 +130,10 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "fits": 78,
-  "rescaled": 116,
-  "unmeasured": 76,
-  "boxed": 4
+  "fits": 104,
+  "rescaled": 165,
+  "boxed": 7,
+  "fitted_in": 2,
+  "unmeasured": 49
  }
 }

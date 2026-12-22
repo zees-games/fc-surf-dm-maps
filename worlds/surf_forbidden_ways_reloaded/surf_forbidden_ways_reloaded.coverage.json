@@ -5,18 +5,19 @@
  "sha256": "5c2918ea90e3b75fbb73f50b7d20c05e523bf7aaa423d496c88440c0efabad13",
  "textures": {
   "looked_up": 16,
-  "drawn": 16,
+  "drawn": 14,
   "by_tier": {
-   "addon": 7,
-   "default": 9
+   "addon": 5,
+   "default": 11
   },
   "free_by_tier": {
-   "addon": 10,
+   "addon": 7,
    "default": 6
   },
   "nearest_photo": [
    "customs/forbiddenadvice",
    "customs/forbiddenbeschriftung",
+   "customs/fw1",
    "customs/fw2"
   ]
  },

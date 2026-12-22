@@ -13,7 +13,7 @@
    "url": "https://ambientcg.com/view?id=Metal028",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 687
+   "uses": 347
   },
   {
    "kind": "texture",
@@ -184,16 +184,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 211
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Wallpaper001A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wallpaper001A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 150
   },
   {
    "kind": "texture",
@@ -617,6 +607,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/own_set_110x183x26_6a7270_wallconsole1d5ddba",
+   "author": "Gamespice (generated for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Gamespice generated model",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_bar_chair_round_01",
    "author": "Dairon Sanchez",
    "licence": "CC0-1.0",
@@ -624,6 +624,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 11
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_chinese_console_table",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/chinese_console_table",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",
@@ -647,16 +657,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_wooden_table_02",
-   "author": "Serhii Khromov",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wooden_table_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
    "name": "lib/sf_door_wood_afed97",
    "author": "DiggenDigga",
    "licence": "CC-BY-4.0",
@@ -664,16 +664,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_japan_vending_machine_soft_drink_431394",
-   "author": "ditovirnantio",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-431394ee886141349e187fb8dcc2307a",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 4
   }
  ]
 }
