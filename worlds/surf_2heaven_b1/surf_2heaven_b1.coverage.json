@@ -4,17 +4,17 @@
  "map": "surf_2heaven_b1",
  "sha256": "d594b9fa3f555fdbf11a3bc4c75500c9741e5c46bbd8c126e7f95e419802a96b",
  "textures": {
-  "looked_up": 29,
+  "looked_up": 30,
   "drawn": 25,
   "by_tier": {
    "addon": 12,
    "default": 5,
-   "fallback": 1,
-   "map": 11
+   "map": 13
   },
   "free_by_tier": {
    "addon": 20,
-   "default": 5
+   "default": 4,
+   "nearest": 1
   },
   "nearest_photo": []
  },
@@ -69,9 +69,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "2HEAVEN/LOGO"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [
    "antlion.mdl",
@@ -99,7 +97,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 1,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 2,
   "sounds_unmapped": 8,
