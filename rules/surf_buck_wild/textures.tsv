@@ -1,0 +1,8 @@
+# Map tier for surf_buck_wild: the custom space faces (rt/dn/up/lf of a sky, no original image) and cs_italy/black took grey ground, the dark citadel floor light terrazzo, the dark red carpet a pale weave.
+bucknasty/ab_spacert	pbr_Metal028	
+bucknasty/ab_spacedn	pbr_Metal028	
+bucknasty/ab_spaceup	pbr_Metal028	
+bucknasty/ab_spacelf	pbr_Metal028	
+cs_italy/black	pbr_Metal028	
+metal/citadel_tilefloor016a	pbr_Metal028	
+props/carpetfloor008a	pbr_Fabric054	
