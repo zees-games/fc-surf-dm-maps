@@ -1,2 +1,12 @@
 # Map tier for surf_greatriver_xdre4m: cs_italy/black is a flat black surface; the colour match gave it light gravel (pbr_Ground014). Darkest set instead.
 cs_italy/black	pbr_Asphalt027A	
+# Original is pale cream plaster; the colour match gave it brushed metal (Metal062A).
+building_template/courtyard_template001a	pbr_Plaster002	
+# Original is dark mossy earth; Ground001 reads as grey tarmac with moss.
+cs_havana/dirtfloor006a	pbr_Ground047	
+# Original is near-black brown soil; the match gave wet cobbles (Gravel021).
+de_cbble/grounddirt	pbr_Ground045	
+# Original is brown dirt with gravel; the match gave flat concrete.
+de_train/blendgraveldirt001a	pbr_Ground023	
+# Original is stacked rough stone courses; stone_tiles_02 is crazy paving.
+stone/stonewall014b	pbr_stone_wall_04	

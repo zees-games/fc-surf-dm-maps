@@ -7,9 +7,9 @@
   "looked_up": 21,
   "drawn": 19,
   "by_tier": {
-   "addon": 11,
-   "default": 9,
-   "map": 1
+   "addon": 7,
+   "default": 8,
+   "map": 6
   },
   "free_by_tier": {
    "addon": 13,
@@ -17,8 +17,7 @@
   },
   "nearest_photo": [
    "effects/tp_eyefx/tpeye3",
-   "sprites/combineball_glow_black_1",
-   "stone/stonewall014b"
+   "sprites/combineball_glow_black_1"
   ]
  },
  "models": {
