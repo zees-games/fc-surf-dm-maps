@@ -7,13 +7,13 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_grass_concrete_pavement",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_sand_01",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grass_concrete_pavement",
+   "url": "https://polyhaven.com/a/sand_01",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 131
+   "uses": 161
   },
   {
    "kind": "texture",
@@ -34,16 +34,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 69
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_damp_beach_sand_02",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/damp_beach_sand_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 30
   },
   {
    "kind": "texture",
@@ -117,11 +107,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_blue_plaster_wall",
-   "author": "Dimitrios Savva",
+   "name": "pbr_Rocks023",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/blue_plaster_wall",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Rocks023",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 2
   },
@@ -134,16 +124,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 6
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Rock046L",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock046L",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 0
   },
   {
    "kind": "model",
