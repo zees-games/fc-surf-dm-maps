@@ -27,13 +27,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones065",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_rough_block_wall",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones065",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/rough_block_wall",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 107
+   "uses": 108
   },
   {
    "kind": "texture",
@@ -77,13 +77,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rocks_ground_01",
-   "author": "Rob Tuytel",
+   "name": "pbr_concrete_wall_008",
+   "author": "Dario Barresi, Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rocks_ground_01",
+   "url": "https://polyhaven.com/a/concrete_wall_008",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 69
+   "uses": 68
   },
   {
    "kind": "texture",
@@ -97,20 +97,20 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_flower_scattered_dirt",
-   "author": "Dimitrios Savva",
+   "name": "pbr_cobblestone_floor_03",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/flower_scattered_dirt",
+   "url": "https://polyhaven.com/a/cobblestone_floor_03",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 86
+   "uses": 84
   },
   {
    "kind": "texture",
-   "name": "pbr_Rocks004",
+   "name": "pbr_Bricks076B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rocks004",
+   "url": "https://ambientcg.com/view?id=Bricks076B",
    "source": "ambientCG",
    "attribution": false,
    "uses": 71
@@ -267,6 +267,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_flower_scattered_dirt",
+   "author": "Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/flower_scattered_dirt",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Gravel021",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -314,16 +324,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 4
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Ground014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 0
   },
   {
    "kind": "model",

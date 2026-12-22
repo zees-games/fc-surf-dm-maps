@@ -7,18 +7,16 @@
   "looked_up": 41,
   "drawn": 41,
   "by_tier": {
-   "addon": 28,
-   "default": 13
+   "addon": 25,
+   "default": 11,
+   "map": 5
   },
   "free_by_tier": {
    "addon": 38,
    "default": 3
   },
   "nearest_photo": [
-   "de_aztec/stonework05d",
-   "de_dust/dusandcrete",
    "metal/e3_logodoor",
-   "nature/water_canals03_beneath",
    "stone/infflrd_blend_dirt",
    "surf_japan_ptad/banner1b",
    "surf_japan_ptad/banner2c",
@@ -30,9 +28,10 @@
   ]
  },
  "models": {
-  "looked_up": 3,
+  "looked_up": 4,
   "by_tier": {
-   "default": 3
+   "default": 3,
+   "dropped": 1
   }
  },
  "sounds": {

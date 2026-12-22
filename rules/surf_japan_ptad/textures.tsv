@@ -1,0 +1,6 @@
+# Map tier for surf_japan_ptad: stone walls drew checker tiles and pebbles, a cobbled floor drew flower dirt, and concrete drew gravel.
+de_aztec/stonework05	pbr_rough_block_wall	
+stone/stonewall006a	pbr_Bricks076B	
+stone/infflrd_blend_dirt	pbr_cobblestone_floor_03	
+de_dust/dusandcrete	pbr_concrete_wall_008	
+de_aztec/stonework05d	pbr_rough_block_wall	
