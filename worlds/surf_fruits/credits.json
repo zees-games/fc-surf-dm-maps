@@ -253,7 +253,7 @@
    "url": "https://polyhaven.com/a/concrete_tiles_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 251
+   "uses": 224
   },
   {
    "kind": "texture",
@@ -384,6 +384,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Asphalt027A",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Asphalt027A",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 27
   },
   {
    "kind": "texture",
