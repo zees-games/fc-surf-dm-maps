@@ -5,19 +5,19 @@
  "sha256": "da9b65917c6635189f1e734ea9d836073b95bc05007c25798aae2335a13f38b9",
  "textures": {
   "looked_up": 27,
-  "drawn": 27,
+  "drawn": 25,
   "by_tier": {
-   "addon": 16,
-   "default": 11
+   "addon": 12,
+   "default": 11,
+   "map": 4
   },
   "free_by_tier": {
-   "addon": 20,
-   "default": 7
+   "addon": 18,
+   "default": 6
   },
   "nearest_photo": [
    "cs_havana/curb04",
    "custommaterials/matrixcode",
-   "models/props/de_nuke/light_red1_glass",
    "models/props_combine/citadel_cable"
   ]
  },
@@ -25,7 +25,8 @@
   "looked_up": 14,
   "by_tier": {
    "category": 1,
-   "default": 13
+   "default": 12,
+   "map": 1
   }
  },
  "sounds": {
@@ -161,8 +162,8 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 30,
+  "rescaled": 86,
   "fits": 24,
-  "unmeasured": 102
+  "unmeasured": 46
  }
 }

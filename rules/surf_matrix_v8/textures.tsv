@@ -1,0 +1,5 @@
+# Map tier for surf_matrix_v8: white lamp and red light glass drew as gravel and rust, black as grey gravel, poured concrete as speckled terrazzo.
+concrete/concretewall026a	pbr_Concrete034	
+lights/white001	pbr_Paint001	#f4f4f0
+models/props/de_nuke/light_red1_glass	pbr_Paint001	#c01010
+cs_italy/black	pbr_Asphalt027A	#303030
