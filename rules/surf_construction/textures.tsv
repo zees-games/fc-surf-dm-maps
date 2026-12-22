@@ -2,3 +2,7 @@
 lights/white001	pbr_OfficeCeiling001	
 cs_havana/white	pbr_OfficeCeiling001	
 tools/toolsblack	pbr_Metal028	
+# the shared table draws the worn floor plates as chequer plate, the riveted wall plates as blurred steel and the brick paving as rough rock
+metal/metalfloor003a	pbr_concrete_tiles_02	
+metal/metalpipe009a	pbr_MetalPlates003	
+stone/stonefloor006a	pbr_brick_pavement_02	
