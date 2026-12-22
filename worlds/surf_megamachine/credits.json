@@ -7,10 +7,10 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Tiles007",
+   "name": "pbr_Tiles045",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles007",
+   "url": "https://ambientcg.com/view?id=Tiles045",
    "source": "ambientCG",
    "attribution": false,
    "uses": 238
@@ -127,13 +127,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock038",
+   "name": "pbr_Rock046L",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock038",
+   "url": "https://ambientcg.com/view?id=Rock046L",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 13
+   "uses": 7
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Rock050",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Rock050",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -144,6 +154,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 25
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_aerial_ground_rock",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/aerial_ground_rock",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -203,17 +223,17 @@
    "url": "https://ambientcg.com/view?id=Metal028",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 6
+   "uses": 5
   },
   {
    "kind": "texture",
-   "name": "pbr_Terrazzo013",
+   "name": "pbr_Concrete034",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Terrazzo013",
+   "url": "https://ambientcg.com/view?id=Concrete034",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 24
+   "uses": 29
   },
   {
    "kind": "texture",
@@ -227,41 +247,31 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground014",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_flamed_black_veneer",
+   "author": "Jenelle van Heerden",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/flamed_black_veneer",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 9
   },
   {
    "kind": "texture",
-   "name": "pbr_Tiles071",
+   "name": "pbr_Fabric032",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles071",
+   "url": "https://ambientcg.com/view?id=Fabric032",
    "source": "ambientCG",
    "attribution": false,
    "uses": 6
   },
   {
    "kind": "texture",
-   "name": "pbr_Terrazzo017",
+   "name": "pbr_Concrete019",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Terrazzo017",
+   "url": "https://ambientcg.com/view?id=Concrete019",
    "source": "ambientCG",
-   "attribution": false,
-   "uses": 5
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_blue_plaster_wall",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/blue_plaster_wall",
-   "source": "polyhaven",
    "attribution": false,
    "uses": 2
   },
@@ -326,12 +336,22 @@
    "uses": 12
   },
   {
+   "kind": "texture",
+   "name": "pbr_Ground014",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Ground014",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 0
+  },
+  {
    "kind": "model",
-   "name": "lib/kenney_food-kit_lemon-half",
+   "name": "lib/kenney_survival-kit_fish",
    "author": "Kenney",
    "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/food-kit",
-   "source": "Kenney Food Kit",
+   "url": "https://kenney.nl/assets/survival-kit",
+   "source": "Kenney Survival Kit",
    "attribution": false,
    "uses": 3
   },
@@ -367,6 +387,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_rubber_duck_toy",
+   "author": "Plat251",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rubber_duck_toy",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "rock",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -374,16 +404,6 @@
    "source": "Kenney Nature Kit",
    "attribution": false,
    "uses": 7
-  },
-  {
-   "kind": "model",
-   "name": "signpost",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/survival-kit",
-   "source": "Kenney Survival Kit",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "sound",

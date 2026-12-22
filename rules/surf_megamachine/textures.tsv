@@ -1,0 +1,9 @@
+# Judged against the originals on tools/texture_sheet.py.
+# Dark stone tiles, was pale speckled tile.
+metal/citadel_tilefloor016a	pbr_Tiles045	
+# Plain pale concrete, was speckled terrazzo.
+concrete/concretewall015a	pbr_Concrete034	
+# Black, was grey gravel.
+cs_italy/black	pbr_flamed_black_veneer	#101010
+# Plain mid grey (the floor under the water), was blue plaster.
+dev/dev_waterbeneath2	pbr_Concrete019	
