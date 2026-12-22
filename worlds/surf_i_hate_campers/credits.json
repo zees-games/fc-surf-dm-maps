@@ -47,10 +47,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Marble016",
+   "name": "pbr_Concrete044C",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Marble016",
+   "url": "https://ambientcg.com/view?id=Concrete044C",
    "source": "ambientCG",
    "attribution": false,
    "uses": 109
@@ -67,11 +67,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedMetal009",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_hazard_yellow",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedMetal009",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
+   "source": "GameSpice",
    "attribution": false,
    "uses": 5
   },
@@ -97,11 +97,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_grass_path_3",
-   "author": "Rob Tuytel",
+   "name": "pbr_ThatchedRoof002A",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grass_path_3",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=ThatchedRoof002A",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },

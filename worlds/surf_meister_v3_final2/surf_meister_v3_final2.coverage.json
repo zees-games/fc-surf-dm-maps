@@ -7,26 +7,26 @@
   "looked_up": 109,
   "drawn": 99,
   "by_tier": {
-   "addon": 73,
+   "addon": 71,
    "default": 29,
-   "map": 7
+   "map": 9
   },
   "free_by_tier": {
-   "addon": 92,
-   "default": 6
+   "addon": 90,
+   "default": 8
   },
   "nearest_photo": [
+   "concrete/concretewall013d",
    "concrete/concretewall028a",
    "de_chateau/stairmarble01",
-   "de_piranesi/marblefloor04",
    "de_prodigy/ceiling01",
    "metal/industrialbellbottomon02",
-   "metal/metalwall001b_cheap",
    "metal/metalwall021a_cheap",
    "metal/metalwall042a",
    "metal/metalwall066a",
    "metal/metalwall068a",
-   "nature/dirtfloor003a"
+   "nature/dirtfloor003a",
+   "props/plasticexitsign001b"
   ]
  },
  "models": {
@@ -214,9 +214,7 @@
    "logic_branch_listener.Test",
    "point_hurt.Hurt"
   ],
-  "surfaces_opaque": [
-   "models/props_combine/portalball001_sheet"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:ai_changetarget (approximated)",
    "class_unsupported:func_fish_pool (approximated)",
@@ -247,13 +245,13 @@
   "keys_unmapped": 28,
   "links_unresolved": 8,
   "inputs_unimplemented": 7,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 18
  },
  "prop_fit": {
-  "rescaled": 114,
+  "rescaled": 111,
   "boxed": 30,
-  "fits": 117,
-  "unmeasured": 2
+  "fits": 112,
+  "unmeasured": 6
  }
 }

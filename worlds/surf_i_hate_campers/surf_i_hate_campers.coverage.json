@@ -7,8 +7,9 @@
   "looked_up": 20,
   "drawn": 20,
   "by_tier": {
-   "addon": 12,
-   "default": 8
+   "addon": 13,
+   "default": 5,
+   "map": 2
   },
   "free_by_tier": {
    "addon": 17,
@@ -16,9 +17,7 @@
   },
   "nearest_photo": [
    "models/props/cs_office/snowmana",
-   "nature/blendgrassdirt001a",
-   "props/hazardstrip001a",
-   "stone/marblefloor001d"
+   "nature/blendgrassdirt001a"
   ]
  },
  "models": {

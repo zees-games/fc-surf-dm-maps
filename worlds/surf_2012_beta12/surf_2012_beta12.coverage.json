@@ -13,15 +13,15 @@
    "map": 5
   },
   "free_by_tier": {
-   "addon": 70,
-   "default": 12
+   "addon": 65,
+   "default": 17
   },
   "nearest_photo": [
    "concrete/concretefloor039a_cheap",
-   "concrete/concretewall002a",
    "concrete/concretewall075e",
    "concrete/concretewall076h",
    "concrete/concretewall076j",
+   "halflife/generic015p",
    "icecreamlock/colordblue",
    "icecreamlock/colorred",
    "metal/metalpipe006a",
@@ -126,9 +126,7 @@
   ],
   "links_unresolved": [],
   "inputs_unimplemented": [],
-  "surfaces_opaque": [
-   "models/props_combine/portalball001_sheet"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:weapon_hegrenade (approximated)",
    "player_input:color x2",
@@ -144,7 +142,7 @@
   "keys_unmapped": 9,
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 3
  },
  "prop_fit": {
