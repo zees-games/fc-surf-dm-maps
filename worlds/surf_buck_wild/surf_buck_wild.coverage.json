@@ -7,27 +7,26 @@
   "looked_up": 69,
   "drawn": 56,
   "by_tier": {
-   "addon": 26,
+   "addon": 27,
    "default": 40,
-   "map": 3
+   "map": 2
   },
   "free_by_tier": {
-   "addon": 37,
+   "addon": 36,
    "default": 13
   },
   "nearest_photo": [
    "bucknasty/10xrvmf",
+   "bucknasty/ampevmf2",
    "bucknasty/ampvmf",
    "bucknasty/b-wvmf",
    "bucknasty/bullseye",
    "bucknasty/droughtvmf",
    "bucknasty/insanityvmf",
    "bucknasty/nocturnalvmf",
-   "bucknasty/spacedoutvmf",
    "bucknasty/thriller2vmf",
    "bucknasty/thrillervmf",
-   "effects/tp_eyefx/tpeye",
-   "models/combine_citadel/combine_citadel001"
+   "effects/tp_eyefx/tpeye"
   ]
  },
  "models": {
