@@ -87,9 +87,9 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_akai_final",
 			"into": "maps/surf_akai_final",
 			"kind": "store",
-			"manifest_sha256": "91e46b0f1b1761b0f0bb179aaf226d8ba6ebbe0f0f786099fa07d7a7ff8a141e",
+			"manifest_sha256": "d1992b53d74c33a013c738fccffb6923767b14c37bd275603ef4de9bf109155b",
 			"optional": true,
-			"version": "1.2.10"
+			"version": "1.2.12"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_amplitude_encore",
@@ -223,9 +223,9 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_forbidden_ways_2nd",
 			"into": "maps/surf_forbidden_ways_2nd",
 			"kind": "store",
-			"manifest_sha256": "55c8857a71f77cfa656ef94bb9c0c674eea8ea498a9594eba53a8e4b1d2ff62d",
+			"manifest_sha256": "bc91f42e47e353d064838f620cd7d24902d3498aecfab211ee4097c59ad7a833",
 			"optional": true,
-			"version": "1.2.6"
+			"version": "1.2.12"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_forbidden_ways_reloaded",
@@ -295,9 +295,9 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_i_hate_campers",
 			"into": "maps/surf_i_hate_campers",
 			"kind": "store",
-			"manifest_sha256": "ca2e27eea0eb2d6e156f3fb84f7e61724e3d5f8c44a8880418c94c1ffed3be9f",
+			"manifest_sha256": "6f7d18d089658bf4fc18707d3566da9ef977cacfa8c064c2394cad5f41952a1a",
 			"optional": true,
-			"version": "1.2.6"
+			"version": "1.2.12"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_japan_ptad",
@@ -551,9 +551,9 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_the_gloaming",
 			"into": "maps/surf_the_gloaming",
 			"kind": "store",
-			"manifest_sha256": "8d41b9fe10ccd0af78e24c43e1b79f5d5615416d61538e89c0ab845477fa6fce",
+			"manifest_sha256": "60cf20fae4484d3fb662b54123679c58d10ebad78cf6eb26463d314d38e5199d",
 			"optional": true,
-			"version": "1.2.10"
+			"version": "1.2.12"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_thriller",
