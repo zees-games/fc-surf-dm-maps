@@ -23,7 +23,7 @@
    "url": "https://ambientcg.com/view?id=OfficeCeiling001",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 121
+   "uses": 117
   },
   {
    "kind": "texture",
@@ -33,7 +33,7 @@
    "url": "https://ambientcg.com/view?id=CorrugatedSteel008A",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 101
+   "uses": 35
   },
   {
    "kind": "texture",
@@ -53,7 +53,7 @@
    "url": "https://polyhaven.com/a/corrugated_iron",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 69
+   "uses": 67
   },
   {
    "kind": "texture",
@@ -63,15 +63,15 @@
    "url": "https://ambientcg.com/view?id=Fabric070",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 2
+   "uses": 13
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones065",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_white_sandstone_blocks_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones065",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/white_sandstone_blocks_02",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 19
   },
@@ -104,6 +104,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_PaintedPlaster017",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster017",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -157,23 +167,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Wood013",
+   "name": "pbr_Concrete008",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wood013",
+   "url": "https://ambientcg.com/view?id=Concrete008",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_climbing_wall_base",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/climbing_wall_base",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 209
+   "uses": 215
   },
   {
    "kind": "texture",
@@ -187,20 +187,20 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_volcanic_herringbone_01",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Concrete032",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/volcanic_herringbone_01",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Concrete032",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 32
+   "uses": 40
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal022",
+   "name": "pbr_Metal038",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal022",
+   "url": "https://ambientcg.com/view?id=Metal038",
    "source": "ambientCG",
    "attribution": false,
    "uses": 22
@@ -227,13 +227,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Marble016",
+   "name": "pbr_DiamondPlate006A",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Marble016",
+   "url": "https://ambientcg.com/view?id=DiamondPlate006A",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 90
+   "uses": 66
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Metal046B",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal046B",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 93
   },
   {
    "kind": "texture",
@@ -244,16 +254,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 38
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PaintedWood004",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedWood004",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 13
   },
   {
    "kind": "texture",
@@ -277,13 +277,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Tiles059",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_concrete_tiles_02",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles059",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/concrete_tiles_02",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 71
+   "uses": 224
   },
   {
    "kind": "texture",
@@ -297,21 +297,21 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rusty_metal_03",
-   "author": "Amal Kumar",
+   "name": "pbr_Paint001",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rusty_metal_03",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Paint001",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 5
+   "uses": 46
   },
   {
    "kind": "texture",
-   "name": "pbr_painted_plaster_wall",
-   "author": "Amal Kumar",
+   "name": "pbr_PaintedPlaster015",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/painted_plaster_wall",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster015",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 7
   },
@@ -337,10 +337,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_metal_plate",
+   "name": "pbr_green_metal_rust",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/metal_plate",
+   "url": "https://polyhaven.com/a/green_metal_rust",
    "source": "polyhaven",
    "attribution": false,
    "uses": 48
@@ -437,16 +437,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete008",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete008",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 6
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Rock060",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -454,16 +444,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 4
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Tiles058",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles058",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 153
   },
   {
    "kind": "texture",
@@ -487,50 +467,30 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete034",
+   "name": "pbr_Concrete009",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete034",
+   "url": "https://ambientcg.com/view?id=Concrete009",
    "source": "ambientCG",
    "attribution": false,
    "uses": 58
   },
   {
    "kind": "texture",
-   "name": "pbr_snow_02",
-   "author": "Rob Tuytel",
+   "name": "pbr_gs_caution_yellow",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/snow_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 18
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PaintedMetal009",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedMetal009",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
+   "source": "GameSpice",
    "attribution": false,
    "uses": 13
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete032",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete032",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 8
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_herringbone_concrete_tile_02",
+   "name": "pbr_granite_tile",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/herringbone_concrete_tile_02",
+   "url": "https://polyhaven.com/a/granite_tile",
    "source": "polyhaven",
    "attribution": false,
    "uses": 3
@@ -567,11 +527,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Fabric032",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_white_maple_veneer",
+   "author": "Jenelle van Heerden",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Fabric032",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/white_maple_veneer",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 2
   },
@@ -607,6 +567,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_snow_02",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/snow_02",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 15
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Metal061A",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -637,16 +607,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Paint001",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Paint001",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 41
-  },
-  {
-   "kind": "texture",
    "name": "pbr_rusted_shutter",
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
@@ -674,16 +634,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 4
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal046B",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal046B",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 3
   },
   {
    "kind": "texture",
@@ -777,10 +727,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal002",
+   "name": "pbr_Metal024",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal002",
+   "url": "https://ambientcg.com/view?id=Metal024",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
@@ -807,30 +757,20 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_white_maple_veneer",
-   "author": "Jenelle van Heerden",
+   "name": "pbr_brown_planks_09",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/white_maple_veneer",
+   "url": "https://polyhaven.com/a/brown_planks_09",
    "source": "polyhaven",
    "attribution": false,
    "uses": 2
   },
   {
    "kind": "texture",
-   "name": "pbr_mud_cracked_dry_03",
-   "author": "Dario Barresi, Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/mud_cracked_dry_03",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_WoodFloor039",
+   "name": "pbr_WoodFloor029",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=WoodFloor039",
+   "url": "https://ambientcg.com/view?id=WoodFloor029",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
@@ -897,6 +837,26 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxcattails",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 14
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_pirate-kit_palm-straight",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/pirate-kit",
+   "source": "Kenney Pirate Kit",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_desk_lamp_arm_01",
    "author": "Yann Kervran, Kuutti Siitonen",
    "licence": "CC0-1.0",
@@ -937,16 +897,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_potted_plant_02",
-   "author": "Rico Cilliers",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/potted_plant_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 14
-  },
-  {
-   "kind": "model",
    "name": "lib/sf_leaf_tree_ps1_low_poly_d799c0",
    "author": "Wersaus33",
    "licence": "CC-BY-4.0",
@@ -954,16 +904,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 12
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_pine_tree_d45218",
-   "author": "evolveduk",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d45218a3fab349e5b1de040f29e7b6f9",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 3
   },
   {
    "kind": "model",

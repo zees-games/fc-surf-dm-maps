@@ -1,5 +1,5 @@
 # surf_fruits: sets picked by eye against the originals' colours.
-metal/citadel_tilefloor016a	pbr_Tiles059
+metal/citadel_tilefloor016a	pbr_concrete_tiles_02
 cs_italy/orange	pbr_SheetMetal003
 nature/water_dx70_beneath	pbr_white_stucco_02
 nature/blenddirtgrass001b	pbr_Gravel021
@@ -8,3 +8,14 @@ cs_italy/white	pbr_OfficeCeiling001
 models/props/de_nuke/pipeset_metal	pbr_CorrugatedSteel007C
 icecreamlock/colorddgreen	pbr_CorrugatedSteel006A
 icecreamlock/colordred	pbr_rusty_corrugated_iron
+de_aztec/stonework05	pbr_white_sandstone_blocks_02
+tile/tilefloor016a	pbr_concrete_tiles_02
+cs_italy/pipe_wall5_1	pbr_green_metal_rust
+de_train/train_cement_floor_03	pbr_Concrete032
+concrete/concretefloor016a	pbr_Concrete008
+metal/metalwall030a	pbr_Metal038
+icecreamlock/pineapple	pbr_PaintedPlaster004
+custom/lemonglass	pbr_Paint001
+custom_fruit/cherry_grad	pbr_Paint001
+customs/orange2	pbr_Paint001
+customs/fruitcredits2	pbr_PaintedPlaster017
