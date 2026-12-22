@@ -1,9 +1,28 @@
 # Map tier for surf_bedroom: a giant bedroom in custom mytexes/ textures that do not ship, so the colour match
-# guessed paving for knit, plaster for maple, cracked mud for kauri. Tints give the recorded average colour.
-mytexes/knit-fine	pbr_Carpet001	0.87,0.86,1.0
-mytexes/wallpaper	pbr_Wallpaper001A	0.84,0.93,1.0
-mytexes/maple_american_hard	pbr_WoodFloor039
-mytexes/wood	pbr_WoodFloor039
-mytexes/kauri_nz_swamp	pbr_Wood091B
+# guessed paving for knit, plaster for maple, cracked mud for kauri. Tints give the original's average colour
+# (pass 2: woods orange again, blue knit, sky-blue wallpaper, the toy blocks in their flat colours).
+mytexes/knit-fine	pbr_Carpet001	0.51,0.49,0.91
+mytexes/wallpaper	pbr_Wallpaper001A	0.77,0.95,1.0
+mytexes/maple_american_hard	pbr_WoodFloor039	1.0,0.9,0.78
+mytexes/wood	pbr_WoodFloor039	0.99,0.9,0.76
+mytexes/kauri_nz_swamp	pbr_Wood091B	0.91,0.68,0.48
 models/props_c17/furniturefabric003a	pbr_Fabric023
 effects/black	pbr_Fabric036	0.02,0.02,0.02
+mytexes/dots	pbr_Fabric082B	0.61,0.54,0.98
+mytexes/gray	pbr_Wallpaper001C	0.83,0.82,0.85
+mytexes/red	pbr_white_stucco	1.0,0.07,0.07
+mytexes/redder	pbr_white_stucco	1.0,0.02,0.02
+mytexes/yellow	pbr_white_stucco	1.0,1.0,0.02
+mytexes/green	pbr_white_stucco	0.02,1.0,0.02
+mytexes/blue	pbr_white_stucco	0.02,0.02,1.0
+mytexes/orange	pbr_white_stucco	1.0,0.63,0.2
+mytexes/cards	pbr_white_stucco	0.68,0.69,0.84
+mytexes/crayola	pbr_white_stucco	0.91,0.86,0.33
+mytexes/crayon	pbr_white_stucco	0.84,0.45,0.64
+mytexes/cherrios	pbr_Plaster007	0.99,0.68,0.44
+mytexes/domino	pbr_OfficeCeiling005	0.94,0.94,0.92
+mytexes/domino2	pbr_OfficeCeiling005	0.89,0.9,0.88
+mytexes/domino3	pbr_OfficeCeiling005	0.91,0.91,0.89
+mytexes/domino4	pbr_OfficeCeiling005	0.89,0.9,0.88
+mytexes/domino5	pbr_OfficeCeiling005	0.86,0.87,0.85
+mytexes/domino6	pbr_OfficeCeiling005	0.83,0.84,0.82

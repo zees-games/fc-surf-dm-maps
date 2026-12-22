@@ -9,31 +9,13 @@
   "by_tier": {
    "addon": 6,
    "default": 6,
-   "fallback": 18,
-   "map": 7
+   "map": 25
   },
   "free_by_tier": {
    "addon": 30,
    "default": 3
   },
-  "nearest_photo": [
-   "mytexes/blue",
-   "mytexes/cards",
-   "mytexes/cherrios",
-   "mytexes/crayola",
-   "mytexes/crayon",
-   "mytexes/domino",
-   "mytexes/domino2",
-   "mytexes/domino3",
-   "mytexes/domino4",
-   "mytexes/dots",
-   "mytexes/gray",
-   "mytexes/green",
-   "mytexes/orange",
-   "mytexes/red",
-   "mytexes/redder",
-   "mytexes/yellow"
-  ]
+  "nearest_photo": []
  },
  "models": {
   "looked_up": 1,
@@ -74,26 +56,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "MYTEXES/BLUE",
-   "MYTEXES/CARDS",
-   "MYTEXES/CHERRIOS",
-   "MYTEXES/CRAYOLA",
-   "MYTEXES/CRAYON",
-   "MYTEXES/DOMINO",
-   "MYTEXES/DOMINO2",
-   "MYTEXES/DOMINO3",
-   "MYTEXES/DOMINO4",
-   "MYTEXES/DOMINO5",
-   "MYTEXES/DOMINO6",
-   "MYTEXES/DOTS",
-   "MYTEXES/GRAY",
-   "MYTEXES/GREEN",
-   "MYTEXES/ORANGE",
-   "MYTEXES/RED",
-   "MYTEXES/REDDER",
-   "MYTEXES/YELLOW"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [],
   "sounds_unmapped": [],
@@ -107,7 +70,7 @@
   "gameplay_lost": []
  },
  "counts": {
-  "textures_unmapped": 18,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 0,
