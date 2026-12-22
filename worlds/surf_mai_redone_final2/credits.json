@@ -37,21 +37,21 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_layers",
-   "author": "Amal Kumar",
+   "name": "pbr_concrete_layers_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_layers",
+   "url": "https://polyhaven.com/a/concrete_layers_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 14
   },
   {
    "kind": "texture",
-   "name": "pbr_green_metal_rust",
-   "author": "Rob Tuytel",
+   "name": "pbr_RoofingTiles003",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/green_metal_rust",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=RoofingTiles003",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 7
   },
@@ -64,16 +64,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 49
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_corrugated_iron",
-   "author": "Jenelle van Heerden, Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/corrugated_iron",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "texture",
@@ -97,21 +87,21 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedWood007A",
+   "name": "pbr_Tiles045",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedWood007A",
+   "url": "https://ambientcg.com/view?id=Tiles045",
    "source": "ambientCG",
    "attribution": false,
    "uses": 15
   },
   {
    "kind": "texture",
-   "name": "pbr_blue_plaster_wall",
-   "author": "Dimitrios Savva",
+   "name": "pbr_Fabric017",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/blue_plaster_wall",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Fabric017",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },
@@ -197,10 +187,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Snow009C",
+   "name": "pbr_Tiles003",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Snow009C",
+   "url": "https://ambientcg.com/view?id=Tiles003",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
@@ -247,6 +237,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxdomelight",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 45
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_weapon-pack_grenade",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -273,17 +273,7 @@
    "url": "https://polyhaven.com/a/industrial_pipe_lamp",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 44
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_industrial_wall_lamp",
-   "author": "Kuutti Siitonen",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/industrial_wall_lamp",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 4
+   "uses": 3
   },
   {
    "kind": "model",

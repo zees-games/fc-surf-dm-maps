@@ -5,14 +5,14 @@
  "sha256": "206ad9f0c0b8ff24da25a78c16418538fc19d81424e8d149c22d939b8aa0500a",
  "textures": {
   "looked_up": 31,
-  "drawn": 29,
+  "drawn": 28,
   "by_tier": {
-   "addon": 18,
-   "default": 10,
-   "map": 3
+   "addon": 16,
+   "default": 11,
+   "map": 4
   },
   "free_by_tier": {
-   "addon": 21,
+   "addon": 20,
    "default": 5
   },
   "nearest_photo": [
@@ -98,9 +98,7 @@
   ],
   "links_unresolved": [],
   "inputs_unimplemented": [],
-  "surfaces_opaque": [
-   "de_train/train_bombsite_arrow_02"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:func_buyzone (ignored)",
    "class_unsupported:item_kevlar (approximated)",
@@ -120,7 +118,7 @@
   "keys_unmapped": 4,
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 7
  },
  "prop_fit": {
