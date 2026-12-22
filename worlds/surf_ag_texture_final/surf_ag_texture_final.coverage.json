@@ -7,12 +7,13 @@
   "looked_up": 24,
   "drawn": 24,
   "by_tier": {
-   "addon": 16,
-   "default": 8
+   "addon": 15,
+   "default": 8,
+   "map": 1
   },
   "free_by_tier": {
-   "addon": 19,
-   "default": 5
+   "addon": 18,
+   "default": 6
   },
   "nearest_photo": [
    "dev/dev_blendmeasure2",
@@ -86,9 +87,7 @@
   "inputs_unimplemented": [
    "prop_physics.Wake"
   ],
-  "surfaces_opaque": [
-   "dev/dev_measureladder01"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:ammo_338mag (approximated)",
    "class_unsupported:ammo_357sig (approximated)",
@@ -113,7 +112,7 @@
   "keys_unmapped": 4,
   "links_unresolved": 0,
   "inputs_unimplemented": 1,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 12
  },
  "prop_fit": {
