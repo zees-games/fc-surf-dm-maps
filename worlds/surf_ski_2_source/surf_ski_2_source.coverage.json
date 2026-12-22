@@ -7,9 +7,9 @@
   "looked_up": 57,
   "drawn": 55,
   "by_tier": {
-   "addon": 46,
+   "addon": 31,
    "default": 10,
-   "map": 1
+   "map": 16
   },
   "free_by_tier": {
    "addon": 48,
@@ -17,6 +17,7 @@
   },
   "nearest_photo": [
    "effects/combinemuzzle2_dark",
+   "metal/metaldoor003a",
    "sprites/640hud7"
   ]
  },
@@ -24,7 +25,8 @@
   "looked_up": 17,
   "by_tier": {
    "category": 1,
-   "default": 16
+   "default": 15,
+   "map": 1
   }
  },
  "sounds": {
@@ -119,9 +121,9 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 34,
+  "rescaled": 35,
   "boxed": 1,
-  "fits": 39,
+  "fits": 38,
   "unmeasured": 2
  }
 }

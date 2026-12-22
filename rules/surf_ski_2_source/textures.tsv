@@ -1,2 +1,17 @@
 # Plain white original: the colour match gave a grey wallpaper (0.22 off); this set is 0.07 off.
 cs_havana/white	pbr_OfficeCeiling001
+metal/metalfloor005a	pbr_hangar_concrete_floor
+cs_assault/concretefloor026a	pbr_Concrete012
+concrete/concretefloor026a	pbr_Concrete012
+concrete/concretewall059d	pbr_concrete_slab_wall_02
+concrete/concretewall019a	pbr_PavingStones017
+concrete/concretefloor001a	pbr_Concrete007
+vehicle/rubbertrainfloor001a	pbr_MetalPlates005
+concrete/concretewall011c	pbr_Concrete012
+de_cbble/wallinterior01	pbr_concrete_slab_wall_02
+tile/tilefloor005a	pbr_concrete_block_wall
+concrete/concretefloor031a	pbr_Concrete044C
+concrete/concretewall002c	pbr_concrete_layers
+concrete/concretewall001a	pbr_Concrete034
+concrete/concreteceiling003a	pbr_Concrete034
+concrete/concretefloor009a	pbr_Concrete044C
