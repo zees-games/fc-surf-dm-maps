@@ -39,9 +39,9 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_2012_beta12",
 			"into": "maps/surf_2012_beta12",
 			"kind": "store",
-			"manifest_sha256": "92d84491fd29a701bfbb0a769ee9f5946b3beb3a4ff648945c2c56e683bfc2b4",
+			"manifest_sha256": "1032f1caf30a07ac29c127162959cd07fa2f058c974bc6e361a8cf4c763ab0b2",
 			"optional": true,
-			"version": "1.2.6"
+			"version": "1.2.12"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_29_12_06",
@@ -143,9 +143,9 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_buck_wild",
 			"into": "maps/surf_buck_wild",
 			"kind": "store",
-			"manifest_sha256": "76eb41ef5ebad8dfbaea00a004ed9d6b91a4fa84efecc789f482b2a46186b91a",
+			"manifest_sha256": "507c9d6b5bb8129d53514b4c4f950147f29670e4c53247694a26f9455bb66532",
 			"optional": true,
-			"version": "1.2.6"
+			"version": "1.2.12"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_buzzkill2",
@@ -471,9 +471,9 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_prisoner_v2",
 			"into": "maps/surf_prisoner_v2",
 			"kind": "store",
-			"manifest_sha256": "19592a659a69b162abb61f570c3e715864764a62df72144298200184da2e7c9c",
+			"manifest_sha256": "c9a6dfac68f4fd6460dc6c8c309bf6c8d9ccf15df4bc812cb0e8c18306827331",
 			"optional": true,
-			"version": "1.2.6"
+			"version": "1.2.12"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_rebel_resistance_final3",
@@ -503,9 +503,9 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_ski_2_source",
 			"into": "maps/surf_ski_2_source",
 			"kind": "store",
-			"manifest_sha256": "1f04753a2fa692fd6b9ccde0cd3574c3e1e7d19e802760a8f8faef27ce572163",
+			"manifest_sha256": "65a9d9bf02840bbe9523ecda59d5421ac9d5a5e46c9e0c9822e81b87ee230345",
 			"optional": true,
-			"version": "1.2.10"
+			"version": "1.2.12"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_skyscraper",
