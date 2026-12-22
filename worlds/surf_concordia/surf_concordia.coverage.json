@@ -8,35 +8,27 @@
   "drawn": 41,
   "by_tier": {
    "addon": 12,
-   "default": 26,
-   "map": 1
+   "default": 23,
+   "map": 4
   },
   "free_by_tier": {
    "addon": 35,
    "default": 4
   },
   "nearest_photo": [
-   "alkateut/concreteflat",
    "buildings/trim10",
-   "concrete/baggage_concretefloora",
-   "concrete/concrete_ext_14b",
-   "concrete/concrete_floor_02_blue",
-   "concrete/concrete_floor_05",
+   "concrete/concrete_floor_06",
    "effects/combinemuzzle2_dark",
-   "models/models/razermodels/concordiaramp_3/infwllf2",
    "models/models/razermodels/concordiaramp_3/train_metalceiling_02",
    "models/razermodels/concordiaboost1/train_metalceiling_02",
    "models/razermodels/concordiaboost2/train_metalceiling_02",
    "models/razermodels/concordiaboost3/train_metalceiling_02",
    "models/razermodels/concordiaboost4/train_metalceiling_02",
    "models/razermodels/concordiaboost5/train_metalceiling_02",
-   "models/razermodels/concordiaramp5/infwllf2",
    "models/razermodels/concordiaramp5/train_metalceiling_02",
-   "models/razermodels/concordiaramp_2/infwllf2",
    "models/razermodels/concordiaramp_2/train_metalceiling_02",
    "models/razermodels/explodingprimus01/train_metalceiling_02",
-   "nature/blend_grass_gravel_02_wvt_patch",
-   "stone/infwllf2"
+   "nature/blend_grass_gravel_02_wvt_patch"
   ]
  },
  "models": {

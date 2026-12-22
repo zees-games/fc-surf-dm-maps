@@ -1,1 +1,7 @@
 de_nuke/nukconcretewalla	pbr_Concrete002
+# surf_concordia: compared with the pak's own VTFs. No rows for the ramp and boost models: their whole collision draws as one material and the
+# original arch reads beige, so dark de_train metal is wrong there.
+# infwllf2 is coursed tan-grey ashlar, concrete_floor_05 a stained brown-grey screed, concreteflat (concrete_flat_d) a plain mid grey.
+stone/infwllf2	pbr_rough_block_wall	
+concrete/concrete_floor_05	pbr_dirty_concrete	
+alkateut/concreteflat	pbr_Concrete023	
