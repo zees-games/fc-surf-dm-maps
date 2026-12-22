@@ -1,0 +1,5 @@
+# Map tier for surf_legends: Aztec stone walls took aerial ground rock and checker paving, the rock floor a lane-marked road, the red lamp glass rusty metal; pin the kinds the originals show.
+de_aztec/stonework01c	pbr_rough_block_wall	
+de_aztec/stonework05	pbr_rough_block_wall	
+de_aztec/road01_cheap	pbr_brown_mud	
+models/props/de_nuke/light_red1_glass	pbr_Paint001	#c01010

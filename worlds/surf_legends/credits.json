@@ -7,13 +7,13 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_aerial_ground_rock",
+   "name": "pbr_rough_block_wall",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/aerial_ground_rock",
+   "url": "https://polyhaven.com/a/rough_block_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 3282
+   "uses": 4435
   },
   {
    "kind": "texture",
@@ -27,31 +27,21 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones065",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_brown_mud",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones065",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1153
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Road008A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Road008A",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/brown_mud",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 70
   },
   {
    "kind": "texture",
-   "name": "pbr_rusty_metal_03",
-   "author": "Amal Kumar",
+   "name": "pbr_Paint001",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rusty_metal_03",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Paint001",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 140
   },
@@ -64,16 +54,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 4
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Ground014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 0
   },
   {
    "kind": "model",

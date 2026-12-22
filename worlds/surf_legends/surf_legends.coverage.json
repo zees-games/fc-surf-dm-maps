@@ -5,21 +5,18 @@
  "sha256": "3e64540e9bd7d1d3d8b91f6daa2b52cde8a3daec236fb30413c15f61a068cf35",
  "textures": {
   "looked_up": 12,
-  "drawn": 12,
+  "drawn": 10,
   "by_tier": {
-   "addon": 5,
-   "default": 7
+   "addon": 3,
+   "default": 5,
+   "map": 4
   },
   "free_by_tier": {
-   "addon": 8,
+   "addon": 6,
    "default": 4
   },
   "nearest_photo": [
-   "de_aztec/road01_cheap",
-   "dev/dev_waterbeneath2",
-   "happysky/happysky",
-   "models/props/de_nuke/light_red1_glass",
-   "nature/water_movingplane_beneath"
+   "happysky/happysky"
   ]
  },
  "models": {
