@@ -1,5 +1,7 @@
-# Map tier: ribbed black roof plates were speckled sheet, a brown metal floor was a wooden barrel, dull brown wall plate was heavy rust, flat black was light gravel.
+# Map tier: ribbed black roof plates are dark painted planks, the grimy near-black walls dark mottled metal, a brown metal floor was a wooden barrel, dull brown wall plate was heavy rust, flat black was light gravel (painted planks stay within the gate on a black original). No tints: packs draw fallbacks untinted.
 de_train/train_metalceiling_01	pbr_black_painted_planks	
 metal/metalfloor005a	pbr_metal_plate	
 metal/metalwall030a	pbr_Concrete042C	
-cs_italy/black	pbr_Metal028	
+cs_italy/black	pbr_black_painted_planks	
+de_train/train_metalceiling_02	pbr_Metal029	
+concrete/concretefloor033a	pbr_Concrete030	

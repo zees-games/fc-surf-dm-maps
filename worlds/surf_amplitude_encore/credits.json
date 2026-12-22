@@ -13,25 +13,25 @@
    "url": "https://polyhaven.com/a/black_painted_planks",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 579
+   "uses": 593
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal028",
+   "name": "pbr_Metal029",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal028",
+   "url": "https://ambientcg.com/view?id=Metal029",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 1648
+   "uses": 1634
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedMetal009",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_caution_yellow",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedMetal009",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
+   "source": "GameSpice",
    "attribution": false,
    "uses": 888
   },
@@ -87,10 +87,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_DiamondPlate007B",
+   "name": "pbr_Asphalt029B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=DiamondPlate007B",
+   "url": "https://ambientcg.com/view?id=Asphalt029B",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
