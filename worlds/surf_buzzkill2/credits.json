@@ -7,13 +7,13 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_marble_rock_02",
-   "author": "Amal Kumar",
+   "name": "pbr_white_sandstone_blocks_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/marble_rock_02",
+   "url": "https://polyhaven.com/a/white_sandstone_blocks_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 214
+   "uses": 252
   },
   {
    "kind": "texture",
@@ -24,16 +24,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 92
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_stone_wall",
-   "author": "Dario Barresi, Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_wall",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 38
   },
   {
    "kind": "texture",
@@ -53,7 +43,7 @@
    "url": "https://ambientcg.com/view?id=Ground014",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 23
+   "uses": 6
   },
   {
    "kind": "texture",
@@ -77,20 +67,30 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_wood_inlaid_stone_wall",
-   "author": "Amal Kumar",
+   "name": "pbr_old_planks_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wood_inlaid_stone_wall",
+   "url": "https://polyhaven.com/a/old_planks_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 3
   },
   {
    "kind": "texture",
-   "name": "pbr_herringbone_concrete_tile_03",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Concrete036",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/herringbone_concrete_tile_03",
+   "url": "https://ambientcg.com/view?id=Concrete036",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 17
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_wood_planks_grey",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/wood_planks_grey",
    "source": "polyhaven",
    "attribution": false,
    "uses": 5
@@ -127,20 +127,20 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_compost_bag_02",
-   "author": "Satyaki Mandal",
+   "name": "lib/own_box_10x407x17_707060",
+   "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/compost_bag_02",
-   "source": "Poly Haven",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Gamespice generated model",
    "attribution": false,
    "uses": 4
   },
   {
    "kind": "model",
-   "name": "lib/ph_ladder_sectioned_01",
-   "author": "MP",
+   "name": "lib/ph_compost_bag_02",
+   "author": "Satyaki Mandal",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/ladder_sectioned_01",
+   "url": "https://polyhaven.com/a/compost_bag_02",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 4

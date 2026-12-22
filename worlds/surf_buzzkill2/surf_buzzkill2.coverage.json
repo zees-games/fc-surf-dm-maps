@@ -7,17 +7,16 @@
   "looked_up": 20,
   "drawn": 18,
   "by_tier": {
-   "addon": 13,
+   "addon": 9,
    "default": 6,
-   "fallback": 1
+   "map": 5
   },
   "free_by_tier": {
    "addon": 14,
    "default": 4
   },
   "nearest_photo": [
-   "de_dust/ducrtlrgsd",
-   "de_dust/picrate2"
+   "de_dust/ducrtlrgsd"
   ]
  },
  "models": {
@@ -68,9 +67,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "CUSTOMS/BAND1"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [],
   "sounds_unmapped": [],
@@ -94,7 +91,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 1,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 0,
@@ -106,8 +103,9 @@
   "gameplay_lost": 2
  },
  "prop_fit": {
-  "rescaled": 12,
-  "boxed": 8,
+  "rescaled": 8,
+  "boxed": 4,
+  "unmeasured": 4,
   "fits": 4
  }
 }
