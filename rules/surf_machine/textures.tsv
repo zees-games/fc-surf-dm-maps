@@ -1,0 +1,18 @@
+# Judged against the originals on tools/texture_sheet.py.
+# Plain off-white painted walls, were speckled terrazzo (015a is the largest surface of the map).
+concrete/concretewall015a	pbr_PaintedPlaster017	
+concrete/concretewall013a	pbr_PaintedPlaster017	
+# Painted block wall, was smooth concrete.
+concrete/concretewall041a	pbr_Bricks019	
+# Plain concrete, was lined cladding.
+concrete/concretewall001a	pbr_Concrete034	
+# Black and tan checker, was plain granite.
+tile/tilefloor001a	pbr_checkered_pavement_tiles	
+# Grey square tile grid, was smooth plaster.
+concrete/concretefloor001a	pbr_Tiles007	
+# Plain grey floor under the water.
+dev/dev_waterbeneath2	pbr_Concrete019	
+# See-through sign faces in the source (art not shipped with the map): glass, not an opaque white slab.
+Z_JUST_JUMP	glass	
+Z_THANKS	glass	
+Z_TO_SEE	glass	

@@ -7,19 +7,17 @@
   "looked_up": 32,
   "drawn": 32,
   "by_tier": {
-   "addon": 21,
-   "default": 11
+   "addon": 14,
+   "default": 8,
+   "map": 10
   },
   "free_by_tier": {
-   "addon": 27,
-   "default": 5
+   "addon": 24,
+   "default": 8
   },
   "nearest_photo": [
    "building_template/building_template022a",
-   "de_train/train_blinds_03",
-   "z_just_jump",
-   "z_thanks",
-   "z_to_see"
+   "de_train/train_blinds_03"
   ]
  },
  "models": {
@@ -79,9 +77,10 @@
   "gameplay_lost": 0
  },
  "prop_fit": {
-  "rescaled": 10,
-  "unmeasured": 15,
-  "fits": 8,
+  "rescaled": 23,
+  "fits": 9,
+  "unmeasured": 1,
+  "boxed": 2,
   "fitted_in": 8
  }
 }
