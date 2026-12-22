@@ -7,9 +7,9 @@
   "looked_up": 41,
   "drawn": 40,
   "by_tier": {
-   "addon": 24,
-   "default": 12,
-   "map": 5
+   "addon": 13,
+   "default": 11,
+   "map": 17
   },
   "free_by_tier": {
    "addon": 37,
@@ -22,15 +22,15 @@
    "surf_japan_ptad/cloudsmum",
    "surf_japan_ptad/demonsmum",
    "surf_japan_ptad/omegasmum",
-   "surf_japan_ptad/pillagesmum",
-   "wood/milwall001"
+   "surf_japan_ptad/pillagesmum"
   ]
  },
  "models": {
   "looked_up": 4,
   "by_tier": {
-   "default": 3,
-   "dropped": 1
+   "default": 2,
+   "dropped": 1,
+   "map": 1
   }
  },
  "sounds": {
@@ -199,8 +199,8 @@
   "gameplay_lost": 9
  },
  "prop_fit": {
-  "rescaled": 11,
-  "rescaled_upright": 10,
-  "fits": 11
+  "fits": 13,
+  "rescaled": 9,
+  "rescaled_upright": 8
  }
 }

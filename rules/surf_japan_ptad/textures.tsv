@@ -1,6 +1,18 @@
-# Map tier for surf_japan_ptad: stone walls drew checker tiles and pebbles, a cobbled floor drew flower dirt, and concrete drew gravel.
+# Map tier for surf_japan_ptad: pins for surfaces the shared table drew as something else (tiles, pebbles, a climbing wall, snow).
 de_aztec/stonework05	pbr_rough_block_wall	
 stone/stonewall006a	pbr_Bricks076B	
 stone/infflrd_blend_dirt	pbr_cobblestone_floor_03	
 de_dust/dusandcrete	pbr_concrete_wall_008	
 de_aztec/stonework05d	pbr_rough_block_wall	
+cs_havana/ground01grass	pbr_Grass004	0.7,0.58,0.65
+cs_havana/iceilb01	pbr_dirty_concrete	
+stone/stonefloor011a	pbr_cobblestone_pavement	
+de_aztec/stonework01mossc	pbr_rough_block_wall	
+stone/stonewall006b	pbr_stone_wall_05	
+cs_italy/picrate1	pbr_old_planks_02	
+cs_italy/picrate2	pbr_old_planks_02	
+tile/ceilingtilea	pbr_OfficeCeiling001	0.79,0.79,0.76
+test_speakers/miwoodm	pbr_Wood049	0.8,0.68,0.59
+cs_italy/cr_miscwood2b	pbr_Wood028	
+wood/woodstair002c	pbr_Wood051	
+wood/milwall001	pbr_Planks029L	
