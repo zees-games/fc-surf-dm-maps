@@ -7,13 +7,14 @@
   "looked_up": 53,
   "drawn": 52,
   "by_tier": {
-   "addon": 7,
-   "default": 42,
-   "map": 4
+   "addon": 5,
+   "default": 41,
+   "map": 7
   },
   "free_by_tier": {
-   "addon": 43,
-   "default": 8
+   "addon": 42,
+   "default": 8,
+   "map": 1
   },
   "nearest_photo": [
    "austinpowerstex/1",
@@ -25,7 +26,6 @@
    "austinpowerstex/7",
    "austinpowerstex/8",
    "austinpowerstex/9",
-   "austinpowerstex/austinwallmat3",
    "austinpowerstex/campersheaven",
    "austinpowerstex/crate",
    "austinpowerstex/drevil",
@@ -46,7 +46,6 @@
    "austinpowerstex/top",
    "austinpowerstex/topsecretlair",
    "austinpowerstex/walltex1",
-   "de_piranesi/walltrim01",
    "nippertextures/westwood/nm_gas_floor1",
    "nippertextures/westwood/nmww_wall1"
   ]

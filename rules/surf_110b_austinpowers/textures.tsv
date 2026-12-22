@@ -1,6 +1,12 @@
 # Map tier for surf_110b_austinpowers: the colour match drew mossy gravel for dark brown dirt, bare rock for beige
-# stone blocks and square plates for grey corrugated iron. The plain purple walls keep the match: no even purple set.
+# stone blocks and square plates for grey corrugated iron.
 de_cbble/grounddirt	pbr_Ground045
 nature/mudfloor005a	pbr_Ground045
 stone/infwllftop	pbr_white_sandstone_blocks_02
 austinpowerstex/corrugatediron	pbr_CorrugatedSteel005
+# the purple walls (most of the map): no purple photo set exists, so draw the measured purple itself (free_textures.tsv)
+austinpowerstex/austinwallmat3	paint_original
+# dark square slate trim drew as peeling plaster
+de_piranesi/walltrim01	pbr_granite_tile
+# blue-grey steel plates (spawn room floor and sign walls) drew as speckled white terrazzo
+metal/citadel_tilewall005a	pbr_MetalPlates001
