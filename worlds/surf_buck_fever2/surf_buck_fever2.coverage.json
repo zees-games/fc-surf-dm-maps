@@ -4,21 +4,18 @@
  "map": "surf_buck_fever2",
  "sha256": "d8692e9fac4c0b54ef0ea3b94bd2dda8b4e862aeee9e46dd1fb6f5246ed51bcf",
  "textures": {
-  "looked_up": 14,
+  "looked_up": 15,
   "drawn": 13,
   "by_tier": {
-   "addon": 7,
-   "default": 5,
-   "map": 2
+   "addon": 5,
+   "default": 3,
+   "map": 7
   },
   "free_by_tier": {
    "addon": 7,
    "default": 6
   },
-  "nearest_photo": [
-   "bucknasty/bullseye",
-   "bucknasty/shack"
-  ]
+  "nearest_photo": []
  },
  "models": {
   "looked_up": 0,
