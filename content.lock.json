@@ -327,9 +327,9 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_machine2",
 			"into": "maps/surf_machine2",
 			"kind": "store",
-			"manifest_sha256": "69ead901d1bb5d371456019cb26b8728e360e274bc5aa58d9ecdc212132f7361",
+			"manifest_sha256": "f144ce2c06b7c6c7320e3190152a97bb7b70ed7cf2a9d193f045353f98cbe6c5",
 			"optional": true,
-			"version": "1.2.10"
+			"version": "1.2.13"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_machine_remix_final",
@@ -463,9 +463,9 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_pox",
 			"into": "maps/surf_pox",
 			"kind": "store",
-			"manifest_sha256": "45c3262f5ccaad8a9c35a94e96a94ccd70e78191dabf3bad6703400ecd04bf55",
+			"manifest_sha256": "f4493e80732ab788b94ffdf3ce473d1607060635813df6095ea055dc91216e71",
 			"optional": true,
-			"version": "1.2.10"
+			"version": "1.2.13"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_prisoner_v2",
@@ -495,9 +495,9 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_ski_2",
 			"into": "maps/surf_ski_2",
 			"kind": "store",
-			"manifest_sha256": "a7dc438d830095130d0ce4eeeb3978c54cce9a88391d1d37bf63d1ca10e1b6bd",
+			"manifest_sha256": "b78e752889f9f78805437ebb1ff7da5eb77089461c61284bde750ad95b0b1c97",
 			"optional": true,
-			"version": "1.2.10"
+			"version": "1.2.13"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_ski_2_source",
