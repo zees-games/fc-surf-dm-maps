@@ -1,0 +1,5 @@
+# Map tier for surf_eternity_v1: the shared picks draw the brown riveted metal as blue-flaked rust, the grass as mud, plain concrete as mossy plaster and the green glow ball as yellow rust.
+environment maps/pipeset_metal	pbr_metal_plate_02	
+cs_havana/ground01grass	pbr_Grass001	
+concrete/concretewall011c	pbr_Concrete012	
+models/props_combine/portalball001_sheet	pbr_blue_plaster_weathered	
