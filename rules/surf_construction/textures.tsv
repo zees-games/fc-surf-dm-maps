@@ -1,0 +1,4 @@
+# lights/white001 is a white light panel and toolsblack is plain black; the shared table draws both as grey ground
+lights/white001	pbr_OfficeCeiling001	
+cs_havana/white	pbr_OfficeCeiling001	
+tools/toolsblack	pbr_Metal028	
