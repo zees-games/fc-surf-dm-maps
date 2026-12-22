@@ -27,26 +27,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Paint002",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Paint002",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 268
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Tiles011",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles011",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 123
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Asphalt027A",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",

@@ -11,14 +11,11 @@
    "map": 2
   },
   "free_by_tier": {
-   "addon": 6,
+   "addon": 3,
    "default": 4
   },
   "nearest_photo": [
-   "customs/hellblau_neon",
-   "customs/texblau",
-   "customs/texweiss_1",
-   "customs/weiss_neon"
+   "customs/texweiss_1"
   ]
  },
  "models": {
