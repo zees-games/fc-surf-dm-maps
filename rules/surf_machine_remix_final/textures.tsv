@@ -1,0 +1,6 @@
+# Map tier: the colour match drew the black/tan checker as plain granite, the plain concrete wall as lined cladding, the floor as mouldy concrete, the dark-square white floor as brickwork and flat black as light gravel.
+tile/tilefloor001a	pbr_checkered_pavement_tiles	
+concrete/concretewall001a	pbr_Concrete034	
+cs_assault/concretefloor026a	pbr_Concrete023	
+tile/tilefloor012b	pbr_Tiles038	
+cs_italy/black	pbr_Asphalt027A	#303030

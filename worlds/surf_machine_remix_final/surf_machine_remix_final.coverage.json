@@ -5,13 +5,14 @@
  "sha256": "a72414176e0ffeb9743e66f6fd7992c0c1702f221eaf9f57fba0b9b169b328a0",
  "textures": {
   "looked_up": 22,
-  "drawn": 22,
+  "drawn": 20,
   "by_tier": {
-   "addon": 14,
-   "default": 8
+   "addon": 9,
+   "default": 8,
+   "map": 5
   },
   "free_by_tier": {
-   "addon": 16,
+   "addon": 14,
    "default": 6
   },
   "nearest_photo": [
@@ -20,10 +21,11 @@
   ]
  },
  "models": {
-  "looked_up": 6,
+  "looked_up": 7,
   "by_tier": {
    "category": 1,
-   "default": 5
+   "default": 5,
+   "dropped": 1
   }
  },
  "sounds": {
@@ -163,9 +165,9 @@
   "gameplay_lost": 2
  },
  "prop_fit": {
-  "rescaled": 13,
-  "unmeasured": 44,
+  "rescaled": 50,
+  "boxed": 5,
   "fitted_in": 8,
-  "fits": 6
+  "fits": 13
  }
 }
