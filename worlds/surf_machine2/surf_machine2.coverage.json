@@ -7,22 +7,20 @@
   "looked_up": 51,
   "drawn": 50,
   "by_tier": {
-   "addon": 31,
-   "default": 14,
-   "map": 6
+   "addon": 24,
+   "default": 12,
+   "map": 15
   },
   "free_by_tier": {
-   "addon": 42,
+   "addon": 41,
    "default": 7
   },
   "nearest_photo": [
    "de_dust/residbwall02",
    "halflife/c3a2a_telred1d",
-   "metal/metalroof008a_cheap",
    "metal/metalwall070a",
    "nature/blendmilground004_2",
-   "sprites/greenglow1",
-   "sprites/redglow1"
+   "sprites/greenglow1"
   ]
  },
  "models": {
