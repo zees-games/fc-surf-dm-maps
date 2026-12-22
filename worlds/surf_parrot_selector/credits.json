@@ -47,30 +47,30 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Wood029",
+   "name": "pbr_Fabric029",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wood029",
+   "url": "https://ambientcg.com/view?id=Fabric029",
    "source": "ambientCG",
    "attribution": false,
    "uses": 6
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal039",
+   "name": "pbr_PavingStones110",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal039",
+   "url": "https://ambientcg.com/view?id=PavingStones110",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete008",
+   "name": "pbr_CorrugatedSteel005",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete008",
+   "url": "https://ambientcg.com/view?id=CorrugatedSteel005",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
