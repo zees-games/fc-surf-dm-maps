@@ -1,408 +1,27 @@
 {
- "id": "surf_aim_akcolt",
- "source": "surf_aim_akcolt.bsp",
- "units": "genre units (Source units), Godot axes; x metres = x * 0.01905",
- "tier": 3,
+ "author": "Lagged",
  "bounds": {
-  "min": [
-   -1359.9710693359375,
-   -79.47927856445312,
-   2127.970703125
-  ],
   "max": [
    2752.000244140625,
    1971.0,
    -719.9738159179688
+  ],
+  "min": [
+   -1359.9710693359375,
+   -79.47927856445312,
+   2127.970703125
   ]
  },
- "lightmap": {
-  "file": "surf_aim_akcolt_lightmap.png",
-  "width": 1024,
-  "height": 1024
+ "brush_entities": {
+  "faces_drawn": 30,
+  "solid": 5
  },
- "lighting": {
-  "sky_name": "sky_wasteland02",
-  "baked_light_count": 0
- },
- "surfaces": [
-  {
-   "material": "brick/brickfloor001a",
-   "role": "FLOOR",
-   "prototype": true,
-   "vertex_offset": 0,
-   "vertex_count": 273,
-   "index_offset": 10920,
-   "index_count": 459,
-   "colour": [
-    0.5136,
-    0.4254,
-    0.353
-   ],
-   "texture": null,
-   "translucent": false
-  },
-  {
-   "material": "brick/brickfloor001a",
-   "role": "PLATFORM",
-   "prototype": true,
-   "vertex_offset": 12756,
-   "vertex_count": 265,
-   "index_offset": 23356,
-   "index_count": 477,
-   "colour": [
-    0.5136,
-    0.4254,
-    0.353
-   ],
-   "texture": null,
-   "translucent": false
-  },
-  {
-   "material": "brick/brickwall021a",
-   "role": "FLOOR",
-   "prototype": true,
-   "vertex_offset": 25264,
-   "vertex_count": 1945,
-   "index_offset": 103064,
-   "index_count": 3303,
-   "colour": [
-    0.5494,
-    0.5073,
-    0.4585
-   ],
-   "texture": null,
-   "translucent": false
-  },
-  {
-   "material": "brick/brickwall021a",
-   "role": "PLATFORM",
-   "prototype": true,
-   "vertex_offset": 116276,
-   "vertex_count": 187,
-   "index_offset": 123756,
-   "index_count": 309,
-   "colour": [
-    0.5494,
-    0.5073,
-    0.4585
-   ],
-   "texture": null,
-   "translucent": false
-  },
-  {
-   "material": "brick/brickwall021a",
-   "role": "RAMP",
-   "prototype": true,
-   "vertex_offset": 124992,
-   "vertex_count": 1259,
-   "index_offset": 175352,
-   "index_count": 2175,
-   "colour": [
-    0.5494,
-    0.5073,
-    0.4585
-   ],
-   "texture": null,
-   "translucent": false
-  },
-  {
-   "material": "brick/brickwall031a",
-   "role": "FLOOR",
-   "prototype": true,
-   "vertex_offset": 184052,
-   "vertex_count": 3307,
-   "index_offset": 316332,
-   "index_count": 6141,
-   "colour": [
-    0.4353,
-    0.3403,
-    0.2991
-   ],
-   "texture": null,
-   "translucent": false
-  },
-  {
-   "material": "brick/brickwall040c",
-   "role": "FLOOR",
-   "prototype": true,
-   "vertex_offset": 340896,
-   "vertex_count": 206,
-   "index_offset": 349136,
-   "index_count": 366,
-   "colour": [
-    0.4129,
-    0.3948,
-    0.3653
-   ],
-   "texture": null,
-   "translucent": false
-  },
-  {
-   "material": "brick/brickwall040c",
-   "role": "PLATFORM",
-   "prototype": true,
-   "vertex_offset": 350600,
-   "vertex_count": 146,
-   "index_offset": 356440,
-   "index_count": 288,
-   "colour": [
-    0.4129,
-    0.3948,
-    0.3653
-   ],
-   "texture": null,
-   "translucent": false
-  },
-  {
-   "material": "building_template/building_template005a",
-   "role": "FLOOR",
-   "prototype": true,
-   "vertex_offset": 357592,
-   "vertex_count": 241,
-   "index_offset": 367232,
-   "index_count": 369,
-   "colour": [
-    0.7485,
-    0.7141,
-    0.5069
-   ],
-   "texture": null,
-   "translucent": false
-  },
-  {
-   "material": "building_template/building_template005a",
-   "role": "PLATFORM",
-   "prototype": true,
-   "vertex_offset": 368708,
-   "vertex_count": 52,
-   "index_offset": 370788,
-   "index_count": 96,
-   "colour": [
-    0.7485,
-    0.7141,
-    0.5069
-   ],
-   "texture": null,
-   "translucent": false
-  },
-  {
-   "material": "building_template/building_trainstation_truss_template001f",
-   "role": "FLOOR",
-   "prototype": true,
-   "vertex_offset": 371172,
-   "vertex_count": 96,
-   "index_offset": 375012,
-   "index_count": 150,
-   "colour": [
-    0.2564,
-    0.1596,
-    0.1031
-   ],
-   "texture": null,
-   "translucent": false
-  },
-  {
-   "material": "building_template/building_trainstation_truss_template001f",
-   "role": "PLATFORM",
-   "prototype": true,
-   "vertex_offset": 375612,
-   "vertex_count": 32,
-   "index_offset": 376892,
-   "index_count": 54,
-   "colour": [
-    0.2564,
-    0.1596,
-    0.1031
-   ],
-   "texture": null,
-   "translucent": false
-  },
-  {
-   "material": "cs_havana/dirtfloor006a",
-   "role": "FLOOR",
-   "prototype": true,
-   "vertex_offset": 377108,
-   "vertex_count": 760,
-   "index_offset": 407508,
-   "index_count": 1332,
-   "colour": [
-    0.3127,
-    0.3407,
-    0.2011
-   ],
-   "texture": null,
-   "translucent": false
-  },
-  {
-   "material": "cs_havana/dirtfloor006a",
-   "role": "PLATFORM",
-   "prototype": true,
-   "vertex_offset": 412836,
-   "vertex_count": 404,
-   "index_offset": 428996,
-   "index_count": 648,
-   "colour": [
-    0.3127,
-    0.3407,
-    0.2011
-   ],
-   "texture": null,
-   "translucent": false
-  },
-  {
-   "material": "cs_italy/boxsides_t01",
-   "role": "FLOOR",
-   "prototype": true,
-   "vertex_offset": 431588,
-   "vertex_count": 216,
-   "index_offset": 440228,
-   "index_count": 348,
-   "colour": [
-    0.3757,
-    0.3226,
-    0.2427
-   ],
-   "texture": null,
-   "translucent": false
-  },
-  {
-   "material": "cs_italy/boxsides_t01",
-   "role": "PLATFORM",
-   "prototype": true,
-   "vertex_offset": 441620,
-   "vertex_count": 70,
-   "index_offset": 444420,
-   "index_count": 108,
-   "colour": [
-    0.3757,
-    0.3226,
-    0.2427
-   ],
-   "texture": null,
-   "translucent": false
-  },
-  {
-   "material": "metal/metalladder001a",
-   "role": "FLOOR",
-   "prototype": true,
-   "vertex_offset": 444852,
-   "vertex_count": 52,
-   "index_offset": 446932,
-   "index_count": 78,
-   "colour": [
-    0.2106,
-    0.2058,
-    0.2049
-   ],
-   "texture": null,
-   "translucent": false
-  },
-  {
-   "material": "metal/metalladder001a",
-   "role": "PLATFORM",
-   "prototype": true,
-   "vertex_offset": 447244,
-   "vertex_count": 16,
-   "index_offset": 447884,
-   "index_count": 24,
-   "colour": [
-    0.2106,
-    0.2058,
-    0.2049
-   ],
-   "texture": null,
-   "translucent": false
-  },
-  {
-   "material": "props/doorbutton002a",
-   "role": "FLOOR",
-   "prototype": true,
-   "vertex_offset": 447980,
-   "vertex_count": 80,
-   "index_offset": 451180,
-   "index_count": 120,
-   "colour": [
-    0.2414,
-    0.1318,
-    0.1489
-   ],
-   "texture": null,
-   "translucent": false
-  },
-  {
-   "material": "props/doorbutton002a",
-   "role": "PLATFORM",
-   "prototype": true,
-   "vertex_offset": 451660,
-   "vertex_count": 16,
-   "index_offset": 452300,
-   "index_count": 24,
-   "colour": [
-    0.2414,
-    0.1318,
-    0.1489
-   ],
-   "texture": null,
-   "translucent": false
-  },
-  {
-   "material": "stone/stonewall051b",
-   "role": "FLOOR",
-   "prototype": true,
-   "vertex_offset": 452396,
-   "vertex_count": 3057,
-   "index_offset": 574676,
-   "index_count": 5088,
-   "colour": [
-    0.4416,
-    0.4258,
-    0.4019
-   ],
-   "texture": null,
-   "translucent": false
-  },
-  {
-   "material": "stone/stonewall051b",
-   "role": "PLATFORM",
-   "prototype": true,
-   "vertex_offset": 595028,
-   "vertex_count": 628,
-   "index_offset": 620148,
-   "index_count": 978,
-   "colour": [
-    0.4416,
-    0.4258,
-    0.4019
-   ],
-   "texture": null,
-   "translucent": false
-  },
-  {
-   "material": "stone/stonewall051b",
-   "role": "RAMP",
-   "prototype": true,
-   "vertex_offset": 624060,
-   "vertex_count": 101,
-   "index_offset": 628100,
-   "index_count": 165,
-   "colour": [
-    0.4416,
-    0.4258,
-    0.4019
-   ],
-   "texture": null,
-   "translucent": false
-  }
- ],
  "collision": {
-  "hull_count": 124,
-  "hull_offset": 628760,
-  "displacement_vertex_offset": 641160,
-  "displacement_vertex_count": 0,
-  "displacement_index_offset": 641160,
   "displacement_index_count": 0,
-  "playerclip_hulls": 0,
-  "prop_hulls": 0,
+  "displacement_index_offset": 641160,
+  "displacement_vertex_count": 0,
+  "displacement_vertex_offset": 641160,
+  "hull_count": 124,
   "hull_kinds": {
    "fence": [
     12,
@@ -415,25 +34,169 @@
     29,
     30
    ]
-  }
+  },
+  "hull_offset": 628760,
+  "playerclip_hulls": 0,
+  "prop_hulls": 0
  },
- "skybox": null,
- "static_props": {
-  "placed": 0,
-  "drawn": 0,
-  "stock_models": 0,
-  "stock_standins": 0,
-  "stock_standins_estimated": 0,
-  "surfaces": 0,
-  "tinted": 0,
-  "open_sky_lit": 0
+ "id": "surf_aim_akcolt",
+ "kind": "arena",
+ "lighting": {
+  "baked_light_count": 0,
+  "sky_name": "sky_wasteland02"
  },
- "brush_entities": {
-  "solid": 5,
-  "faces_drawn": 30
+ "lightmap": {
+  "file": "surf_aim_akcolt_lightmap.png",
+  "height": 1024,
+  "width": 1024
  },
- "units_per_square": 64.0,
  "max_slope": 45.57,
+ "mechanics": {
+  "blocks": [],
+  "conveyors": [],
+  "gravity": [],
+  "hurt": [],
+  "ladders": [
+   {
+    "max": [
+     1507.0,
+     480.0,
+     1088.0
+    ],
+    "min": [
+     1504.0,
+     64.0,
+     1056.0
+    ]
+   },
+   {
+    "max": [
+     1506.0,
+     480.0,
+     305.0
+    ],
+    "min": [
+     1504.0,
+     64.0,
+     273.0
+    ]
+   },
+   {
+    "max": [
+     -224.0,
+     480.0,
+     1152.0
+    ],
+    "min": [
+     -227.0,
+     64.0,
+     1120.0
+    ]
+   },
+   {
+    "max": [
+     -227.0,
+     480.0,
+     305.0
+    ],
+    "min": [
+     -232.0,
+     64.0,
+     273.0
+    ]
+   }
+  ],
+  "push": [],
+  "water": []
+ },
+ "min_zone_thickness": 192.0,
+ "modes": [
+  "ffa",
+  "tdm",
+  "gungame"
+ ],
+ "not_run": {
+  "classes": {
+   "game_player_equip": 1,
+   "logic_auto": 1,
+   "point_servercommand": 1
+  },
+  "switched_off": [
+   {
+    "by": [
+     "func_button"
+    ],
+    "class": "trigger_teleport",
+    "max": [
+     1566.0,
+     66.0,
+     524.0
+    ],
+    "min": [
+     1506.0,
+     64.0,
+     482.0
+    ],
+    "name": "surfcttelepad1"
+   },
+   {
+    "by": [
+     "func_button"
+    ],
+    "class": "trigger_teleport",
+    "max": [
+     1564.0,
+     66.0,
+     976.0
+    ],
+    "min": [
+     1504.0,
+     64.0,
+     934.0
+    ],
+    "name": "surfcttelepad2"
+   },
+   {
+    "by": [
+     "func_button"
+    ],
+    "class": "trigger_teleport",
+    "max": [
+     -228.0,
+     66.0,
+     494.0
+    ],
+    "min": [
+     -288.0,
+     64.0,
+     452.0
+    ],
+    "name": "surfttelepad1"
+   },
+   {
+    "by": [
+     "func_button"
+    ],
+    "class": "trigger_teleport",
+    "max": [
+     -226.0,
+     66.0,
+     902.0
+    ],
+    "min": [
+     -286.0,
+     64.0,
+     860.0
+    ],
+    "name": "surfttelepad2"
+   }
+  ]
+ },
+ "notes": "Credit only, and deliberately no zones: combat surf. 30+30 team spawns, 36 AK47s and 36 M4A1s on the floor, a game_player_equip and weapon buttons. maps-conv-arena-surf-2. Not published.",
+ "push_volumes": [],
+ "respawn_volumes": [],
+ "skybox": null,
+ "source": "surf_aim_akcolt.bsp",
  "spawn": {
   "origin": [
    -399.0,
@@ -584,7 +347,7 @@
     72.0,
     888.0
    ],
-   "yaw": 90.0,
+   "yaw": -22.5,
    "team": "blue"
   },
   {
@@ -719,7 +482,7 @@
     80.0,
     528.0
    ],
-   "yaw": -90.0,
+   "yaw": -112.5,
    "team": "red"
   },
   {
@@ -728,7 +491,7 @@
     80.0,
     464.0
    ],
-   "yaw": -90.0,
+   "yaw": -180.0,
    "team": "red"
   },
   {
@@ -737,7 +500,7 @@
     80.0,
     400.0
    ],
-   "yaw": -90.0,
+   "yaw": -180.0,
    "team": "red"
   },
   {
@@ -746,7 +509,7 @@
     80.0,
     340.0
    ],
-   "yaw": -90.0,
+   "yaw": -180.0,
    "team": "red"
   },
   {
@@ -755,7 +518,7 @@
     80.0,
     284.0
    ],
-   "yaw": -90.0,
+   "yaw": -180.0,
    "team": "red"
   },
   {
@@ -764,7 +527,7 @@
     80.0,
     228.0
    ],
-   "yaw": -90.0,
+   "yaw": -180.0,
    "team": "red"
   },
   {
@@ -854,7 +617,7 @@
     88.0,
     1153.0
    ],
-   "yaw": -90.0,
+   "yaw": 0.0,
    "team": "red"
   },
   {
@@ -863,7 +626,7 @@
     88.0,
     1089.0
    ],
-   "yaw": -90.0,
+   "yaw": 0.0,
    "team": "red"
   },
   {
@@ -872,7 +635,7 @@
     88.0,
     1025.0
    ],
-   "yaw": -90.0,
+   "yaw": 0.0,
    "team": "red"
   },
   {
@@ -881,7 +644,7 @@
     88.0,
     965.0
    ],
-   "yaw": -90.0,
+   "yaw": 0.0,
    "team": "red"
   },
   {
@@ -890,7 +653,7 @@
     88.0,
     909.0
    ],
-   "yaw": -90.0,
+   "yaw": 0.0,
    "team": "red"
   },
   {
@@ -899,7 +662,7 @@
     88.0,
     853.0
    ],
-   "yaw": -90.0,
+   "yaw": -67.5,
    "team": "red"
   },
   {
@@ -984,160 +747,559 @@
    "team": "red"
   }
  ],
- "min_zone_thickness": 192.0,
- "zones": [],
+ "static_props": {
+  "drawn": 0,
+  "open_sky_lit": 0,
+  "placed": 0,
+  "stock_models": 0,
+  "stock_standins": 0,
+  "stock_standins_estimated": 0,
+  "surfaces": 0,
+  "tinted": 0
+ },
+ "surfaces": [
+  {
+   "colour": [
+    0.5136,
+    0.4254,
+    0.353
+   ],
+   "index_count": 459,
+   "index_offset": 10920,
+   "material": "brick/brickfloor001a",
+   "prototype": true,
+   "role": "FLOOR",
+   "texture": null,
+   "translucent": false,
+   "vertex_count": 273,
+   "vertex_offset": 0
+  },
+  {
+   "colour": [
+    0.5136,
+    0.4254,
+    0.353
+   ],
+   "index_count": 477,
+   "index_offset": 23356,
+   "material": "brick/brickfloor001a",
+   "prototype": true,
+   "role": "PLATFORM",
+   "texture": null,
+   "translucent": false,
+   "vertex_count": 265,
+   "vertex_offset": 12756
+  },
+  {
+   "colour": [
+    0.5494,
+    0.5073,
+    0.4585
+   ],
+   "index_count": 3303,
+   "index_offset": 103064,
+   "material": "brick/brickwall021a",
+   "prototype": true,
+   "role": "FLOOR",
+   "texture": null,
+   "translucent": false,
+   "vertex_count": 1945,
+   "vertex_offset": 25264
+  },
+  {
+   "colour": [
+    0.5494,
+    0.5073,
+    0.4585
+   ],
+   "index_count": 309,
+   "index_offset": 123756,
+   "material": "brick/brickwall021a",
+   "prototype": true,
+   "role": "PLATFORM",
+   "texture": null,
+   "translucent": false,
+   "vertex_count": 187,
+   "vertex_offset": 116276
+  },
+  {
+   "colour": [
+    0.5494,
+    0.5073,
+    0.4585
+   ],
+   "index_count": 2175,
+   "index_offset": 175352,
+   "material": "brick/brickwall021a",
+   "prototype": true,
+   "role": "RAMP",
+   "texture": null,
+   "translucent": false,
+   "vertex_count": 1259,
+   "vertex_offset": 124992
+  },
+  {
+   "colour": [
+    0.4353,
+    0.3403,
+    0.2991
+   ],
+   "index_count": 6141,
+   "index_offset": 316332,
+   "material": "brick/brickwall031a",
+   "prototype": true,
+   "role": "FLOOR",
+   "texture": null,
+   "translucent": false,
+   "vertex_count": 3307,
+   "vertex_offset": 184052
+  },
+  {
+   "colour": [
+    0.4129,
+    0.3948,
+    0.3653
+   ],
+   "index_count": 366,
+   "index_offset": 349136,
+   "material": "brick/brickwall040c",
+   "prototype": true,
+   "role": "FLOOR",
+   "texture": null,
+   "translucent": false,
+   "vertex_count": 206,
+   "vertex_offset": 340896
+  },
+  {
+   "colour": [
+    0.4129,
+    0.3948,
+    0.3653
+   ],
+   "index_count": 288,
+   "index_offset": 356440,
+   "material": "brick/brickwall040c",
+   "prototype": true,
+   "role": "PLATFORM",
+   "texture": null,
+   "translucent": false,
+   "vertex_count": 146,
+   "vertex_offset": 350600
+  },
+  {
+   "colour": [
+    0.7485,
+    0.7141,
+    0.5069
+   ],
+   "index_count": 369,
+   "index_offset": 367232,
+   "material": "building_template/building_template005a",
+   "prototype": true,
+   "role": "FLOOR",
+   "texture": null,
+   "translucent": false,
+   "vertex_count": 241,
+   "vertex_offset": 357592
+  },
+  {
+   "colour": [
+    0.7485,
+    0.7141,
+    0.5069
+   ],
+   "index_count": 96,
+   "index_offset": 370788,
+   "material": "building_template/building_template005a",
+   "prototype": true,
+   "role": "PLATFORM",
+   "texture": null,
+   "translucent": false,
+   "vertex_count": 52,
+   "vertex_offset": 368708
+  },
+  {
+   "colour": [
+    0.2564,
+    0.1596,
+    0.1031
+   ],
+   "index_count": 150,
+   "index_offset": 375012,
+   "material": "building_template/building_trainstation_truss_template001f",
+   "prototype": true,
+   "role": "FLOOR",
+   "texture": null,
+   "translucent": false,
+   "vertex_count": 96,
+   "vertex_offset": 371172
+  },
+  {
+   "colour": [
+    0.2564,
+    0.1596,
+    0.1031
+   ],
+   "index_count": 54,
+   "index_offset": 376892,
+   "material": "building_template/building_trainstation_truss_template001f",
+   "prototype": true,
+   "role": "PLATFORM",
+   "texture": null,
+   "translucent": false,
+   "vertex_count": 32,
+   "vertex_offset": 375612
+  },
+  {
+   "colour": [
+    0.3127,
+    0.3407,
+    0.2011
+   ],
+   "index_count": 1332,
+   "index_offset": 407508,
+   "material": "cs_havana/dirtfloor006a",
+   "prototype": true,
+   "role": "FLOOR",
+   "texture": null,
+   "translucent": false,
+   "vertex_count": 760,
+   "vertex_offset": 377108
+  },
+  {
+   "colour": [
+    0.3127,
+    0.3407,
+    0.2011
+   ],
+   "index_count": 648,
+   "index_offset": 428996,
+   "material": "cs_havana/dirtfloor006a",
+   "prototype": true,
+   "role": "PLATFORM",
+   "texture": null,
+   "translucent": false,
+   "vertex_count": 404,
+   "vertex_offset": 412836
+  },
+  {
+   "colour": [
+    0.3757,
+    0.3226,
+    0.2427
+   ],
+   "index_count": 348,
+   "index_offset": 440228,
+   "material": "cs_italy/boxsides_t01",
+   "prototype": true,
+   "role": "FLOOR",
+   "texture": null,
+   "translucent": false,
+   "vertex_count": 216,
+   "vertex_offset": 431588
+  },
+  {
+   "colour": [
+    0.3757,
+    0.3226,
+    0.2427
+   ],
+   "index_count": 108,
+   "index_offset": 444420,
+   "material": "cs_italy/boxsides_t01",
+   "prototype": true,
+   "role": "PLATFORM",
+   "texture": null,
+   "translucent": false,
+   "vertex_count": 70,
+   "vertex_offset": 441620
+  },
+  {
+   "colour": [
+    0.2106,
+    0.2058,
+    0.2049
+   ],
+   "index_count": 78,
+   "index_offset": 446932,
+   "material": "metal/metalladder001a",
+   "prototype": true,
+   "role": "FLOOR",
+   "texture": null,
+   "translucent": false,
+   "vertex_count": 52,
+   "vertex_offset": 444852
+  },
+  {
+   "colour": [
+    0.2106,
+    0.2058,
+    0.2049
+   ],
+   "index_count": 24,
+   "index_offset": 447884,
+   "material": "metal/metalladder001a",
+   "prototype": true,
+   "role": "PLATFORM",
+   "texture": null,
+   "translucent": false,
+   "vertex_count": 16,
+   "vertex_offset": 447244
+  },
+  {
+   "colour": [
+    0.2414,
+    0.1318,
+    0.1489
+   ],
+   "index_count": 120,
+   "index_offset": 451180,
+   "material": "props/doorbutton002a",
+   "prototype": true,
+   "role": "FLOOR",
+   "texture": null,
+   "translucent": false,
+   "vertex_count": 80,
+   "vertex_offset": 447980
+  },
+  {
+   "colour": [
+    0.2414,
+    0.1318,
+    0.1489
+   ],
+   "index_count": 24,
+   "index_offset": 452300,
+   "material": "props/doorbutton002a",
+   "prototype": true,
+   "role": "PLATFORM",
+   "texture": null,
+   "translucent": false,
+   "vertex_count": 16,
+   "vertex_offset": 451660
+  },
+  {
+   "colour": [
+    0.4416,
+    0.4258,
+    0.4019
+   ],
+   "index_count": 5088,
+   "index_offset": 574676,
+   "material": "stone/stonewall051b",
+   "prototype": true,
+   "role": "FLOOR",
+   "texture": null,
+   "translucent": false,
+   "vertex_count": 3057,
+   "vertex_offset": 452396
+  },
+  {
+   "colour": [
+    0.4416,
+    0.4258,
+    0.4019
+   ],
+   "index_count": 978,
+   "index_offset": 620148,
+   "material": "stone/stonewall051b",
+   "prototype": true,
+   "role": "PLATFORM",
+   "texture": null,
+   "translucent": false,
+   "vertex_count": 628,
+   "vertex_offset": 595028
+  },
+  {
+   "colour": [
+    0.4416,
+    0.4258,
+    0.4019
+   ],
+   "index_count": 165,
+   "index_offset": 628100,
+   "material": "stone/stonewall051b",
+   "prototype": true,
+   "role": "RAMP",
+   "texture": null,
+   "translucent": false,
+   "vertex_count": 101,
+   "vertex_offset": 624060
+  }
+ ],
+ "teleport_audit": {
+  "broken": [],
+  "claimed": 4,
+  "teleports": 4
+ },
+ "tier": 3,
  "track_names": {
   "0": "main"
  },
- "teleport_audit": {
-  "teleports": 4,
-  "claimed": 4,
-  "broken": []
- },
- "respawn_volumes": [],
- "mechanics": {
-  "water": [],
-  "push": [],
-  "gravity": [],
-  "hurt": [],
-  "conveyors": [],
-  "ladders": [
-   {
-    "min": [
-     1504.0,
-     64.0,
-     1056.0
-    ],
-    "max": [
-     1507.0,
-     480.0,
-     1088.0
-    ]
-   },
-   {
-    "min": [
-     1504.0,
-     64.0,
-     273.0
-    ],
-    "max": [
-     1506.0,
-     480.0,
-     305.0
-    ]
-   },
-   {
-    "min": [
-     -227.0,
-     64.0,
-     1120.0
-    ],
-    "max": [
-     -224.0,
-     480.0,
-     1152.0
-    ]
-   },
-   {
-    "min": [
-     -232.0,
-     64.0,
-     273.0
-    ],
-    "max": [
-     -227.0,
-     480.0,
-     305.0
-    ]
-   }
-  ],
-  "blocks": []
- },
- "push_volumes": [],
  "trigger_volumes": [],
- "not_run": {
-  "classes": {
-   "game_player_equip": 1,
-   "logic_auto": 1,
-   "point_servercommand": 1
+ "units": "genre units (Source units), Godot axes; x metres = x * 0.01905",
+ "units_per_square": 64.0,
+ "zones": [],
+ "ffa_spawns": [
+  {
+   "origin": [
+    661.0,
+    61.8,
+    1301.0
+   ],
+   "yaw": -90.0
   },
-  "switched_off": [
-   {
-    "class": "trigger_teleport",
-    "name": "surfcttelepad1",
-    "by": [
-     "func_button"
-    ],
-    "min": [
-     1506.0,
-     64.0,
-     482.0
-    ],
-    "max": [
-     1566.0,
-     66.0,
-     524.0
-    ]
-   },
-   {
-    "class": "trigger_teleport",
-    "name": "surfcttelepad2",
-    "by": [
-     "func_button"
-    ],
-    "min": [
-     1504.0,
-     64.0,
-     934.0
-    ],
-    "max": [
-     1564.0,
-     66.0,
-     976.0
-    ]
-   },
-   {
-    "class": "trigger_teleport",
-    "name": "surfttelepad1",
-    "by": [
-     "func_button"
-    ],
-    "min": [
-     -288.0,
-     64.0,
-     452.0
-    ],
-    "max": [
-     -228.0,
-     66.0,
-     494.0
-    ]
-   },
-   {
-    "class": "trigger_teleport",
-    "name": "surfttelepad2",
-    "by": [
-     "func_button"
-    ],
-    "min": [
-     -286.0,
-     64.0,
-     860.0
-    ],
-    "max": [
-     -226.0,
-     66.0,
-     902.0
-    ]
-   }
-  ]
- },
- "author": "Lagged",
- "kind": "arena",
- "notes": "Credit only, and deliberately no zones: combat surf. 30+30 team spawns, 36 AK47s and 36 M4A1s on the floor, a game_player_equip and weapon buttons. maps-conv-arena-surf-2. Not published.",
- "modes": [
-  "ffa",
-  "tdm",
-  "gungame"
+  {
+   "origin": [
+    661.0,
+    66.6,
+    93.7
+   ],
+   "yaw": -90.0
+  },
+  {
+   "origin": [
+    293.6,
+    61.6,
+    671.1
+   ],
+   "yaw": -90.0
+  },
+  {
+   "origin": [
+    1028.5,
+    64.3,
+    723.6
+   ],
+   "yaw": -90.0
+  },
+  {
+   "origin": [
+    136.1,
+    61.8,
+    1196.0
+   ],
+   "yaw": -90.0
+  },
+  {
+   "origin": [
+    136.1,
+    61.6,
+    146.2
+   ],
+   "yaw": -90.0
+  },
+  {
+   "origin": [
+    1186.0,
+    66.6,
+    1301.0
+   ],
+   "yaw": 90.0
+  },
+  {
+   "origin": [
+    1186.0,
+    66.6,
+    93.7
+   ],
+   "yaw": -180.0
+  },
+  {
+   "origin": [
+    661.0,
+    66.6,
+    513.6
+   ],
+   "yaw": -157.5
+  },
+  {
+   "origin": [
+    556.0,
+    64.4,
+    933.6
+   ],
+   "yaw": 67.5
+  },
+  {
+   "origin": [
+    -73.9,
+    64.4,
+    723.6
+   ],
+   "yaw": -90.0
+  },
+  {
+   "origin": [
+    1395.9,
+    64.0,
+    671.1
+   ],
+   "yaw": 112.5
+  },
+  {
+   "origin": [
+    923.5,
+    64.0,
+    303.7
+   ],
+   "yaw": -180.0
+  },
+  {
+   "origin": [
+    923.5,
+    64.0,
+    1091.1
+   ],
+   "yaw": 67.5
+  },
+  {
+   "origin": [
+    398.6,
+    64.3,
+    356.1
+   ],
+   "yaw": -112.5
+  },
+  {
+   "origin": [
+    -126.4,
+    64.4,
+    1301.0
+   ],
+   "yaw": -90.0
+  },
+  {
+   "origin": [
+    1553.4,
+    66.6,
+    1353.5
+   ],
+   "yaw": 90.0
+  },
+  {
+   "origin": [
+    1973.4,
+    66.0,
+    671.1
+   ],
+   "yaw": 90.0
+  },
+  {
+   "origin": [
+    241.1,
+    64.4,
+    933.6
+   ],
+   "yaw": -112.5
+  },
+  {
+   "origin": [
+    -126.4,
+    61.6,
+    93.7
+   ],
+   "yaw": -90.0
+  }
  ]
 }
