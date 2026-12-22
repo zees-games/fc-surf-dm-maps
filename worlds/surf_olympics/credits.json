@@ -63,7 +63,7 @@
    "url": "https://ambientcg.com/view?id=Grass004",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 7
+   "uses": 16
   },
   {
    "kind": "texture",
@@ -77,43 +77,33 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal020",
+   "name": "pbr_CorrugatedSteel005",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal020",
+   "url": "https://ambientcg.com/view?id=CorrugatedSteel005",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },
   {
    "kind": "texture",
-   "name": "pbr_tree_bark_03",
-   "author": "Rob Tuytel",
+   "name": "pbr_Ground037",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/tree_bark_03",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Ground037",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },
   {
    "kind": "texture",
-   "name": "pbr_Fabric049",
+   "name": "pbr_Grass001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Fabric049",
+   "url": "https://ambientcg.com/view?id=Grass001",
    "source": "ambientCG",
    "attribution": false,
    "uses": 5
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Ground014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 6
   },
   {
    "kind": "texture",
@@ -123,7 +113,7 @@
    "url": "https://ambientcg.com/view?id=Snow007C",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 1
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -137,6 +127,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Ground014",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Ground014",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 5
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Bricks053",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -147,43 +147,33 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_flamed_black_veneer",
-   "author": "Jenelle van Heerden",
+   "name": "pbr_old_planks_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/flamed_black_veneer",
+   "url": "https://polyhaven.com/a/old_planks_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 6
   },
   {
    "kind": "texture",
-   "name": "pbr_sand_01",
-   "author": "Rob Tuytel",
+   "name": "pbr_Ground097",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/sand_01",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Ground097",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones046",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_stone_wall",
+   "author": "Dario Barresi, Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones046",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/stone_wall",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 52
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Grass001",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Grass001",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 9
   },
   {
    "kind": "texture",
@@ -224,16 +214,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 34
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Snow012",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Snow012",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "texture",

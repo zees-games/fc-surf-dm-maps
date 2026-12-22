@@ -1,0 +1,7 @@
+# Colour-matched pins: green carpet drawn as dark tiles, dry grass drawn as bark, crate drawn as veneer, grey cobbles for brown stone, rusted metal for a clean corrugated wall, dark sand.
+dev/valuesand50	pbr_Ground097	
+props/carpetfloor003a	pbr_Grass001	
+nature/grassfloor003a	pbr_Ground037	
+cs_italy/picrate2	pbr_old_planks_02	
+stone/stonewall014a	pbr_stone_wall	
+metal/metalwall001a	pbr_CorrugatedSteel005	
