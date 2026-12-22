@@ -7,11 +7,11 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_PaintedMetal009",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_caution_yellow",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedMetal009",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
+   "source": "GameSpice",
    "attribution": false,
    "uses": 363
   },
@@ -27,23 +27,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete030",
+   "name": "pbr_Concrete023",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete030",
+   "url": "https://ambientcg.com/view?id=Concrete023",
    "source": "ambientCG",
    "attribution": false,
    "uses": 332
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_green_metal_rust",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/green_metal_rust",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 8
   },
   {
    "kind": "texture",

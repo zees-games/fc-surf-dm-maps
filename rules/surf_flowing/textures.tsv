@@ -1,6 +1,7 @@
 # surf_flowing: the smooth floor and pavement were block paving, the dark rusty walls black tiles, the crates stone; colour-matched pins.
-concrete/concretefloor026a	pbr_Concrete030
-cs_assault/pavement001a	pbr_Concrete030
+concrete/concretefloor026a	pbr_Concrete023	0.93,0.92,0.87
+cs_assault/pavement001a	pbr_Concrete023	0.86,0.85,0.81
 models/props_building_details/courtyard_template001c_bars_dark	pbr_hangar_concrete_floor
 cs_italy/picrate2	pbr_weathered_planks
 de_dust/picrate1	pbr_weathered_planks
+effects/tp_eyefx/tpeye	pbr_Concrete015	0.45,0.85,0.65

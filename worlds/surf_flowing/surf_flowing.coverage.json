@@ -8,16 +8,15 @@
   "drawn": 19,
   "by_tier": {
    "addon": 5,
-   "default": 7,
-   "map": 5
+   "default": 6,
+   "map": 6
   },
   "free_by_tier": {
-   "addon": 13,
-   "default": 4
+   "addon": 12,
+   "default": 5
   },
   "nearest_photo": [
    "de_train/train_grass_floor_01",
-   "effects/tp_eyefx/tpeye",
    "kc_main/blend_dirtgrass",
    "nature/blenddirtgrass001a"
   ]
