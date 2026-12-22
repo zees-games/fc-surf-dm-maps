@@ -7,17 +7,16 @@
   "looked_up": 37,
   "drawn": 34,
   "by_tier": {
-   "addon": 9,
-   "default": 7,
-   "fallback": 21
+   "addon": 8,
+   "default": 4,
+   "fallback": 18,
+   "map": 7
   },
   "free_by_tier": {
    "addon": 31,
    "default": 3
   },
   "nearest_photo": [
-   "cs_havana/white",
-   "models/props_c17/furniturefabric003a",
    "mytexes/blue",
    "mytexes/cards",
    "mytexes/cherrios",
@@ -27,19 +26,12 @@
    "mytexes/domino2",
    "mytexes/domino3",
    "mytexes/domino4",
-   "mytexes/domino5",
-   "mytexes/domino6",
    "mytexes/dots",
    "mytexes/gray",
    "mytexes/green",
-   "mytexes/kauri_nz_swamp",
-   "mytexes/knit-fine",
-   "mytexes/maple_american_hard",
    "mytexes/orange",
    "mytexes/red",
    "mytexes/redder",
-   "mytexes/wallpaper",
-   "mytexes/wood",
    "mytexes/yellow"
   ]
  },
@@ -97,9 +89,6 @@
    "MYTEXES/DOTS",
    "MYTEXES/GRAY",
    "MYTEXES/GREEN",
-   "MYTEXES/KAURI_NZ_SWAMP",
-   "MYTEXES/KNIT-FINE",
-   "MYTEXES/MAPLE_AMERICAN_HARD",
    "MYTEXES/ORANGE",
    "MYTEXES/RED",
    "MYTEXES/REDDER",
@@ -118,7 +107,7 @@
   "gameplay_lost": []
  },
  "counts": {
-  "textures_unmapped": 21,
+  "textures_unmapped": 18,
   "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 0,
@@ -130,6 +119,6 @@
   "gameplay_lost": 0
  },
  "prop_fit": {
-  "unmeasured": 2
+  "fits": 2
  }
 }

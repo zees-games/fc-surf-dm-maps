@@ -1,0 +1,9 @@
+# Map tier for surf_bedroom: a giant bedroom in custom mytexes/ textures that do not ship, so the colour match
+# guessed paving for knit, plaster for maple, cracked mud for kauri. Tints give the recorded average colour.
+mytexes/knit-fine	pbr_Carpet001	0.87,0.86,1.0
+mytexes/wallpaper	pbr_Wallpaper001A	0.84,0.93,1.0
+mytexes/maple_american_hard	pbr_WoodFloor039
+mytexes/wood	pbr_WoodFloor039
+mytexes/kauri_nz_swamp	pbr_Wood091B
+models/props_c17/furniturefabric003a	pbr_Fabric023
+effects/black	pbr_Fabric036	0.02,0.02,0.02

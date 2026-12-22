@@ -7,23 +7,23 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_PavingStones012",
+   "name": "pbr_Carpet001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones012",
+   "url": "https://ambientcg.com/view?id=Carpet001",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },
   {
    "kind": "texture",
-   "name": "pbr_Plaster002",
+   "name": "pbr_WoodFloor039",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Plaster002",
+   "url": "https://ambientcg.com/view?id=WoodFloor039",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 32
+   "uses": 69
   },
   {
    "kind": "texture",
@@ -53,34 +53,24 @@
    "url": "https://ambientcg.com/view?id=OfficeCeiling005",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 4
+   "uses": 8
   },
   {
    "kind": "texture",
-   "name": "pbr_Tiles071",
+   "name": "pbr_Wood091B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles071",
+   "url": "https://ambientcg.com/view?id=Wood091B",
    "source": "ambientCG",
-   "attribution": false,
-   "uses": 4
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_mud_cracked_dry_03",
-   "author": "Dario Barresi, Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/mud_cracked_dry_03",
-   "source": "polyhaven",
    "attribution": false,
    "uses": 168
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedWood007B",
+   "name": "pbr_Fabric023",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedWood007B",
+   "url": "https://ambientcg.com/view?id=Fabric023",
    "source": "ambientCG",
    "attribution": false,
    "uses": 7
@@ -167,23 +157,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground014",
+   "name": "pbr_Fabric036",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
+   "url": "https://ambientcg.com/view?id=Fabric036",
    "source": "ambientCG",
    "attribution": false,
    "uses": 17
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Wood033",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wood033",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 37
   },
   {
    "kind": "texture",
