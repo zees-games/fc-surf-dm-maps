@@ -5,20 +5,20 @@
  "sha256": "9d289a00f7dba3a900ca4589b674cf86d8bf46dd4e26653fbc5eb5172b155df8",
  "textures": {
   "looked_up": 35,
-  "drawn": 35,
+  "drawn": 33,
   "by_tier": {
-   "addon": 23,
-   "default": 12
+   "addon": 18,
+   "default": 11,
+   "map": 6
   },
   "free_by_tier": {
-   "addon": 28,
-   "default": 7
+   "addon": 27,
+   "default": 6
   },
   "nearest_photo": [
    "building_template/building_template024a",
    "cs_havana/furniturewooddrawers001b",
    "metal/citadel_metalwall063a_cheap",
-   "plaster/plasterwall012a",
    "plaster/plasterwall023a",
    "test_speakers/floor04"
   ]

@@ -17,11 +17,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_tree_bark_03",
-   "author": "Rob Tuytel",
+   "name": "pbr_Ground037",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/tree_bark_03",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Ground037",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 82
   },
@@ -47,11 +47,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Rocks023",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_cobblestone_floor_03",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rocks023",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/cobblestone_floor_03",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 303
   },
@@ -147,10 +147,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_clay_plaster",
-   "author": "Amal Kumar",
+   "name": "pbr_concrete_block_wall",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/clay_plaster",
+   "url": "https://polyhaven.com/a/concrete_block_wall",
    "source": "polyhaven",
    "attribution": false,
    "uses": 2
@@ -167,10 +167,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_wooden_barrel",
-   "author": "Dimitrios Savva",
+   "name": "pbr_metal_plate",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wooden_barrel",
+   "url": "https://polyhaven.com/a/metal_plate",
    "source": "polyhaven",
    "attribution": false,
    "uses": 2
@@ -207,10 +207,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalWalkway014",
+   "name": "pbr_Bricks030",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway014",
+   "url": "https://ambientcg.com/view?id=Bricks030",
    "source": "ambientCG",
    "attribution": false,
    "uses": 18
@@ -244,16 +244,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 10
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_blue_plaster_wall",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/blue_plaster_wall",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "texture",
