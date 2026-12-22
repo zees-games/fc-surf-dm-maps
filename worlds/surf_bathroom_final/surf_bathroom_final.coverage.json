@@ -5,14 +5,14 @@
  "sha256": "f3f249b3f8fbfe400c05195bf0adf4149d2af3990848b14deca436c55e735cac",
  "textures": {
   "looked_up": 87,
-  "drawn": 89,
+  "drawn": 88,
   "by_tier": {
-   "addon": 25,
-   "default": 53,
-   "map": 9
+   "addon": 21,
+   "default": 43,
+   "map": 23
   },
   "free_by_tier": {
-   "addon": 78,
+   "addon": 77,
    "default": 9
   },
   "nearest_photo": [
@@ -25,6 +25,7 @@
    "models/weapons/w_models/eod.h4wk.spas12/map2_h4wk",
    "models/weapons/w_models/eod.h4wk.spas12/map3_h4wk",
    "props/cardboardbox001a",
+   "smooth/rubber",
    "surf_bathroom/akron",
    "surf_bathroom/blowdryer_logo",
    "surf_bathroom/horseshampoo",
@@ -32,34 +33,24 @@
    "surf_bathroom/laxative_1",
    "surf_bathroom/manlyshampoo",
    "surf_bathroom/mapmadebysmooth",
-   "surf_bathroom/metal2",
    "surf_bathroom/soap",
    "surf_bathroom/solidsurf",
    "surf_bathroom/spongeyellow",
    "surf_bathroom/surf_bathroom_alzheimer",
+   "surf_bathroom/surf_bathroom_beer",
    "surf_bathroom/surf_bathroom_bfcafe",
    "surf_bathroom/surf_bathroom_bible",
-   "surf_bathroom/surf_bathroom_creme",
    "surf_bathroom/surf_bathroom_duck",
    "surf_bathroom/surf_bathroom_duck_transparent",
    "surf_bathroom/surf_bathroom_frontmag",
    "surf_bathroom/surf_bathroom_golfmag",
    "surf_bathroom/surf_bathroom_grandparents",
-   "surf_bathroom/surf_bathroom_green_door",
    "surf_bathroom/surf_bathroom_horsemag",
    "surf_bathroom/surf_bathroom_ironmanmag",
    "surf_bathroom/surf_bathroom_jetfatmag",
    "surf_bathroom/surf_bathroom_kungfumag",
-   "surf_bathroom/surf_bathroom_marble2",
-   "surf_bathroom/surf_bathroom_paper",
    "surf_bathroom/surf_bathroom_spongebob",
    "surf_bathroom/surf_bathroom_stress",
-   "surf_bathroom/surf_bathroom_toiletpaper",
-   "surf_bathroom/surf_bathroom_towel",
-   "surf_bathroom/surf_bathroom_towel_blue",
-   "surf_bathroom/surf_bathroom_towel_yellow",
-   "surf_bathroom/tiles_blue",
-   "surf_bathroom/tiles_brown",
    "surf_bathroom/viagra1",
    "surf_bathroom/wetawded"
   ]
@@ -180,9 +171,7 @@
    "func_water_analog.Open",
    "func_water_analog.SetPosition"
   ],
-  "surfaces_opaque": [
-   "de_train/train_bombsite_arrow_01"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:func_bomb_target (approximated)",
    "input_unimplemented:env_splash.Splash",
@@ -203,7 +192,7 @@
   "keys_unmapped": 17,
   "links_unresolved": 1,
   "inputs_unimplemented": 4,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 8
  },
  "prop_fit": {
