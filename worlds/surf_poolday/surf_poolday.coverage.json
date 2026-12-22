@@ -5,20 +5,20 @@
  "sha256": "f585ec1c34cd53a9011f04e9e50a51ce5cd10974bbca64c442d5beca17d449e1",
  "textures": {
   "looked_up": 35,
-  "drawn": 35,
+  "drawn": 34,
   "by_tier": {
-   "addon": 26,
-   "default": 9
+   "addon": 19,
+   "default": 9,
+   "map": 7
   },
   "free_by_tier": {
-   "addon": 32,
+   "addon": 31,
    "default": 3
   },
   "nearest_photo": [
    "de_cbble/rooftile02",
    "dev/dev_brickwall012d",
    "dev/dev_brickwall012e",
-   "dev/dev_waterbeneath2",
    "models/props_combine/citadel_cable",
    "stone/infstairsatp",
    "stone/stonecolumn001a"
