@@ -7,43 +7,43 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Metal027",
+   "name": "pbr_MetalPlates005",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal027",
+   "url": "https://ambientcg.com/view?id=MetalPlates005",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 1623
+   "uses": 1548
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedPlaster017",
+   "name": "pbr_Metal049A",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster017",
+   "url": "https://ambientcg.com/view?id=Metal049A",
    "source": "ambientCG",
    "attribution": false,
    "uses": 240
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal032",
+   "name": "pbr_MetalPlates008",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal032",
+   "url": "https://ambientcg.com/view?id=MetalPlates008",
    "source": "ambientCG",
    "attribution": false,
    "uses": 862
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalPlates007",
+   "name": "pbr_Metal027",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalPlates007",
+   "url": "https://ambientcg.com/view?id=Metal027",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 21
+   "uses": 81
   },
   {
    "kind": "texture",
@@ -77,43 +77,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rusted_shutter",
-   "author": "Dimitrios Savva",
+   "name": "pbr_PaintedPlaster017",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rusted_shutter",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster017",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 6
+   "uses": 14
   },
   {
    "kind": "texture",
-   "name": "pbr_Tiles135D",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_caution_yellow",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles135D",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 6
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PaintedMetal009",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedMetal009",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
+   "source": "GameSpice",
    "attribution": false,
    "uses": 22
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Bricks019",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Bricks019",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 8
   },
   {
    "kind": "texture",

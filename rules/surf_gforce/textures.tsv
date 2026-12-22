@@ -1,8 +1,18 @@
-# Map tier for surf_gforce: the automatic colour match drew speckled, rusty or terrazzo sets on plain Combine metal and on a light panel.
-metal/citadel_metalwall078a	pbr_Metal027	
-metal/citadel_tilewall005a	pbr_Metal032	
+# Map tier for surf_gforce: the automatic colour match drew speckled, rusty or terrazzo sets on plain Combine metal and a light panel.
 metal/metalwall030a	pbr_Metal046B	
-dev/dev_interiorlight02b	pbr_PaintedPlaster017	
 nature/water_dx70_beneath	pbr_PaintedPlaster017	
 sourcecartographer/cart_free	pbr_Metal027	
 sourcecartographer/cart_kill	pbr_Metal027	
+# Pass 2: the two Combine wall materials were flat metal; panelled sets tinted to the original colours.
+metal/citadel_metalwall078a	pbr_MetalPlates005	0.45,0.57,0.65
+metal/citadel_tilewall005a	pbr_MetalPlates008	0.92,0.95,1.05
+# The window light drew as brick, the floor mats as rust and blue tiles,
+# and the caution strip as rust.
+de_nuke/nukwindowb_light	pbr_PaintedPlaster017	0.85,0.82,0.7
+vehicle/rubbertrainfloor001a	pbr_MetalPlates005	0.5,0.5,0.5
+vehicle/rubbertrainfloor002a	pbr_PaintedPlaster017	0.3,0.4,0.33
+metal/prodcaution	pbr_gs_caution_yellow	
+# The arrow signs drew as tan foliage blotches: ochre cards until the converter can draw the arrow.
+de_chateau/{cxarrow01	pbr_PaintedPlaster017	0.95,0.75,0.33
+# The dev light panel: a pale metal plate, not plaster; a grid set fails the gate (the original has no grid).
+dev/dev_interiorlight02b	pbr_Metal049A	0.76,0.75,0.71
