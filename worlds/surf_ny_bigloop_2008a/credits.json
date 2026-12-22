@@ -17,11 +17,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_pavement",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Asphalt003",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_pavement",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Asphalt003",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 150
   },
@@ -37,11 +37,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedPlaster012",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_concrete_layers_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster012",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/concrete_layers_02",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 26
   },

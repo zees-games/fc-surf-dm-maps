@@ -7,16 +7,15 @@
   "looked_up": 8,
   "drawn": 7,
   "by_tier": {
-   "addon": 5,
-   "default": 3
+   "addon": 4,
+   "default": 2,
+   "map": 2
   },
   "free_by_tier": {
    "addon": 5,
    "default": 2
   },
-  "nearest_photo": [
-   "cs_italy/marketwall01e"
-  ]
+  "nearest_photo": []
  },
  "models": {
   "looked_up": 0,
