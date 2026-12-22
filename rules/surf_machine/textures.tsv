@@ -1,7 +1,4 @@
 # Judged against the originals on tools/texture_sheet.py.
-# Plain off-white painted walls, were speckled terrazzo (015a is the largest surface of the map).
-concrete/concretewall015a	pbr_PaintedPlaster017	
-concrete/concretewall013a	pbr_PaintedPlaster017	
 # Painted block wall, was smooth concrete.
 concrete/concretewall041a	pbr_Bricks019	
 # Plain concrete, was lined cladding.
@@ -16,3 +13,10 @@ dev/dev_waterbeneath2	pbr_Concrete019
 Z_JUST_JUMP	glass	
 Z_THANKS	glass	
 Z_TO_SEE	glass	
+# Pale block wall with faint courses, was blank plaster (015a is the largest surface of the map).
+concrete/concretewall015a	pbr_Bricks024	
+concrete/concretewall013a	pbr_Bricks024	
+# Square tiles in a grid, was granite speckle.
+de_piranesi/marblefloor13	pbr_Tiles007	
+# Fine square tile grid, was long upright slabs.
+tile/tilefloor012a	pbr_Tiles039	

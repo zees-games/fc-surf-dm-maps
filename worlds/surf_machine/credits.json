@@ -17,10 +17,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedPlaster017",
+   "name": "pbr_Bricks024",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster017",
+   "url": "https://ambientcg.com/view?id=Bricks024",
    "source": "ambientCG",
    "attribution": false,
    "uses": 264
@@ -107,23 +107,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Tiles038",
+   "name": "pbr_Tiles039",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles038",
+   "url": "https://ambientcg.com/view?id=Tiles039",
    "source": "ambientCG",
    "attribution": false,
    "uses": 27
   },
   {
    "kind": "texture",
-   "name": "pbr_Granite002A",
+   "name": "pbr_Tiles007",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Granite002A",
+   "url": "https://ambientcg.com/view?id=Tiles007",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 20
+   "uses": 28
   },
   {
    "kind": "texture",
@@ -147,16 +147,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Tiles007",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles007",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 8
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Bricks019",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -177,11 +167,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalPlates008",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_painted_metal_shutter",
+   "author": "Dario Barresi, Rico Cilliers, Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalPlates008",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/painted_metal_shutter",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 3
   },
@@ -214,6 +204,16 @@
    "source": "Gamespice map Blender model",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_ivy_curtain",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/ivy_curtain.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "model",
@@ -264,16 +264,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_grass_medium_02",
-   "author": "Rico Cilliers",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grass_medium_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 4
   },
   {
    "kind": "model",
