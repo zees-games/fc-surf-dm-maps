@@ -7,11 +7,11 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_concrete_wall_004",
-   "author": "Dario Barresi, Charlotte Baglioni",
+   "name": "pbr_Concrete012",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_wall_004",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Concrete012",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 365
   },
@@ -37,10 +37,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones087",
+   "name": "pbr_Marble016",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones087",
+   "url": "https://ambientcg.com/view?id=Marble016",
    "source": "ambientCG",
    "attribution": false,
    "uses": 3
