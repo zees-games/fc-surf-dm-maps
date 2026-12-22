@@ -1,0 +1,13 @@
+# Judged against the originals on tools/texture_sheet.py.
+# Plain pale concrete, was speckled terrazzo (the largest surface of the map).
+concrete/concretewall013a	pbr_Concrete034	
+# Flat brushed panels, was diamond plate.
+metal/metalwall045a	pbr_Metal038
+# Grey square tile grid, was smooth plaster.
+concrete/concretefloor001a	pbr_Tiles007
+# Painted blue-green plaster, was bare brickwork.
+brick/brickwall038a	pbr_blue_plaster_weathered	#86a29a
+# Black, was grey gravel.
+cs_italy/black	pbr_flamed_black_veneer	#101010
+# Plain mid grey (the floor under the water), was blue plaster.
+dev/dev_waterbeneath2	pbr_Concrete019
