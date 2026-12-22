@@ -7,23 +7,13 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Metal029",
+   "name": "pbr_MetalPlates003",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal029",
+   "url": "https://ambientcg.com/view?id=MetalPlates003",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 1283
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_MetalPlates008",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalPlates008",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 794
+   "uses": 2077
   },
   {
    "kind": "texture",
@@ -37,20 +27,20 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete013",
+   "name": "pbr_MetalPlates009",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete013",
+   "url": "https://ambientcg.com/view?id=MetalPlates009",
    "source": "ambientCG",
    "attribution": false,
    "uses": 43
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalWalkway013",
+   "name": "pbr_MetalPlates014",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway013",
+   "url": "https://ambientcg.com/view?id=MetalPlates014",
    "source": "ambientCG",
    "attribution": false,
    "uses": 20
