@@ -7,8 +7,9 @@
   "looked_up": 59,
   "drawn": 59,
   "by_tier": {
-   "addon": 26,
-   "default": 33
+   "addon": 20,
+   "default": 28,
+   "map": 11
   },
   "free_by_tier": {
    "addon": 56,
@@ -21,18 +22,18 @@
    "de_dust/residbwall02",
    "de_dust/residbwall02a",
    "de_dust/residbwall03",
-   "de_dust/residbwall03b",
+   "de_dust/residbwall04",
    "de_dust/residbwall04a",
    "de_dust/residbwall04b",
    "de_dust/residwall01b",
    "de_dust/sitebwall05c",
+   "de_dust/sitebwall10",
    "de_dust/sitebwall10a",
    "de_dust/sitebwall10b",
+   "de_dust/sitebwall11",
    "de_dust/sitebwall12",
    "de_dust/sitebwall12a",
    "de_dust/sitebwall12b",
-   "de_dust/sitebwall13",
-   "de_dust/sitebwall13a",
    "de_dust/sitebwall13b",
    "de_dust/sitebwall14",
    "de_dust/sitebwall14b",
@@ -42,9 +43,6 @@
    "de_dust/templewall02b",
    "de_dust/templewall02d",
    "de_dust/templewall02e",
-   "de_dust/templewall03",
-   "de_dust/templewall03b",
-   "de_dust/templewall04a",
    "de_train/train_abombsite_01"
   ]
  },
@@ -52,7 +50,8 @@
   "looked_up": 36,
   "by_tier": {
    "category": 7,
-   "default": 29
+   "default": 28,
+   "map": 1
   }
  },
  "sounds": {
@@ -129,10 +128,10 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 178,
-  "fits": 176,
+  "rescaled": 184,
+  "fits": 231,
   "boxed": 11,
-  "unmeasured": 75,
-  "fitted_in": 7
+  "unmeasured": 51,
+  "fitted_in": 14
  }
 }
