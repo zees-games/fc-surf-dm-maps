@@ -1,7 +1,7 @@
-# Map tier for surf_dust2_2008_final: the shared de_dust picks draw sandstone walls as planks, marble tiles, gravel and road paving; pin sandstone blocks, plaster rubble and sand after the originals.
-de_dust/stonewall02	pbr_white_sandstone_blocks_02	
-de_dust/stonewall02a	pbr_white_sandstone_blocks_02	
-de_dust/stonewall02b	pbr_white_sandstone_blocks_02	
+# Map tier for surf_dust2_2008_final, picked against the originals: rubble stone, ashlar and dull plaster walls, warm tan sand, plank doors (the shared de_dust picks drew planks, marble, gravel and road paving).
+de_dust/stonewall02	pbr_stone_wall	
+de_dust/stonewall02a	pbr_stone_wall	
+de_dust/stonewall02b	pbr_stone_wall	
 de_dust/templewall02a	pbr_white_sandstone_blocks_02	
 de_dust/templewall04	pbr_white_sandstone_blocks_02	
 de_dust/templewall04a	pbr_white_sandstone_blocks_02	
@@ -10,20 +10,20 @@ stone/stonewall050a	pbr_white_sandstone_blocks_02
 stone/stonewall050b	pbr_white_sandstone_blocks_02	
 stone/stonewall050c	pbr_white_sandstone_blocks_02	
 cs_havana/stonework01	pbr_white_sandstone_blocks_02	
-de_dust/residbwall03b	pbr_medieval_wall_01	
-de_dust/residbwall04	pbr_medieval_wall_01	
-de_dust/residbwall04a	pbr_medieval_wall_01	
-de_dust/residbwall04b	pbr_medieval_wall_01	
-de_dust/sitebwall10	pbr_medieval_wall_01	
-de_dust/sitebwall10a	pbr_medieval_wall_01	
-cs_italy/marketwall04	pbr_medieval_wall_01	
+de_dust/residbwall03b	pbr_plastered_wall_02	
+de_dust/residbwall04	pbr_beige_wall_001	
+de_dust/residbwall04a	pbr_beige_wall_001	
+de_dust/residbwall04b	pbr_beige_wall_001	
+de_dust/sitebwall10	pbr_beige_wall_001	
+de_dust/sitebwall10a	pbr_beige_wall_001	
+cs_italy/marketwall04	pbr_plastered_wall_02	
 cs_italy/marketwall04b	pbr_plaster_stone_wall_01	
-de_dust/sitebwall01	pbr_plaster_stone_wall_01	
-de_dust/sitebwall01a	pbr_plaster_stone_wall_01	
-de_dust/sitebwall01b	pbr_plaster_stone_wall_01	
-de_dust/sitebwall05	pbr_plaster_stone_wall_01	
-de_dust/sitebwall05a	pbr_plaster_stone_wall_01	
-de_dust/sitebwall05c	pbr_plaster_stone_wall_01	
+de_dust/sitebwall01	pbr_rough_plaster_brick_04	
+de_dust/sitebwall01a	pbr_rough_plaster_brick_04	
+de_dust/sitebwall01b	pbr_rough_plaster_brick_04	
+de_dust/sitebwall05	pbr_rough_plaster_brick_04	
+de_dust/sitebwall05a	pbr_rough_plaster_brick_04	
+de_dust/sitebwall05c	pbr_rough_plaster_brick_04	
 de_dust/sitebwall11	pbr_plaster_stone_wall_01	
 de_dust/sitebwall11a	pbr_plaster_stone_wall_01	
 de_dust/sitebwall11b	pbr_plaster_stone_wall_01	
@@ -35,3 +35,7 @@ de_dust/residwall01	pbr_rough_plaster_brick_02
 de_dust/residwall01a	pbr_rough_plaster_brick_02	
 de_dust/residwall01b	pbr_rough_plaster_brick_02	
 textury/floor	pbr_Ground094A	
+textury/sand	pbr_Ground097	
+de_dust/groundsand_blend	pbr_sand_01	
+de_dust/door011	pbr_worn_planks	
+de_dust/residbwall03a	pbr_plastered_wall_02	
