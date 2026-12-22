@@ -27,16 +27,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Paint001",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Paint001",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 41
-  },
-  {
-   "kind": "texture",
    "name": "pbr_patterned_cobblestone_02",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
@@ -47,13 +37,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_DiamondPlate008D",
+   "name": "pbr_MetalWalkway006",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=DiamondPlate008D",
+   "url": "https://ambientcg.com/view?id=MetalWalkway006",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 46
+   "uses": 51
   },
   {
    "kind": "texture",
@@ -64,16 +54,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 15
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Asphalt027A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Asphalt027A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 17
   },
   {
    "kind": "texture",
@@ -103,7 +83,7 @@
    "url": "https://ambientcg.com/view?id=MetalWalkway012",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 12
+   "uses": 128
   },
   {
    "kind": "texture",
@@ -114,16 +94,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_MetalWalkway006",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway006",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 5
   },
   {
    "kind": "texture",
@@ -157,13 +127,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_green_metal_rust",
-   "author": "Rob Tuytel",
+   "name": "pbr_Paint001",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/green_metal_rust",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Paint001",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 116
+   "uses": 20
   },
   {
    "kind": "texture",
