@@ -5,18 +5,18 @@
  "sha256": "f3ed3db2c21fef14d043bd4a133d81451b9b3df64675db8764db328ac68750b6",
  "textures": {
   "looked_up": 27,
-  "drawn": 27,
+  "drawn": 26,
   "by_tier": {
-   "addon": 19,
-   "default": 8
+   "addon": 13,
+   "default": 7,
+   "map": 7
   },
   "free_by_tier": {
-   "addon": 21,
+   "addon": 20,
    "default": 6
   },
   "nearest_photo": [
-   "building_template/building_trainstation_template001a",
-   "nature/cavewall005a"
+   "building_template/building_trainstation_template001a"
   ]
  },
  "models": {
