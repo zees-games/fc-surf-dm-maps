@@ -9,10 +9,10 @@
   "by_tier": {
    "addon": 12,
    "default": 14,
-   "map": 4
+   "map": 3
   },
   "free_by_tier": {
-   "addon": 14,
+   "addon": 13,
    "default": 3
   },
   "nearest_photo": [
@@ -23,7 +23,8 @@
   "looked_up": 3,
   "by_tier": {
    "category": 1,
-   "default": 2
+   "default": 1,
+   "map": 1
   }
  },
  "sounds": {

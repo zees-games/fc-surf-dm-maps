@@ -1,5 +1,5 @@
-# Map tier for surf_thriller: the automatic pick drew a drain grate on the main floor, gravel on a black face and mossy plaster on clean concrete.
-metal/metalfloor007a	pbr_granular_concrete	
+# Map tier for surf_thriller: the automatic pick drew a drain grate on the dotted main floor (a studded plate reads like it), gravel on a black face and mossy plaster on clean concrete.
+metal/metalfloor007a	pbr_DiamondPlate008D	
 metal/metalfloor003a	pbr_Concrete044C	
 concrete/concretewall011c	pbr_concrete_wall_008	
 cs_italy/black	pbr_SheetMetal004	0.00,0.00,0.00
