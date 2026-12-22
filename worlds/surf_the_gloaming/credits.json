@@ -7,30 +7,30 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Concrete036",
+   "name": "pbr_Concrete023",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete036",
+   "url": "https://ambientcg.com/view?id=Concrete023",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1061
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete042B",
+   "name": "pbr_Concrete032",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete042B",
+   "url": "https://ambientcg.com/view?id=Concrete032",
    "source": "ambientCG",
    "attribution": false,
    "uses": 37
   },
   {
    "kind": "texture",
-   "name": "pbr_plastered_wall_04",
+   "name": "pbr_dirty_concrete",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/plastered_wall_04",
+   "url": "https://polyhaven.com/a/dirty_concrete",
    "source": "polyhaven",
    "attribution": false,
    "uses": 3
@@ -57,41 +57,21 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Wallpaper001A",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_brushed_concrete",
+   "author": "Dario Barresi, Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wallpaper001A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal029",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal029",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 9
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_concrete_wall_004",
-   "author": "Dario Barresi, Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_wall_004",
+   "url": "https://polyhaven.com/a/brushed_concrete",
    "source": "polyhaven",
    "attribution": false,
    "uses": 6
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedMetal009",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_caution_yellow",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedMetal009",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
+   "source": "GameSpice",
    "attribution": false,
    "uses": 104
   },
@@ -127,10 +107,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_OfficeCeiling001",
+   "name": "pbr_OfficeCeiling005",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=OfficeCeiling001",
+   "url": "https://ambientcg.com/view?id=OfficeCeiling005",
    "source": "ambientCG",
    "attribution": false,
    "uses": 4
@@ -164,6 +144,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 13
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Metal029",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal029",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -207,11 +197,11 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_industrial_wall_lamp",
-   "author": "Kuutti Siitonen",
+   "name": "lib/fxwallbarsteel",
+   "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/industrial_wall_lamp",
-   "source": "Poly Haven",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
    "attribution": false,
    "uses": 6
   },
