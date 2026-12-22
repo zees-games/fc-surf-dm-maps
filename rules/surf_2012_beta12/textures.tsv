@@ -1,0 +1,6 @@
+# Map tier for surf_2012_beta12: dark floor tiles were pale terrazzo, the lined wall had rebar rust, dead straw ground; colour-matched pins. Regen is held: blend ground picks a paved set (converter).
+nature/blendgrassdirt001a	pbr_ThatchedRoof002A	
+metal/citadel_tilefloor016a	pbr_Metal028	
+concrete/concretewall059d	pbr_concrete_wall_004	
+de_chateau/rockf_blend	pbr_Rock031	
+models/portal/white	pbr_Wallpaper001A	
