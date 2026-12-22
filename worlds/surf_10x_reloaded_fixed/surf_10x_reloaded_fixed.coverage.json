@@ -7,9 +7,9 @@
   "looked_up": 35,
   "drawn": 34,
   "by_tier": {
-   "addon": 17,
-   "default": 12,
-   "map": 6
+   "addon": 10,
+   "default": 11,
+   "map": 14
   },
   "free_by_tier": {
    "addon": 26,
@@ -19,8 +19,8 @@
    "building_template/building_template024a",
    "cs_havana/furniturewooddrawers001b",
    "metal/citadel_metalwall063a_cheap",
-   "plaster/plasterwall023a",
-   "test_speakers/floor04"
+   "plaster/plasterwall008a",
+   "plaster/plasterwall023a"
   ]
  },
  "models": {

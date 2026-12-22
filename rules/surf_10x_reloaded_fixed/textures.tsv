@@ -1,7 +1,16 @@
-# surf_10x_reloaded_fixed: the shared table draws these as bark, perforated walkway, pebbles, a barrel, brown plaster and weave; picked against the originals.
-nature/grassfloor003a	pbr_Ground037	
+# surf_10x_reloaded_fixed: picked against the originals; the shared table draws these as moss, cobbles, brick-patterned plaster,
+# rusty and painted metal, pavers and plaid.
+nature/grassfloor003a	pbr_grass_path_3	1.25,1.26,1.3
 de_train/train_oldbrick_01	pbr_Bricks030	
-de_piranesi/pi_cobbles	pbr_cobblestone_floor_03	
+de_piranesi/pi_cobbles	pbr_Concrete023	
 metal/metalfloor005a	pbr_metal_plate	
-plaster/plasterwall012a	pbr_concrete_block_wall	
-props/carpetfloor008a	pbr_Fabric054	
+plaster/plasterwall012a	pbr_whitewashed_brick	
+props/carpetfloor008a	pbr_Carpet013	
+plaster/plasterwall008a	pbr_red_plaster_weathered	
+environment maps/pipemetal001a	pbr_rusty_metal_04	
+metal/metalwall001a	pbr_Concrete030	
+concrete/offflrc	pbr_dirty_concrete	
+test_speakers/floor04	pbr_WoodFloor059	
+de_piranesi/castle02	pbr_stone_wall_05	
+brick/brickwall001a	pbr_red_bricks_04	
+de_piranesi/marblefloor04	pbr_checkered_pavement_tiles	
