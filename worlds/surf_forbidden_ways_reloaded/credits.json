@@ -7,63 +7,43 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_exterior_wall_cladding_03",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Concrete034",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/exterior_wall_cladding_03",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Concrete034",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 1041
   },
   {
    "kind": "texture",
-   "name": "pbr_rock_tile_floor_02",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_aerial_ground_rock",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rock_tile_floor_02",
+   "url": "https://polyhaven.com/a/aerial_ground_rock",
    "source": "polyhaven",
    "attribution": false,
    "uses": 1813
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete042B",
+   "name": "pbr_Rock050",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete042B",
+   "url": "https://ambientcg.com/view?id=Rock050",
    "source": "ambientCG",
    "attribution": false,
    "uses": 396
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal061A",
+   "name": "pbr_PaintedPlaster017",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal061A",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster017",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 9
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Ground014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Snow004",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Snow004",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 31
+   "uses": 2
   },
   {
    "kind": "model",

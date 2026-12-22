@@ -1,0 +1,13 @@
+# Judged against the originals on tools/texture_sheet.py.
+# Rugged warm brown rock (most of the map), was square floor tiles.
+de_dust/rockwall01	pbr_aerial_ground_rock	
+# Plain pale concrete, was lined wall cladding.
+concrete/concretewall001a	pbr_Concrete034	
+# Dark mottled concrete, was a rusty grid.
+concrete/concretewall036a	pbr_Rock050	
+# Lettering on a clear background: see-through, was drawn on a solid wall.
+customs/forbiddenadvice	glass	
+customs/forbiddenbeschriftung	glass	
+# Own signs, not shipped: a plain painted panel, not whatever photo is nearest.
+customs/fw1	pbr_PaintedPlaster017	
+customs/fw2	pbr_PaintedPlaster017	

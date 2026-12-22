@@ -7,19 +7,15 @@
   "looked_up": 16,
   "drawn": 14,
   "by_tier": {
-   "addon": 5,
-   "default": 11
+   "addon": 2,
+   "default": 7,
+   "map": 7
   },
   "free_by_tier": {
-   "addon": 7,
-   "default": 6
+   "addon": 5,
+   "default": 8
   },
-  "nearest_photo": [
-   "customs/forbiddenadvice",
-   "customs/forbiddenbeschriftung",
-   "customs/fw1",
-   "customs/fw2"
-  ]
+  "nearest_photo": []
  },
  "models": {
   "looked_up": 1,
