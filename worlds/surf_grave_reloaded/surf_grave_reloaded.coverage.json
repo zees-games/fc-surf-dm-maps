@@ -7,24 +7,18 @@
   "looked_up": 52,
   "drawn": 51,
   "by_tier": {
-   "addon": 25,
-   "default": 21,
-   "map": 6
+   "addon": 16,
+   "default": 15,
+   "map": 21
   },
   "free_by_tier": {
-   "addon": 40,
-   "default": 11
+   "addon": 39,
+   "default": 12
   },
   "nearest_photo": [
-   "de_cbble/outwall01a",
-   "de_cbble/outwall01b",
-   "de_cbble/outwall01bmoss",
    "de_cbble/rooftile02",
-   "de_cbble/wallinterior01a",
    "de_nuke/nukblenddirtgrassb",
-   "de_piranesi/stairoutdoor02",
-   "nature/rockfloor006a",
-   "wood/milwall015"
+   "de_piranesi/stairoutdoor02"
   ]
  },
  "models": {
