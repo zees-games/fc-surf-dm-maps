@@ -7,31 +7,31 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Bricks067",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_stone_wall",
+   "author": "Dario Barresi, Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Bricks067",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/stone_wall",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 70
   },
   {
    "kind": "texture",
-   "name": "pbr_Bricks108B",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_red_bricks_04",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Bricks108B",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/red_bricks_04",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 57
   },
   {
    "kind": "texture",
-   "name": "pbr_patterned_plaster_wall",
-   "author": "Amal Kumar",
+   "name": "pbr_PaintedPlaster017",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/patterned_plaster_wall",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster017",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 10
   },
@@ -87,31 +87,21 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_patterned_cobblestone_02",
-   "author": "Rob Tuytel",
+   "name": "pbr_weathered_planks",
+   "author": "Dario Barresi, Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/patterned_cobblestone_02",
+   "url": "https://polyhaven.com/a/weathered_planks",
    "source": "polyhaven",
    "attribution": false,
    "uses": 6
   },
   {
    "kind": "texture",
-   "name": "pbr_wood_peeling_paint_weathered",
-   "author": "Rob Tuytel, Dimitrios Savva",
+   "name": "pbr_metal_plate",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wood_peeling_paint_weathered",
+   "url": "https://polyhaven.com/a/metal_plate",
    "source": "polyhaven",
-   "attribution": false,
-   "uses": 4
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_WoodSiding001",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=WoodSiding001",
-   "source": "ambientCG",
    "attribution": false,
    "uses": 4
   }
