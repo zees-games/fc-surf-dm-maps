@@ -7,14 +7,14 @@
   "looked_up": 26,
   "drawn": 22,
   "by_tier": {
-   "addon": 11,
+   "addon": 12,
    "default": 3,
    "fallback": 7,
-   "map": 5
+   "map": 4
   },
   "free_by_tier": {
-   "addon": 15,
-   "default": 5
+   "addon": 14,
+   "default": 6
   },
   "nearest_photo": [
    "360g/sonstiges/surf_crzyfrog_specbild",

@@ -13,7 +13,7 @@
    "url": "https://polyhaven.com/a/white_sandstone_blocks_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 252
+   "uses": 214
   },
   {
    "kind": "texture",
@@ -24,16 +24,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 92
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_CorrugatedSteel008C",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=CorrugatedSteel008C",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "texture",
@@ -87,16 +77,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal037",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal037",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "texture",
    "name": "pbr_rock_tile_floor_02",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
@@ -107,7 +87,7 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_10x407x17_707060",
+   "name": "lib/own_set_10x407x17_707060_ropeladder019bd4a5",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",

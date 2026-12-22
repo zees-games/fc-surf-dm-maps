@@ -47,16 +47,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_stone_wall_05",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_wall_05",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 40
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Concrete034",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",

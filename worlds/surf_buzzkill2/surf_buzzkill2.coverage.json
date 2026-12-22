@@ -7,13 +7,13 @@
   "looked_up": 20,
   "drawn": 17,
   "by_tier": {
-   "addon": 8,
+   "addon": 9,
    "default": 7,
-   "map": 5
+   "map": 4
   },
   "free_by_tier": {
-   "addon": 12,
-   "default": 4
+   "addon": 9,
+   "default": 7
   },
   "nearest_photo": [
    "de_dust/ducrtlrgsd"
@@ -81,10 +81,7 @@
   ],
   "links_unresolved": [],
   "inputs_unimplemented": [],
-  "surfaces_opaque": [
-   "decals/decalmetalspeaker002a",
-   "halflife/c1a3yellow"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:func_bomb_target (ignored)",
    "class_unsupported:func_buyzone (ignored)"
@@ -99,7 +96,7 @@
   "keys_unmapped": 5,
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
-  "surfaces_opaque": 2,
+  "surfaces_opaque": 0,
   "gameplay_lost": 2
  },
  "prop_fit": {

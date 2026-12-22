@@ -1,4 +1,2 @@
-# Dev-textured surf map: Kenney Prototype Textures (CC0) keep the original's flat orange and black, which a photo set draws as red brick, bare metal and grey gravel (library sets are not tinted in game).
-dev/dev_measuregeneric01	pbr_kenney_prototype_orange_03	
-dev/dev_measurewall01a	pbr_kenney_prototype_orange_03	
+# Dev-textured surf map: dev/ surfaces keep the converter grid; the black trim is the flat dark CC0 Kenney set.
 cs_italy/black	pbr_kenney_prototype_dark_01	

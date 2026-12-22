@@ -7,17 +7,16 @@
   "looked_up": 70,
   "drawn": 69,
   "by_tier": {
-   "addon": 31,
+   "addon": 32,
    "default": 28,
-   "map": 11
+   "map": 10
   },
   "free_by_tier": {
-   "addon": 61,
-   "default": 7
+   "addon": 56,
+   "default": 12
   },
   "nearest_photo": [
    "building_template/building_template024a",
-   "dev/value90",
    "dev/valuesand80",
    "effects/tp_eyefx/tpeye",
    "effects/tp_eyefx/tpeye3",
@@ -35,8 +34,7 @@
    "plaster/plasterwall012a",
    "plaster/plasterwall023a",
    "test_speakers/floor04",
-   "tile/tilewall006c",
-   "vehicle/metaltrainglass001a"
+   "tile/tilewall006c"
   ]
  },
  "models": {
@@ -89,11 +87,7 @@
   ],
   "links_unresolved": [],
   "inputs_unimplemented": [],
-  "surfaces_opaque": [
-   "dev/dev_measureladder01",
-   "models/props_combine/portalball001_sheet",
-   "vehicle/metaltrainglass001a"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:func_buyzone (ignored)"
   ]
@@ -107,7 +101,7 @@
   "keys_unmapped": 1,
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
-  "surfaces_opaque": 3,
+  "surfaces_opaque": 0,
   "gameplay_lost": 1
  },
  "prop_fit": {}

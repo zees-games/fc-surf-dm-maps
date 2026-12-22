@@ -7,21 +7,13 @@
   "looked_up": 18,
   "drawn": 17,
   "by_tier": {
-   "addon": 5,
-   "default": 8,
-   "map": 5
+   "addon": 10,
+   "default": 8
   },
   "free_by_tier": {
-   "addon": 12,
-   "default": 4
+   "default": 16
   },
-  "nearest_photo": [
-   "dev/dev_measurebarrel",
-   "dev/dev_measurecomputer01",
-   "dev/dev_measurecrate03",
-   "dev/dev_measuredoor01",
-   "dev/dev_measureswitch02"
-  ]
+  "nearest_photo": []
  },
  "models": {
   "looked_up": 8,
