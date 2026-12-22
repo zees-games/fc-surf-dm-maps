@@ -7,26 +7,21 @@
   "looked_up": 87,
   "drawn": 89,
   "by_tier": {
-   "addon": 30,
-   "default": 57
+   "addon": 26,
+   "default": 52,
+   "map": 9
   },
   "free_by_tier": {
    "addon": 81,
    "default": 8
   },
   "nearest_photo": [
-   "building_template/building_template002j",
    "building_template/building_template004f",
-   "building_template/building_template011g",
-   "building_template/building_template011i",
-   "building_template/building_template014k",
-   "building_template/building_template015i",
    "dev/dev_blendmeasure2",
    "dev/dev_measurecolorscale01",
    "halflife/+aexit",
    "metal/metalroof008a_cheap",
    "props/cardboardbox001a",
-   "props/cardboardbox001c",
    "surf_bathroom/akron",
    "surf_bathroom/blowdryer_logo",
    "surf_bathroom/horseshampoo",
