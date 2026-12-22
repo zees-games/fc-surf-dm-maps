@@ -1,0 +1,8 @@
+# Map tier for surf_funpark_reloaded_v1: flat black took grey gravel on the largest area, brick walls took mosaic tile and pitted plaster,
+# the smooth sand wall took ashlar, the gravel floor flat ripples, the dark metal wall speckled sheet.
+cs_italy/black	pbr_Asphalt027A	#303030
+de_dust/residbwall01	pbr_rough_plaster_brick_02	
+de_dust/residbwall01a	pbr_rough_plaster_brick_02	
+de_dust/residbwall04	pbr_beige_wall_001	
+de_dust/groundsand03a	pbr_Gravel031	
+metal/citadel_metalwall078a	pbr_Metal027	

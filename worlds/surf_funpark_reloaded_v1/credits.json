@@ -27,20 +27,20 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground014",
+   "name": "pbr_Asphalt027A",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
+   "url": "https://ambientcg.com/view?id=Asphalt027A",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 16
+   "uses": 15
   },
   {
    "kind": "texture",
-   "name": "pbr_SheetMetal001",
+   "name": "pbr_Metal027",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=SheetMetal001",
+   "url": "https://ambientcg.com/view?id=Metal027",
    "source": "ambientCG",
    "attribution": false,
    "uses": 78
@@ -87,33 +87,33 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground094A",
+   "name": "pbr_Gravel031",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground094A",
+   "url": "https://ambientcg.com/view?id=Gravel031",
    "source": "ambientCG",
    "attribution": false,
    "uses": 307
   },
   {
    "kind": "texture",
-   "name": "pbr_marble_01",
-   "author": "Rob Tuytel",
+   "name": "pbr_beige_wall_001",
+   "author": "Dimitrios Savva, Rico Cilliers",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/marble_01",
+   "url": "https://polyhaven.com/a/beige_wall_001",
    "source": "polyhaven",
    "attribution": false,
    "uses": 281
   },
   {
    "kind": "texture",
-   "name": "pbr_plaster_stone_wall_01",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_rough_plaster_brick_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/plaster_stone_wall_01",
+   "url": "https://polyhaven.com/a/rough_plaster_brick_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 106
+   "uses": 167
   },
   {
    "kind": "texture",
@@ -124,16 +124,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 5
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_marble_tiles",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/marble_tiles",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 61
   },
   {
    "kind": "texture",
@@ -194,6 +184,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 27
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Ground014",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Ground014",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "texture",

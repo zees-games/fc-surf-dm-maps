@@ -7,17 +7,15 @@
   "looked_up": 28,
   "drawn": 26,
   "by_tier": {
-   "addon": 22,
-   "default": 6
+   "addon": 18,
+   "default": 4,
+   "map": 6
   },
   "free_by_tier": {
    "addon": 22,
    "default": 4
   },
-  "nearest_photo": [
-   "de_dust/residbwall01",
-   "de_dust/residbwall01a"
-  ]
+  "nearest_photo": []
  },
  "models": {
   "looked_up": 2,
