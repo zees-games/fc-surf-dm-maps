@@ -5,16 +5,18 @@
  "sha256": "cb0d4ffaaf48234f94b859ee08c37aa0c14518fbdbbb189f1dcf24e58e8f1a27",
  "textures": {
   "looked_up": 29,
-  "drawn": 29,
+  "drawn": 19,
   "by_tier": {
-   "addon": 16,
-   "default": 13
+   "addon": 12,
+   "default": 13,
+   "map": 4
   },
   "free_by_tier": {
-   "addon": 26,
+   "addon": 16,
    "default": 3
   },
   "nearest_photo": [
+   "cs_italy/black",
    "models/combine_citadel/combine_citadel001"
   ]
  },
