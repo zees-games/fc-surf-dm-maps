@@ -4,3 +4,6 @@ cs_havana/ground01grass	pbr_Grass001
 concrete/concretewall011c	pbr_Concrete012	
 models/props_combine/portalball001_sheet	pbr_blue_plaster_weathered	
 dev/valuesand20	pbr_sand_01	0.86,0.75,0.74
+# The shared picks draw the dark hull and pipe plates as a blue-striped shutter.
+metal/metalhull003a	pbr_Metal046B	0.82,0.80,0.75
+metal/metalpipe001a	pbr_MetalPlates007	0.72,0.66,0.54
