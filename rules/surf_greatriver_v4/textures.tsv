@@ -1,6 +1,12 @@
 # Map tier for surf_greatriver_v4: the colour match drew brickwork cobblestone for a natural brown rock face and
 # mossy grey gravel for green turf.
 nature/rockwall009b	pbr_aerial_ground_rock
-cs_havana/dirtfloor006a	pbr_Grass001
+cs_havana/dirtfloor006a	pbr_Grass004	0.78,0.80,0.75
 gr_v4/v4_hof_v2	pbr_Fabric048	0.01,0.18,1.00
 gr_v4/v4_mapbybenny	pbr_Fabric048	0.17,0.90,0.00
+# pass 2: brown mud for the dark soil, plain pale squares and a broken mosaic for the two tile floors, dark square
+# tiles for the slate floor.
+nature/dirtfloor012a	pbr_mud_forest	0.85,0.95,1.00
+tile/tilefloor011a	pbr_Tiles141	0.93,0.90,0.84
+tile/tilefloor009b	pbr_Tiles133D	1.00,0.92,0.82
+tile/tilefloor020a	pbr_worn_tile_floor	0.80,0.82,1.00
