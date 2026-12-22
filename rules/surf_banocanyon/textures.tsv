@@ -1,0 +1,4 @@
+# Brick wall with broken plaster, not smooth plaster.
+de_dust/residbwall01a	pbr_rough_plaster_brick_02	
+# Brown stone for the canyon rock; the shared table gives a grey cobble floor tile.
+de_dust/rockwall01	pbr_slate_floor_03	

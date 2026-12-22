@@ -5,17 +5,15 @@
  "sha256": "35b75114bc88dde092956960bbb62ea35ef87c7837e10789ea132d3f1392a9d5",
  "textures": {
   "looked_up": 7,
-  "drawn": 7,
+  "drawn": 6,
   "by_tier": {
-   "addon": 6,
-   "default": 1
+   "addon": 5,
+   "map": 2
   },
   "free_by_tier": {
-   "addon": 7
+   "addon": 6
   },
-  "nearest_photo": [
-   "de_dust/residbwall01a"
-  ]
+  "nearest_photo": []
  },
  "models": {
   "looked_up": 0,
