@@ -5,20 +5,21 @@
  "sha256": "9baf9f15401522556940740dde72b6493df8c8cda56dfaa68a5156e6fe8d83df",
  "textures": {
   "looked_up": 32,
-  "drawn": 32,
+  "drawn": 31,
   "by_tier": {
-   "addon": 24,
-   "default": 8
+   "addon": 20,
+   "default": 8,
+   "map": 4
   },
   "free_by_tier": {
-   "addon": 29,
+   "addon": 28,
    "default": 3
   },
   "nearest_photo": [
-   "de_nuke/nuke_ceiling_02",
    "metal/metaldoor003a",
    "props/plasticexitsign001b",
-   "props/plasticexitsign002a"
+   "props/plasticexitsign002a",
+   "sprites/640hud7"
   ]
  },
  "models": {
@@ -141,9 +142,9 @@
   "gameplay_lost": 2
  },
  "prop_fit": {
-  "rescaled": 22,
+  "rescaled": 27,
   "boxed": 1,
-  "fits": 26,
-  "unmeasured": 10
+  "fits": 31,
+  "unmeasured": 1
  }
 }

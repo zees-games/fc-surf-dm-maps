@@ -1,0 +1,7 @@
+# Map tier for surf_ski_2: the colour match drew a drain-cover photo for the grey grid floor,
+# orange rust with blue paint for dull brown pipe metal, peeling wood for a ribbed metal ceiling
+# and light gravel for the flat black cs_italy/black.
+metal/metalfloor007a	pbr_MetalPlates007
+environment maps/pipemetal001a	pbr_Metal036
+de_nuke/nuke_ceiling_02	pbr_worn_shutter
+cs_italy/black	pbr_Asphalt027A
