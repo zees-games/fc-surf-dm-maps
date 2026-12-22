@@ -7,13 +7,13 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_SheetMetal004",
+   "name": "pbr_Metal028",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=SheetMetal004",
+   "url": "https://ambientcg.com/view?id=Metal028",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 809
+   "uses": 793
   },
   {
    "kind": "texture",
@@ -74,6 +74,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 4
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_SheetMetal004",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=SheetMetal004",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 16
   },
   {
    "kind": "texture",

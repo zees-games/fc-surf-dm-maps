@@ -7,16 +7,6 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Asphalt027A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Asphalt027A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 5
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Fabric074",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -134,16 +124,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 36
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_MetalWalkway012",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway012",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 4
   },
   {
    "kind": "texture",

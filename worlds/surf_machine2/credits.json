@@ -163,7 +163,7 @@
    "url": "https://polyhaven.com/a/corrugated_iron_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 50
+   "uses": 34
   },
   {
    "kind": "texture",
@@ -187,11 +187,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_red_bricks_04",
-   "author": "Rob Tuytel",
+   "name": "pbr_Bricks035",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/red_bricks_04",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Bricks035",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },
@@ -293,7 +293,17 @@
    "url": "https://ambientcg.com/view?id=SheetMetal001",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 4
+   "uses": 2
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_CorrugatedSteel003",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=CorrugatedSteel003",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 16
   },
   {
    "kind": "texture",
@@ -314,6 +324,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 5
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Fabric048",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Fabric048",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "texture",

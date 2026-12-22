@@ -8,11 +8,11 @@
   "drawn": 52,
   "by_tier": {
    "addon": 5,
-   "default": 41,
-   "map": 7
+   "default": 34,
+   "map": 14
   },
   "free_by_tier": {
-   "addon": 42,
+   "addon": 41,
    "default": 8,
    "map": 1
   },
@@ -26,26 +26,18 @@
    "austinpowerstex/7",
    "austinpowerstex/8",
    "austinpowerstex/9",
-   "austinpowerstex/campersheaven",
    "austinpowerstex/crate",
    "austinpowerstex/drevil",
    "austinpowerstex/fatbastard",
    "austinpowerstex/frau",
    "austinpowerstex/goldmember",
    "austinpowerstex/goldmemberposter",
-   "austinpowerstex/henchmansstash",
-   "austinpowerstex/jailbalcony",
    "austinpowerstex/madeby",
-   "austinpowerstex/mi5quartermaster",
    "austinpowerstex/minime",
    "austinpowerstex/mrbigglesworth",
    "austinpowerstex/no2",
    "austinpowerstex/scott",
-   "austinpowerstex/securityinactive",
    "austinpowerstex/start",
-   "austinpowerstex/top",
-   "austinpowerstex/topsecretlair",
-   "austinpowerstex/walltex1",
    "nippertextures/westwood/nm_gas_floor1",
    "nippertextures/westwood/nmww_wall1"
   ]

@@ -7,13 +7,23 @@
  "works": [
   {
    "kind": "texture",
+   "name": "pbr_Wallpaper001A",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Wallpaper001A",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 43
+  },
+  {
+   "kind": "texture",
    "name": "pbr_white_sandstone_blocks_02",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/white_sandstone_blocks_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 7
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -37,13 +47,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_yellow_plaster",
-   "author": "Rob Tuytel",
+   "name": "pbr_PaintedPlaster017",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/yellow_plaster",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster017",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 7
+   "uses": 3
   },
   {
    "kind": "texture",
@@ -107,33 +117,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Marble018",
+   "name": "pbr_Tiles011",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Marble018",
+   "url": "https://ambientcg.com/view?id=Tiles011",
    "source": "ambientCG",
    "attribution": false,
    "uses": 137
   },
   {
    "kind": "texture",
-   "name": "pbr_Tiles143",
+   "name": "pbr_Fabric048",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles143",
+   "url": "https://ambientcg.com/view?id=Fabric048",
    "source": "ambientCG",
    "attribution": false,
    "uses": 15
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Wallpaper001A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wallpaper001A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 38
   },
   {
    "kind": "texture",
@@ -217,6 +217,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_yellow_plaster",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/yellow_plaster",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Tiles010",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -224,16 +234,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 3
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PavingStones004",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones004",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "texture",
@@ -274,16 +274,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 5
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Rocks014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rocks014",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "texture",

@@ -4,27 +4,26 @@
  "map": "surf_bathroom_final",
  "sha256": "f3f249b3f8fbfe400c05195bf0adf4149d2af3990848b14deca436c55e735cac",
  "textures": {
-  "looked_up": 87,
+  "looked_up": 88,
   "drawn": 88,
   "by_tier": {
    "addon": 21,
-   "default": 43,
-   "map": 23
+   "default": 41,
+   "map": 26
   },
   "free_by_tier": {
-   "addon": 77,
-   "default": 9
+   "addon": 75,
+   "default": 11
   },
   "nearest_photo": [
    "building_template/building_template004f",
-   "dev/dev_blendmeasure2",
-   "dev/dev_measurecolorscale01",
    "halflife/+aexit",
    "metal/metalroof008a_cheap",
    "models/weapons/w_models/eod.h4wk.spas12/map1_h4wk",
    "models/weapons/w_models/eod.h4wk.spas12/map2_h4wk",
    "models/weapons/w_models/eod.h4wk.spas12/map3_h4wk",
    "props/cardboardbox001a",
+   "props/cardboardbox001c",
    "smooth/rubber",
    "surf_bathroom/akron",
    "surf_bathroom/blowdryer_logo",
@@ -40,8 +39,6 @@
    "surf_bathroom/surf_bathroom_beer",
    "surf_bathroom/surf_bathroom_bfcafe",
    "surf_bathroom/surf_bathroom_bible",
-   "surf_bathroom/surf_bathroom_duck",
-   "surf_bathroom/surf_bathroom_duck_transparent",
    "surf_bathroom/surf_bathroom_frontmag",
    "surf_bathroom/surf_bathroom_golfmag",
    "surf_bathroom/surf_bathroom_grandparents",

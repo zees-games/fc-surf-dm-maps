@@ -13,10 +13,10 @@ cs_italy/black	pbr_flamed_black_veneer	#101010
 dev/dev_waterbeneath2	pbr_Concrete019
 # Pass 2.
 # Fine square tile grid, was crazy paving.
-tile/tilefloor019a	pbr_Tiles038
+tile/tilefloor019a	pbr_Tiles038	0.46,0.50,0.42
 # Ribbed corrugated sheet (roof and pale wall panels), was flat black metal and plain stucco.
 metal/metalroof008a_cheap	pbr_corrugated_iron_02
-de_nuke/nukmetwallab	pbr_corrugated_iron_02
+de_nuke/nukmetwallab	pbr_CorrugatedSteel003	0.82,0.82,0.81
 # Plain pale concrete, was a grey tile grid.
 concrete/concretewall021a	pbr_Concrete034
 # Square concrete panels, was horizontal slabs.
@@ -24,8 +24,9 @@ concrete/concretewall064a	pbr_Concrete008
 # Cobbles, was a climbing wall with coloured holds.
 stone/stonefloor011a	pbr_cobblestone_pavement
 # Small red brick, was square stone blocks.
-brick/brickwall031a	pbr_red_bricks_04
+brick/brickwall031a	pbr_Bricks035	0.60,0.50,0.47
 # Checkerboard, was plain tiles.
 tile/tilefloor001a	pbr_checkered_pavement_tiles
 # Pale dressed stone blocks, was craggy rock.
 stone/infwllftop	pbr_stone_tile_wall
+sprites/redglow1	pbr_Fabric048	0.09,0.00,0.00

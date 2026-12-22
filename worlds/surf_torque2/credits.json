@@ -13,7 +13,7 @@
    "url": "https://ambientcg.com/view?id=Metal028",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 1680
+   "uses": 1676
   },
   {
    "kind": "texture",
@@ -37,23 +37,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_corrugated_iron",
-   "author": "Jenelle van Heerden, Dimitrios Savva",
+   "name": "pbr_Metal049A",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/corrugated_iron",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Metal049A",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 214
+   "uses": 229
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalWalkway014",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_caution_pink",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway014",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
+   "source": "GameSpice",
    "attribution": false,
-   "uses": 68
+   "uses": 327
   },
   {
    "kind": "texture",
@@ -74,16 +74,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 393
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_rusty_painted_metal",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rusty_painted_metal",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 236
   },
   {
    "kind": "texture",
@@ -137,26 +127,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedMetal009",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedMetal009",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_brick_wall_02",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/brick_wall_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Concrete013",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -187,53 +157,33 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_SheetMetal001",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_corrugated_iron",
+   "author": "Jenelle van Heerden, Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=SheetMetal001",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/corrugated_iron",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 8
+   "uses": 6
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones035",
+   "name": "pbr_Metal037",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones035",
+   "url": "https://ambientcg.com/view?id=Metal037",
    "source": "ambientCG",
    "attribution": false,
    "uses": 3
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal023",
+   "name": "pbr_Metal029",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal023",
+   "url": "https://ambientcg.com/view?id=Metal029",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 10
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_MetalPlates016A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalPlates016A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 16
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal033",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal033",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 11
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -253,7 +203,17 @@
    "url": "https://ambientcg.com/view?id=Metal055B",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 7
+   "uses": 11
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_SheetMetal001",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=SheetMetal001",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -274,16 +234,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 6
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal045A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal045A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 4
   },
   {
    "kind": "texture",

@@ -7,16 +7,15 @@
   "looked_up": 11,
   "drawn": 10,
   "by_tier": {
-   "default": 9,
+   "addon": 1,
+   "default": 8,
    "map": 2
   },
   "free_by_tier": {
-   "addon": 3,
+   "addon": 2,
    "default": 4
   },
-  "nearest_photo": [
-   "customs/texweiss_1"
-  ]
+  "nearest_photo": []
  },
  "models": {
   "looked_up": 6,

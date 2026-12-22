@@ -17,11 +17,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal058C",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_blue_plaster_weathered",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal058C",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/blue_plaster_weathered",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 13
   },
@@ -36,32 +36,12 @@
    "uses": 70
   },
   {
-   "kind": "texture",
-   "name": "pbr_Paint001",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Paint001",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 140
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Wood013",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wood013",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 4
-  },
-  {
    "kind": "model",
-   "name": "lib/ph_grass_medium_02",
-   "author": "Rico Cilliers",
+   "name": "lib/dm_ivy_curtain",
+   "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grass_medium_02",
-   "source": "Poly Haven",
+   "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/ivy_curtain.py",
+   "source": "Gamespice map Blender model",
    "attribution": false,
    "uses": 6
   },

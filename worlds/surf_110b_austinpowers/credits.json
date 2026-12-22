@@ -77,23 +77,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Fabric074",
+   "name": "pbr_Fabric048",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Fabric074",
+   "url": "https://ambientcg.com/view?id=Fabric048",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 11
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PaintedWood001",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedWood001",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 5
+   "uses": 15
   },
   {
    "kind": "texture",
@@ -177,23 +167,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_blue_plaster_wall",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/blue_plaster_wall",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 371
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_MetalWalkway010",
+   "name": "pbr_Tiles011",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway010",
+   "url": "https://ambientcg.com/view?id=Tiles011",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 1
+   "uses": 371
   },
   {
    "kind": "texture",
@@ -211,6 +191,16 @@
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=Wood034",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Fabric074",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Fabric074",
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
@@ -266,16 +256,6 @@
    "uses": 7
   },
   {
-   "kind": "texture",
-   "name": "pbr_CorrugatedSteel008A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=CorrugatedSteel008A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
    "kind": "model",
    "name": "lib/dm_chainlinkfence",
    "author": "Gamespice (modelled for map)",
@@ -297,7 +277,7 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_box_245x246x65_3c4656",
+   "name": "lib/own_set_245x246x65_3c4656_weaponstripperb9550a",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",

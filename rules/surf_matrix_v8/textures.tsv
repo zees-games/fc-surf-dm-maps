@@ -4,3 +4,4 @@ models/props/de_nuke/light_red1_glass	pbr_Paint001	#c01010
 # The skybox towers drew as diamond plate (the original is a grey glass office block) and the matrix code as rusty green metal (green cells on black).
 cs_assault/assault_skybox_building02	pbr_MetalWalkway006	
 custommaterials/matrixcode	pbr_MetalWalkway012	#30523f
+dev/valuesand10	pbr_sand_01	0.73,0.60,0.59

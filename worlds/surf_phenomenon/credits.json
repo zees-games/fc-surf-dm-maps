@@ -16,6 +16,16 @@
    "uses": 2
   },
   {
+   "kind": "texture",
+   "name": "pbr_Metal049A",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal049A",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 2
+  },
+  {
    "kind": "model",
    "name": "lib/ph_desk_lamp_arm_01",
    "author": "Yann Kervran, Kuutti Siitonen",

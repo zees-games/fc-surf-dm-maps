@@ -4,10 +4,10 @@
  "map": "surf_skyworld",
  "sha256": "79574688692e5f2c3cca5fbd6d5b87ba47da920d7b06700f3cf39446cca48ea9",
  "textures": {
-  "looked_up": 8,
+  "looked_up": 9,
   "drawn": 7,
   "by_tier": {
-   "addon": 1,
+   "addon": 2,
    "default": 2,
    "map": 5
   },
@@ -56,9 +56,7 @@
   "keys_unmapped": [],
   "links_unresolved": [],
   "inputs_unimplemented": [],
-  "surfaces_opaque": [
-   "decals/decalmetalspeaker002a"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": []
  },
  "counts": {
@@ -70,7 +68,7 @@
   "keys_unmapped": 0,
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 0
  },
  "prop_fit": {}

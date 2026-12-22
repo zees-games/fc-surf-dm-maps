@@ -4,16 +4,15 @@
  "map": "surf_fastspiral_retro",
  "sha256": "d2f13f514736c54f88f2b821fdb2b6f8e03dd6916b1955a837e4af8e84b040f1",
  "textures": {
-  "looked_up": 49,
+  "looked_up": 50,
   "drawn": 49,
   "by_tier": {
-   "addon": 23,
-   "default": 25,
-   "map": 1
+   "addon": 25,
+   "default": 25
   },
   "free_by_tier": {
    "addon": 27,
-   "default": 22
+   "default": 21
   },
   "nearest_photo": [
    "surf/bongo",

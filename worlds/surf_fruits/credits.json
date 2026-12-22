@@ -87,13 +87,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedPlaster017",
+   "name": "pbr_Fabric048",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster017",
+   "url": "https://ambientcg.com/view?id=Fabric048",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 4
+   "uses": 12
   },
   {
    "kind": "texture",
@@ -103,7 +103,7 @@
    "url": "https://ambientcg.com/view?id=PaintedPlaster004",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 14
+   "uses": 17
   },
   {
    "kind": "texture",
@@ -267,16 +267,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Paint001",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Paint001",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 5
-  },
-  {
-   "kind": "texture",
    "name": "pbr_PaintedPlaster015",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -427,10 +417,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete009",
+   "name": "pbr_PaintedPlaster017",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete009",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster017",
    "source": "ambientCG",
    "attribution": false,
    "uses": 58
@@ -627,10 +617,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedMetal010",
+   "name": "pbr_Metal049A",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedMetal010",
+   "url": "https://ambientcg.com/view?id=Metal049A",
    "source": "ambientCG",
    "attribution": false,
    "uses": 6

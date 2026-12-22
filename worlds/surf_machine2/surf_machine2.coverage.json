@@ -7,13 +7,13 @@
   "looked_up": 51,
   "drawn": 50,
   "by_tier": {
-   "addon": 24,
+   "addon": 23,
    "default": 12,
-   "map": 15
+   "map": 16
   },
   "free_by_tier": {
    "addon": 41,
-   "default": 7
+   "default": 8
   },
   "nearest_photo": [
    "de_dust/residbwall02",
@@ -72,9 +72,7 @@
   "keys_unmapped": [],
   "links_unresolved": [],
   "inputs_unimplemented": [],
-  "surfaces_opaque": [
-   "models/props_c17/frostedglass_01a_dx60"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:point_teleport (ignored)"
   ]
@@ -88,7 +86,7 @@
   "keys_unmapped": 0,
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 1
  },
  "prop_fit": {

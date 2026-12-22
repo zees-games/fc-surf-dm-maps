@@ -57,16 +57,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Asphalt027A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Asphalt027A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 32
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Tiles141",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",

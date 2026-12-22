@@ -77,16 +77,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalWalkway012",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway012",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 128
-  },
-  {
-   "kind": "texture",
    "name": "pbr_MetalWalkway001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -107,16 +97,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalPlates007",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalPlates007",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 10
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Bricks030",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -127,13 +107,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Paint001",
+   "name": "pbr_MetalWalkway012",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Paint001",
+   "url": "https://ambientcg.com/view?id=MetalWalkway012",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 20
+   "uses": 116
   },
   {
    "kind": "texture",

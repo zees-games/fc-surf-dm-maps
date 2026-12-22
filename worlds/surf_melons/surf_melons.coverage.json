@@ -5,21 +5,19 @@
  "sha256": "5e2b3f493ae1e4830773ab08ab89d0ab58baed8985b81cbed3dfb1889248c52b",
  "textures": {
   "looked_up": 28,
-  "drawn": 26,
+  "drawn": 25,
   "by_tier": {
-   "addon": 15,
-   "default": 8,
+   "addon": 14,
+   "default": 9,
    "map": 5
   },
   "free_by_tier": {
-   "addon": 22,
-   "default": 3
+   "addon": 17,
+   "default": 7
   },
   "nearest_photo": [
    "custom/skystone",
-   "de_dust/sitebwall11",
-   "de_tides/tides_storagedoor",
-   "dev/dev_blendmeasure2"
+   "de_tides/tides_storagedoor"
   ]
  },
  "models": {
@@ -86,9 +84,7 @@
   "inputs_unimplemented": [
    "env_shooter.Shoot"
   ],
-  "surfaces_opaque": [
-   "de_train/train_bombsite_arrow_01"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:func_bomb_target (ignored)",
    "input_unimplemented:env_shooter.Shoot"
@@ -103,7 +99,7 @@
   "keys_unmapped": 1,
   "links_unresolved": 1,
   "inputs_unimplemented": 1,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 2
  },
  "prop_fit": {

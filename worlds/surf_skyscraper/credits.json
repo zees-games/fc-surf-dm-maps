@@ -103,7 +103,7 @@
    "url": "https://polyhaven.com/a/stone_tile_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 13
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -137,11 +137,21 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedMetal009",
+   "name": "pbr_Fabric048",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedMetal009",
+   "url": "https://ambientcg.com/view?id=Fabric048",
    "source": "ambientCG",
+   "attribution": false,
+   "uses": 12
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_gs_caution_yellow",
+   "author": "TMC (generated for gs-map-convert)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
+   "source": "GameSpice",
    "attribution": false,
    "uses": 33
   },

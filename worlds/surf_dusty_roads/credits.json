@@ -47,11 +47,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_wood_inlaid_stone_wall",
-   "author": "Amal Kumar",
+   "name": "pbr_Planks012",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wood_inlaid_stone_wall",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Planks012",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 2
   },
@@ -73,7 +73,7 @@
    "url": "https://polyhaven.com/a/marble_01",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 27
+   "uses": 25
   },
   {
    "kind": "texture",
@@ -83,7 +83,7 @@
    "url": "https://ambientcg.com/view?id=Rock040",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 10
+   "uses": 13
   },
   {
    "kind": "texture",
@@ -93,17 +93,7 @@
    "url": "https://polyhaven.com/a/plaster_stone_wall_01",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 17
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_stone_wall",
-   "author": "Dario Barresi, Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_wall",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 8
+   "uses": 14
   },
   {
    "kind": "texture",
@@ -117,6 +107,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_stone_wall",
+   "author": "Dario Barresi, Charlotte Baglioni",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/stone_wall",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 9
+  },
+  {
+   "kind": "texture",
    "name": "pbr_rocks_ground_01",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
@@ -127,23 +127,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Marble024",
+   "name": "pbr_PavingStones011",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Marble024",
+   "url": "https://ambientcg.com/view?id=PavingStones011",
    "source": "ambientCG",
    "attribution": false,
    "uses": 3
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_rusty_corrugated_iron",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rusty_corrugated_iron",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "texture",
@@ -167,23 +157,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rock_boulder_dry",
-   "author": "Dimitrios Savva, Rico Cilliers",
+   "name": "pbr_rock_wall_06",
+   "author": "Dario Barresi, Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rock_boulder_dry",
+   "url": "https://polyhaven.com/a/rock_wall_06",
    "source": "polyhaven",
    "attribution": false,
    "uses": 3
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_marble_rock_02",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/marble_rock_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 15
   },
   {
    "kind": "texture",
@@ -204,6 +184,26 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_stone_tiles_02",
+   "author": "Charlotte Baglioni",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/stone_tiles_02",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 8
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_marble_rock_02",
+   "author": "Amal Kumar",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/marble_rock_02",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 8
   },
   {
    "kind": "texture",
@@ -234,16 +234,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 8
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_brick_wall_02",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/brick_wall_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 3
   },
   {
    "kind": "texture",
@@ -307,11 +297,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rough_wood",
-   "author": "Rob Tuytel",
+   "name": "pbr_Wood016",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rough_wood",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Wood016",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },
@@ -387,13 +377,23 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_pirate-kit_structure-fence",
+   "name": "lib/fxwallbarsteel",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 56
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_pirate-kit_palm-straight",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/pirate-kit",
    "source": "Kenney Pirate Kit",
    "attribution": false,
-   "uses": 10
+   "uses": 16
   },
   {
    "kind": "model",
@@ -404,16 +404,6 @@
    "source": "Kenney Retro Fantasy Kit",
    "attribution": false,
    "uses": 47
-  },
-  {
-   "kind": "model",
-   "name": "lib/own_box_61x124x2_8a8a88",
-   "author": "Gamespice (generated for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map",
-   "source": "Gamespice generated model",
-   "attribution": false,
-   "uses": 44
   },
   {
    "kind": "model",
@@ -444,16 +434,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 4
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_industrial_wall_lamp",
-   "author": "Kuutti Siitonen",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/industrial_wall_lamp",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 12
   },
   {
    "kind": "model",
@@ -504,16 +484,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 8
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_pine_tree_d45218",
-   "author": "evolveduk",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d45218a3fab349e5b1de040f29e7b6f9",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 6
   },
   {
    "kind": "model",

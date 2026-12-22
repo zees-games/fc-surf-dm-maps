@@ -64,16 +64,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 8
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_blue_plaster_weathered",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/blue_plaster_weathered",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 5
   }
  ]
 }

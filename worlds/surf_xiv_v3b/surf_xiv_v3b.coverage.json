@@ -4,17 +4,16 @@
  "map": "surf_xiv_v3b",
  "sha256": "15e3e4c34ee5b3b7eff134a1945ab5b48885742586d9226086aaaedaef4ce331",
  "textures": {
-  "looked_up": 149,
+  "looked_up": 150,
   "drawn": 150,
   "by_tier": {
-   "addon": 74,
-   "default": 48,
-   "fallback": 14,
-   "map": 13
+   "addon": 73,
+   "default": 49,
+   "map": 28
   },
   "free_by_tier": {
-   "addon": 131,
-   "default": 18
+   "addon": 126,
+   "default": 23
   },
   "nearest_photo": [
    "collab/bano_thumb",
@@ -33,18 +32,6 @@
    "collab/scoutzknivez_thumb",
    "collab/slide_thumb",
    "collab/zoo_thumb",
-   "commune3_smooth/directions",
-   "commune3_smooth/hippo_eye",
-   "commune3_smooth/hippo_mouth",
-   "commune3_smooth/hippo_nose",
-   "commune3_smooth/hippo_teeth",
-   "commune3_smooth/hippo_tongue",
-   "commune3_smooth/shark",
-   "commune3_smooth/shark_eye",
-   "commune3_smooth/tapir",
-   "commune3_smooth/turtle",
-   "commune3_smooth/turtle_feet",
-   "commune3_smooth/turtle_shell",
    "cs_havana/rockwall011f",
    "cs_italy/tileroof01trim",
    "de_cbble/rooftile02",
@@ -54,7 +41,6 @@
    "de_piranesi/pi_sign03",
    "de_tides/blend_concrete_dirt",
    "de_train/blendgrassdirt001a",
-   "metal/citadel_tilefloor016a",
    "metal/metalwall016a",
    "metal/metalwall065a",
    "nature/blendcliffdirt001a",
@@ -193,22 +179,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "COMMUNE3_SMOOTH/DIRECTIONS",
-   "COMMUNE3_SMOOTH/ENTRANCE_SIGN",
-   "COMMUNE3_SMOOTH/HIPPO",
-   "COMMUNE3_SMOOTH/HIPPO_EYE",
-   "COMMUNE3_SMOOTH/HIPPO_MOUTH",
-   "COMMUNE3_SMOOTH/HIPPO_NOSE",
-   "COMMUNE3_SMOOTH/HIPPO_TEETH",
-   "COMMUNE3_SMOOTH/HIPPO_TONGUE",
-   "COMMUNE3_SMOOTH/SHARK",
-   "COMMUNE3_SMOOTH/SHARK_EYE",
-   "COMMUNE3_SMOOTH/TAPIR",
-   "COMMUNE3_SMOOTH/TURTLE",
-   "COMMUNE3_SMOOTH/TURTLE_FEET",
-   "COMMUNE3_SMOOTH/TURTLE_SHELL"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [],
   "sounds_unmapped": [
@@ -287,7 +258,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 14,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 1,

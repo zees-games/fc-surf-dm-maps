@@ -4,17 +4,16 @@
  "map": "surf_2012_beta12",
  "sha256": "6f096b6b819fd997027c6bd70c1e96c76a14a7f6f015ad0f1623a940023f99ea",
  "textures": {
-  "looked_up": 85,
+  "looked_up": 86,
   "drawn": 86,
   "by_tier": {
    "addon": 56,
    "default": 20,
-   "fallback": 4,
-   "map": 5
+   "map": 10
   },
   "free_by_tier": {
-   "addon": 65,
-   "default": 17
+   "addon": 66,
+   "default": 16
   },
   "nearest_photo": [
    "concrete/concretefloor039a_cheap",
@@ -22,8 +21,6 @@
    "concrete/concretewall076h",
    "concrete/concretewall076j",
    "halflife/generic015p",
-   "icecreamlock/colordblue",
-   "icecreamlock/colorred",
    "metal/metalpipe006a",
    "metal/metalwall033a",
    "metal/metalwall052b",
@@ -103,12 +100,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "CS_ITALY/IVY05",
-   "ICECREAMLOCK/COLORDBLUE",
-   "ICECREAMLOCK/COLORRED",
-   "SURF_2012LOGO_TRY2"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [],
   "sounds_unmapped": [],
@@ -134,7 +126,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 4,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 0,

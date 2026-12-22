@@ -12,3 +12,17 @@ stone/stonewall014a	pbr_stone_wall_04
 dev/valuesand20	pbr_Ground100	
 collab/infoscreen	pbr_Tiles045	
 collab/participants	pbr_Tiles045	
+commune3_smooth/directions	pbr_Fabric048	0.18,0.37,0.13
+commune3_smooth/entrance_sign	pbr_Fabric048	0.29,0.27,0.26
+commune3_smooth/hippo	pbr_Fabric048	0.35,0.32,0.49
+commune3_smooth/hippo_eye	pbr_Fabric048	0.41,0.41,0.51
+commune3_smooth/hippo_mouth	pbr_Fabric048	0.82,0.18,0.25
+commune3_smooth/hippo_nose	pbr_Fabric048	0.31,0.29,0.42
+commune3_smooth/hippo_teeth	pbr_Fabric048	
+commune3_smooth/hippo_tongue	pbr_Fabric048	0.87,0.08,0.17
+commune3_smooth/shark	pbr_Fabric048	0.14,0.14,0.14
+commune3_smooth/shark_eye	pbr_Fabric048	0.15,0.15,0.15
+commune3_smooth/tapir	pbr_Fabric048	0.49,0.48,0.50
+commune3_smooth/turtle	pbr_Moss002	0.96,1.00,0.00
+commune3_smooth/turtle_feet	pbr_Moss002	1.00,0.95,0.41
+commune3_smooth/turtle_shell	pbr_Moss002	1.00,1.00,0.53

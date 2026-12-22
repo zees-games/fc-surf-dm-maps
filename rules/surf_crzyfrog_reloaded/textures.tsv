@@ -3,3 +3,7 @@ concrete/concretewall001a	pbr_Concrete034
 concrete/concretewall013a	pbr_Concrete034
 de_train/train_cement_floor_01	pbr_Concrete012
 tools/toolsblack	pbr_Asphalt027A
+360g/glas/milchglas glastextur	glass	
+360g/sonstiges/pfeil_weiss	pbr_Fabric048	0.91,0.90,0.90
+customs/rot_tex	pbr_Fabric048	1.00,0.00,0.00
+360g/sonstiges/surf_crzyfrog_specbild	pbr_Tiles058	1.00,0.97,0.91

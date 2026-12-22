@@ -3,3 +3,4 @@ environment maps/pipeset_metal	pbr_metal_plate_02
 cs_havana/ground01grass	pbr_Grass001	
 concrete/concretewall011c	pbr_Concrete012	
 models/props_combine/portalball001_sheet	pbr_blue_plaster_weathered	
+dev/valuesand20	pbr_sand_01	0.86,0.75,0.74

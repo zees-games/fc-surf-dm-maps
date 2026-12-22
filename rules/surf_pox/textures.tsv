@@ -1,4 +1,4 @@
 # Map tier for surf_pox: cs_italy/black is a flat black surface; the colour match gave it light gravel (pbr_Ground014) on the largest area of the map. Darkest set instead.
-cs_italy/black	pbr_Asphalt027A	
 # The walls and floors: a smooth mottled dark charcoal; the colour match gave a speckled walkway grid.
 customs/metal_002	pbr_Metal046B	
+customs/texweiss_1	pbr_Fabric048	

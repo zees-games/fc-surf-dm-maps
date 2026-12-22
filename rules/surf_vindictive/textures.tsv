@@ -2,4 +2,7 @@
 concrete/concretefloor008a	pbr_brushed_concrete	
 cs_assault/concretefloor026a	pbr_Concrete023	
 cs_italy/black	pbr_Fabric029	
-models/props_combine/portalball001_sheet	pbr_green_metal_rust	
+models/props_combine/portalball001_sheet	pbr_Fabric048	0.53,0.73,0.66
+custom/credits1	pbr_Fabric048	0.85,0.95,0.87
+custom/credits2	pbr_Fabric048	0.85,0.95,0.88
+custom/open-vindictive	pbr_Fabric048	0.75,0.84,0.82

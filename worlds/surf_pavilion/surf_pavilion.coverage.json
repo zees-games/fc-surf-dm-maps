@@ -4,12 +4,12 @@
  "map": "surf_pavilion",
  "sha256": "6256bd99085f6a1c2b705f8a8f13b6e098ae384413546a0720c5ca9ccf5b4f69",
  "textures": {
-  "looked_up": 79,
+  "looked_up": 82,
   "drawn": 78,
   "by_tier": {
-   "addon": 59,
+   "addon": 50,
    "default": 8,
-   "map": 12
+   "map": 24
   },
   "free_by_tier": {
    "addon": 69,
@@ -18,7 +18,6 @@
   "nearest_photo": [
    "de_prodigy/floor01",
    "metal/metalpipe006a",
-   "models/props/de_nuke/pipeset_metal02",
    "models/props_canal/metalcrate001d"
   ]
  },
@@ -92,10 +91,7 @@
    "phys_thruster.Activate",
    "phys_thruster.Deactivate"
   ],
-  "surfaces_opaque": [
-   "decals/decal_signroute004b",
-   "models/props/de_nuke/light_red1_glass_on"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:path_track (ignored)",
    "class_unsupported:phys_thruster (approximated)",
@@ -115,7 +111,7 @@
   "keys_unmapped": 1,
   "links_unresolved": 4,
   "inputs_unimplemented": 2,
-  "surfaces_opaque": 2,
+  "surfaces_opaque": 0,
   "gameplay_lost": 7
  },
  "prop_fit": {

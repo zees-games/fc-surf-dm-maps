@@ -4,9 +4,8 @@
 metal/metalfloor007a	pbr_DiamondPlate004
 environment maps/pipemetal001a	pbr_concrete_floor_damaged_01
 de_nuke/nuke_ceiling_02	pbr_worn_shutter
-cs_italy/black	pbr_Asphalt027A
 # Pass 2: the colour match also drew smooth layers for mottled concrete, stucco for the ribbed
 # white metal wall and cobbles for the wooden crate.
 concrete/concretefloor006a	pbr_Concrete044C
 de_nuke/nukmetwallab	pbr_CorrugatedSteel005
-cs_italy/boxsides_t01	pbr_old_wooden_floor_01
+cs_italy/boxsides_t01	pbr_old_wooden_floor_01	0.59,0.77,1.00

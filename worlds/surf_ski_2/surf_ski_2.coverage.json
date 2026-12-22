@@ -7,17 +7,16 @@
   "looked_up": 32,
   "drawn": 30,
   "by_tier": {
-   "addon": 16,
+   "addon": 17,
    "default": 9,
-   "map": 7
+   "map": 6
   },
   "free_by_tier": {
-   "addon": 26,
-   "default": 3
+   "addon": 24,
+   "default": 4
   },
   "nearest_photo": [
    "metal/metaldoor003a",
-   "models/props_wasteland/fence_alpha",
    "props/plasticexitsign001b",
    "props/plasticexitsign002a",
    "sprites/640hud7"

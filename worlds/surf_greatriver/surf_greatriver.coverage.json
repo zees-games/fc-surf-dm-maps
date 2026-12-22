@@ -12,12 +12,10 @@
    "map": 7
   },
   "free_by_tier": {
-   "addon": 18,
-   "default": 7
+   "addon": 16,
+   "default": 9
   },
-  "nearest_photo": [
-   "building_template/building_trainstation_template001a"
-  ]
+  "nearest_photo": []
  },
  "models": {
   "looked_up": 0,
@@ -58,10 +56,7 @@
   "keys_unmapped": [],
   "links_unresolved": [],
   "inputs_unimplemented": [],
-  "surfaces_opaque": [
-   "building_template/building_trainstation_template001a",
-   "dev/dev_measureladder01"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": []
  },
  "counts": {
@@ -73,7 +68,7 @@
   "keys_unmapped": 0,
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
-  "surfaces_opaque": 2,
+  "surfaces_opaque": 0,
   "gameplay_lost": 0
  },
  "prop_fit": {}

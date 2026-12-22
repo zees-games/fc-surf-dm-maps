@@ -10,3 +10,10 @@ austinpowerstex/austinwallmat3	paint_original
 de_piranesi/walltrim01	pbr_granite_tile
 # blue-grey steel plates (spawn room floor and sign walls) drew as speckled white terrazzo
 metal/citadel_tilewall005a	pbr_MetalPlates001
+austinpowerstex/campersheaven	pbr_Fabric048	0.07,0.00,0.58
+austinpowerstex/henchmansstash	pbr_Fabric048	0.17,0.00,0.55
+austinpowerstex/jailbalcony	pbr_Fabric048	0.05,0.00,0.59
+austinpowerstex/mi5quartermaster	pbr_Fabric048	0.18,0.00,0.54
+austinpowerstex/top	pbr_Fabric048	0.01,0.00,0.60
+austinpowerstex/topsecretlair	pbr_Fabric048	0.15,0.00,0.55
+austinpowerstex/walltex1	pbr_Tiles011	0.55,0.73,1.00

@@ -7,13 +7,13 @@
   "looked_up": 13,
   "drawn": 11,
   "by_tier": {
-   "addon": 5,
+   "addon": 4,
    "default": 4,
-   "map": 4
+   "map": 5
   },
   "free_by_tier": {
-   "addon": 8,
-   "default": 2
+   "addon": 7,
+   "default": 3
   },
   "nearest_photo": []
  },
@@ -104,9 +104,7 @@
   ],
   "links_unresolved": [],
   "inputs_unimplemented": [],
-  "surfaces_opaque": [
-   "models/props_combine/portalball001_sheet"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": []
  },
  "counts": {
@@ -118,7 +116,7 @@
   "keys_unmapped": 12,
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 0
  },
  "prop_fit": {}

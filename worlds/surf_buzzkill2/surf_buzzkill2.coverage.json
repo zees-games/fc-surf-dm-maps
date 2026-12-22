@@ -4,16 +4,16 @@
  "map": "surf_buzzkill2",
  "sha256": "48b59abe9ea42a71425cfbd04c4a18faea6d98ee79a3f863b9cbdc17d18341c3",
  "textures": {
-  "looked_up": 20,
+  "looked_up": 21,
   "drawn": 17,
   "by_tier": {
-   "addon": 9,
+   "addon": 10,
    "default": 7,
    "map": 4
   },
   "free_by_tier": {
-   "addon": 9,
-   "default": 7
+   "addon": 10,
+   "default": 6
   },
   "nearest_photo": [
    "de_dust/ducrtlrgsd"

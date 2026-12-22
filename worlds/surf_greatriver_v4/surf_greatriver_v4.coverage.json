@@ -8,30 +8,15 @@
   "drawn": 60,
   "by_tier": {
    "addon": 9,
-   "default": 50,
-   "map": 2
+   "default": 48,
+   "map": 4
   },
   "free_by_tier": {
-   "addon": 57,
-   "default": 2
+   "addon": 41,
+   "default": 3
   },
   "nearest_photo": [
-   "gr_v4/v4_hof_greatestriver",
-   "gr_v4/v4_hof_greatriver",
    "gr_v4/v4_hof_hof",
-   "gr_v4/v4_hof_v2",
-   "gr_v4/v4_hof_v3",
-   "gr_v4/v4_kp_#",
-   "gr_v4/v4_kp_0",
-   "gr_v4/v4_kp_1",
-   "gr_v4/v4_kp_2",
-   "gr_v4/v4_kp_3",
-   "gr_v4/v4_kp_4",
-   "gr_v4/v4_kp_5",
-   "gr_v4/v4_kp_6",
-   "gr_v4/v4_kp_8",
-   "gr_v4/v4_kp_9",
-   "gr_v4/v4_mapbybenny",
    "gr_v4/v4_padytoexit",
    "gr_v4/v4_sponsor_fragfest",
    "gr_v4/v4_wep_228",
@@ -203,9 +188,7 @@
    "func_button.OnPressed->Red_button_Sprite2"
   ],
   "inputs_unimplemented": [],
-  "surfaces_opaque": [
-   "dev/dev_measureladder01"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:func_bomb_target (approximated)",
    "class_unsupported:path_track (ignored)"
@@ -220,7 +203,7 @@
   "keys_unmapped": 22,
   "links_unresolved": 2,
   "inputs_unimplemented": 0,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 2
  },
  "prop_fit": {}

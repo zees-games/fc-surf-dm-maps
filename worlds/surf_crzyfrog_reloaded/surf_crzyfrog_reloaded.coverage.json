@@ -4,22 +4,19 @@
  "map": "surf_crzyfrog_reloaded",
  "sha256": "46aaff9e43907e630bb3edaace01c48f3da95fff773687391e6d04e2fa3a8723",
  "textures": {
-  "looked_up": 26,
+  "looked_up": 27,
   "drawn": 22,
   "by_tier": {
    "addon": 12,
    "default": 3,
-   "fallback": 7,
-   "map": 4
+   "fallback": 3,
+   "map": 9
   },
   "free_by_tier": {
-   "addon": 14,
-   "default": 6
+   "addon": 15,
+   "default": 5
   },
-  "nearest_photo": [
-   "360g/sonstiges/surf_crzyfrog_specbild",
-   "customs/rot_tex"
-  ]
+  "nearest_photo": []
  },
  "models": {
   "looked_up": 5,
@@ -97,10 +94,6 @@
  },
  "lists": {
   "textures_unmapped": [
-   "360G/GLAS/MILCHGLAS GLASTEXTUR",
-   "360G/SONSTIGES/PFEIL_WEISS",
-   "360G/SONSTIGES/SURF_CRZYFROG_SPECBILD",
-   "CUSTOMS/ROT_TEX",
    "VNIX/VNIXA",
    "VNIX/VNIXB",
    "VNIX/VNIXC"
@@ -132,7 +125,7 @@
   "gameplay_lost": []
  },
  "counts": {
-  "textures_unmapped": 7,
+  "textures_unmapped": 3,
   "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 0,

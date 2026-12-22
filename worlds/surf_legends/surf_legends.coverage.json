@@ -5,15 +5,15 @@
  "sha256": "3e64540e9bd7d1d3d8b91f6daa2b52cde8a3daec236fb30413c15f61a068cf35",
  "textures": {
   "looked_up": 12,
-  "drawn": 10,
+  "drawn": 9,
   "by_tier": {
-   "addon": 2,
-   "default": 6,
+   "addon": 1,
+   "default": 7,
    "map": 4
   },
   "free_by_tier": {
-   "addon": 6,
-   "default": 4
+   "addon": 4,
+   "default": 5
   },
   "nearest_photo": [
    "happysky/happysky"
@@ -114,10 +114,7 @@
    "func_water_analog.Close",
    "func_water_analog.Open"
   ],
-  "surfaces_opaque": [
-   "de_train/train_bombsite_arrow_01",
-   "models/props/de_nuke/light_red1_glass"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "input_unimplemented:func_water_analog.Close",
    "input_unimplemented:func_water_analog.Open",
@@ -133,11 +130,12 @@
   "keys_unmapped": 16,
   "links_unresolved": 0,
   "inputs_unimplemented": 2,
-  "surfaces_opaque": 2,
+  "surfaces_opaque": 0,
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 12,
-  "fitted_in": 12
+  "rescaled": 6,
+  "fitted_in": 6,
+  "fits": 6
  }
 }
