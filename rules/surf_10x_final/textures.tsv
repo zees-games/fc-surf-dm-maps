@@ -1,0 +1,12 @@
+# surf_10x_final: sets picked beside the source sheet, each within texture_gate's colour limit.
+models/props_c17/furniturefabric003a	pbr_Fabric023	
+models/props_c17/chairfab01	pbr_Fabric074	
+de_chateau/wllc	pbr_plastered_wall_02	
+de_dust/marketwall03a	pbr_Plaster003	
+concrete/concretewall051a	pbr_mossy_sandstone	
+plaster/plasterwall008a	pbr_patterned_clay_plaster	
+building_template/building_template002a	pbr_Bricks024	
+metal/metalwall001a	pbr_corrugated_iron	
+dev/dev_corrugatedmetal	pbr_worn_corrugated_iron	
+nature/grassfloor003a	pbr_gravel_floor	
+de_piranesi/pi_cobbles	pbr_dirty_concrete	

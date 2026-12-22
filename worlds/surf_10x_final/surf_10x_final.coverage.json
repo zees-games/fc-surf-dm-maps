@@ -5,19 +5,18 @@
  "sha256": "8bdc37c7e420d942dfe8347e8e13d17f3f588aca5212c7b50c323cebf066bd38",
  "textures": {
   "looked_up": 70,
-  "drawn": 70,
+  "drawn": 67,
   "by_tier": {
-   "addon": 39,
-   "default": 31
+   "addon": 32,
+   "default": 27,
+   "map": 11
   },
   "free_by_tier": {
-   "addon": 64,
-   "default": 6
+   "addon": 63,
+   "default": 4
   },
   "nearest_photo": [
    "building_template/building_template024a",
-   "de_chateau/wllc",
-   "de_dust/marketwall03a",
    "dev/value90",
    "dev/valuesand80",
    "effects/tp_eyefx/tpeye",
@@ -28,9 +27,7 @@
    "models/props/cs_assault/light_shop2_off",
    "models/props/cs_assault/pylon",
    "models/props_animated_breakable/smokestack/brick_chimney01",
-   "models/props_c17/chairfab01",
    "models/props_c17/door01a_skin12",
-   "models/props_c17/furniturefabric003a",
    "models/props_c17/furniturewooddrawers001a",
    "models/props_c17/metalladder001",
    "models/props_canal/canal_bridge_railing_01c",
