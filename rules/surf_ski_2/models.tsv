@@ -1,0 +1,6 @@
+# pattern<TAB>stand_in<TAB>source<TAB>url<TAB>author<TAB>licence: the office room's props as office furniture, not a bar stool, a street dumpster, a television and a film projector for a remote
+props/cs_office/chair_office\.mdl	lib/kenney_furniture-kit_chairDesk	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
+props/cs_office/trash_can\.mdl	lib/kenney_furniture-kit_trashcan	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
+props/cs_office/computer_monitor\.mdl	lib/dm_controlmonitor	dot-map Blender model	https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/scenery.py	TMC (modelled for dot-map)	CC0-1.0
+props/cs_office/computer_caseb\.mdl	lib/dm_drivecase	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py	Gamespice (modelled for map)	CC0-1.0
+props/cs_office/file_cabinet1_group\.mdl	lib/dm_filecabinetlow	Gamespice map Blender model	https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py	Gamespice (modelled for map)	CC0-1.0

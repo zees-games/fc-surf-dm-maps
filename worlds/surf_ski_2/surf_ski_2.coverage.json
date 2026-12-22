@@ -7,9 +7,9 @@
   "looked_up": 32,
   "drawn": 30,
   "by_tier": {
-   "addon": 19,
+   "addon": 16,
    "default": 9,
-   "map": 4
+   "map": 7
   },
   "free_by_tier": {
    "addon": 26,
@@ -17,6 +17,7 @@
   },
   "nearest_photo": [
    "metal/metaldoor003a",
+   "models/props_wasteland/fence_alpha",
    "props/plasticexitsign001b",
    "props/plasticexitsign002a",
    "sprites/640hud7"
@@ -26,8 +27,9 @@
   "looked_up": 16,
   "by_tier": {
    "category": 1,
-   "default": 14,
-   "dropped": 1
+   "default": 9,
+   "dropped": 1,
+   "map": 5
   }
  },
  "sounds": {
@@ -144,8 +146,7 @@
  },
  "prop_fit": {
   "rescaled": 26,
-  "boxed": 1,
-  "fits": 31,
-  "unmeasured": 2
+  "fits": 32,
+  "unmeasured": 1
  }
 }

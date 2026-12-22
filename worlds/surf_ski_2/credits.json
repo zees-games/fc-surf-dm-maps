@@ -37,10 +37,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalPlates007",
+   "name": "pbr_DiamondPlate004",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalPlates007",
+   "url": "https://ambientcg.com/view?id=DiamondPlate004",
    "source": "ambientCG",
    "attribution": false,
    "uses": 12
@@ -97,11 +97,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_layers",
-   "author": "Amal Kumar",
+   "name": "pbr_Concrete044C",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_layers",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Concrete044C",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 107
   },
@@ -117,11 +117,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal036",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_concrete_floor_damaged_01",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal036",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/concrete_floor_damaged_01",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 23
   },
@@ -133,7 +133,17 @@
    "url": "https://ambientcg.com/view?id=Metal028",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 40
+   "uses": 36
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_MetalWalkway012",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=MetalWalkway012",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "texture",
@@ -147,21 +157,21 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_patterned_cobblestone_02",
-   "author": "Rob Tuytel",
+   "name": "pbr_old_wooden_floor_01",
+   "author": "Charlotte Baglioni, Dario Barresi",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/patterned_cobblestone_02",
+   "url": "https://polyhaven.com/a/old_wooden_floor_01",
    "source": "polyhaven",
    "attribution": false,
    "uses": 2
   },
   {
    "kind": "texture",
-   "name": "pbr_white_stucco_02",
-   "author": "Dimitrios Savva",
+   "name": "pbr_CorrugatedSteel005",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/white_stucco_02",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=CorrugatedSteel005",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 8
   },
@@ -177,10 +187,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal061A",
+   "name": "pbr_Metal055B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal061A",
+   "url": "https://ambientcg.com/view?id=Metal055B",
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
@@ -197,10 +207,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal062B",
+   "name": "pbr_Metal045A",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal062B",
+   "url": "https://ambientcg.com/view?id=Metal045A",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
@@ -217,10 +227,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal022",
+   "name": "pbr_Metal036",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal022",
+   "url": "https://ambientcg.com/view?id=Metal036",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
@@ -237,13 +247,33 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Grate001",
+   "name": "pbr_Asphalt018",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Grate001",
+   "url": "https://ambientcg.com/view?id=Asphalt018",
    "source": "ambientCG",
    "attribution": false,
    "uses": 11
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_controlmonitor",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/scenery.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_drivecase",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "model",
@@ -257,23 +287,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_furniture-kit_computerMouse",
+   "name": "lib/kenney_furniture-kit_chairDesk",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/kenney_retro-urban-kit_detail-dumpster-closed",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/retro-urban-kit",
-   "source": "Kenney Retro Urban Kit",
-   "attribution": false,
-   "uses": 1
+   "uses": 9
   },
   {
    "kind": "model",
@@ -283,7 +303,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 2
+   "uses": 1
   },
   {
    "kind": "model",
@@ -307,16 +327,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_bar_chair_round_01",
-   "author": "Dairon Sanchez",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/bar_chair_round_01",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 7
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_filmstrip_projector_8mm",
    "author": "PeterM",
    "licence": "CC0-1.0",
@@ -324,16 +334,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_painted_wooden_cabinet",
-   "author": "Kirill Sannikov",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/painted_wooden_cabinet",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "model",
@@ -354,16 +354,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 5
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_television_02",
-   "author": "Benny Weimer",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/television_02",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 1
   }
  ]
 }
