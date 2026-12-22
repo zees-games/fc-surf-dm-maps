@@ -27,13 +27,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_DiamondPlate008D",
+   "name": "pbr_Concrete030",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=DiamondPlate008D",
+   "url": "https://ambientcg.com/view?id=Concrete030",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 414
+   "uses": 621
   },
   {
    "kind": "texture",
@@ -57,16 +57,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete030",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete030",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "texture",
    "name": "pbr_MetalWalkway014",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -87,11 +77,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_volcanic_herringbone_01",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Concrete044C",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/volcanic_herringbone_01",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Concrete044C",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 393
   },
@@ -104,16 +94,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 236
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal022",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal022",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 205
   },
   {
    "kind": "texture",
@@ -143,7 +123,7 @@
    "url": "https://ambientcg.com/view?id=Ground014",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 72
+   "uses": 59
   },
   {
    "kind": "texture",
@@ -167,13 +147,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rusted_shutter",
-   "author": "Dimitrios Savva",
+   "name": "pbr_MetalPlates005",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rusted_shutter",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=MetalPlates005",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 45
+   "uses": 39
   },
   {
    "kind": "texture",
@@ -314,6 +294,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 3
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_rusted_shutter",
+   "author": "Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rusted_shutter",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 6
   },
   {
    "kind": "texture",

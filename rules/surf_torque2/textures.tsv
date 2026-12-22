@@ -1,0 +1,5 @@
+# Map tier for surf_torque2: floors drew as herringbone brick, diamond plate, rust and plaster; pin plain surfaces where the shared table did not fit.
+de_train/train_cement_floor_03	pbr_Concrete044C	
+metal/metalfloor003a	pbr_Concrete030	
+metal/train_metalceiling_02_white	pbr_Concrete030	
+metal/metalhull003a	pbr_MetalPlates005	

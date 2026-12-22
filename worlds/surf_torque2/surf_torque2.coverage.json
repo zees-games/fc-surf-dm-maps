@@ -7,11 +7,12 @@
   "looked_up": 53,
   "drawn": 50,
   "by_tier": {
-   "addon": 28,
-   "default": 25
+   "addon": 24,
+   "default": 25,
+   "map": 4
   },
   "free_by_tier": {
-   "addon": 42,
+   "addon": 41,
    "default": 8
   },
   "nearest_photo": [
@@ -28,8 +29,7 @@
    "metal/prodcaution_blue",
    "metal/prodcaution_pink",
    "metal/prodcaution_red",
-   "metal/prodcaution_white",
-   "metal/train_metalceiling_02_white"
+   "metal/prodcaution_white"
   ]
  },
  "models": {
