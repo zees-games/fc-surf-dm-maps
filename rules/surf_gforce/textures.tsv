@@ -1,0 +1,8 @@
+# Map tier for surf_gforce: the automatic colour match drew speckled, rusty or terrazzo sets on plain Combine metal and on a light panel.
+metal/citadel_metalwall078a	pbr_Metal027	
+metal/citadel_tilewall005a	pbr_Metal032	
+metal/metalwall030a	pbr_Metal046B	
+dev/dev_interiorlight02b	pbr_PaintedPlaster017	
+nature/water_dx70_beneath	pbr_PaintedPlaster017	
+sourcecartographer/cart_free	pbr_Metal027	
+sourcecartographer/cart_kill	pbr_Metal027	

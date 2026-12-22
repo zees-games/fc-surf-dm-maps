@@ -5,20 +5,17 @@
  "sha256": "fc0186daef774a04b83145c71d721d3f5416d4af2f8dfdaf06a7ec8d7c53c4d4",
  "textures": {
   "looked_up": 23,
-  "drawn": 23,
+  "drawn": 22,
   "by_tier": {
-   "addon": 18,
+   "addon": 13,
    "default": 3,
-   "fallback": 2
+   "map": 7
   },
   "free_by_tier": {
-   "addon": 19,
+   "addon": 18,
    "default": 4
   },
-  "nearest_photo": [
-   "sourcecartographer/cart_free",
-   "sourcecartographer/cart_kill"
-  ]
+  "nearest_photo": []
  },
  "models": {
   "looked_up": 0,
@@ -64,10 +61,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "SOURCECARTOGRAPHER/CART_FREE",
-   "SOURCECARTOGRAPHER/CART_KILL"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [],
   "sounds_unmapped": [
@@ -84,7 +78,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 2,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 1,
