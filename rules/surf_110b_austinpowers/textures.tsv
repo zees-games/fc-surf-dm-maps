@@ -1,0 +1,6 @@
+# Map tier for surf_110b_austinpowers: the colour match drew mossy gravel for dark brown dirt, bare rock for beige
+# stone blocks and square plates for grey corrugated iron. The plain purple walls keep the match: no even purple set.
+de_cbble/grounddirt	pbr_Ground045
+nature/mudfloor005a	pbr_Ground045
+stone/infwllftop	pbr_white_sandstone_blocks_02
+austinpowerstex/corrugatediron	pbr_CorrugatedSteel005

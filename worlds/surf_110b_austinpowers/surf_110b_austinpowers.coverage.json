@@ -5,13 +5,14 @@
  "sha256": "23d2c56976882579d1814e6d291f724f2136313c198f26046f9aada92d790efc",
  "textures": {
   "looked_up": 53,
-  "drawn": 54,
+  "drawn": 53,
   "by_tier": {
-   "addon": 12,
-   "default": 41
+   "addon": 8,
+   "default": 41,
+   "map": 4
   },
   "free_by_tier": {
-   "addon": 46,
+   "addon": 44,
    "default": 8
   },
   "nearest_photo": [
@@ -26,7 +27,6 @@
    "austinpowerstex/9",
    "austinpowerstex/austinwallmat3",
    "austinpowerstex/campersheaven",
-   "austinpowerstex/corrugatediron",
    "austinpowerstex/crate",
    "austinpowerstex/drevil",
    "austinpowerstex/fatbastard",
@@ -46,15 +46,15 @@
    "austinpowerstex/top",
    "austinpowerstex/topsecretlair",
    "de_piranesi/walltrim01",
-   "metal/standin_fence",
    "nippertextures/westwood/nm_gas_floor1",
    "nippertextures/westwood/nmww_wall1"
   ]
  },
  "models": {
-  "looked_up": 9,
+  "looked_up": 10,
   "by_tier": {
-   "default": 9
+   "default": 9,
+   "dropped": 1
   }
  },
  "sounds": {
@@ -193,8 +193,8 @@
   "gameplay_lost": 11
  },
  "prop_fit": {
-  "fits": 70,
-  "unmeasured": 112,
-  "rescaled": 4
+  "fits": 88,
+  "rescaled": 94,
+  "fitted_in": 52
  }
 }
