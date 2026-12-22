@@ -37,21 +37,21 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_stone_embedded_concrete",
+   "name": "pbr_wooden_garage_door",
    "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_embedded_concrete",
+   "url": "https://polyhaven.com/a/wooden_garage_door",
    "source": "polyhaven",
    "attribution": false,
    "uses": 15
   },
   {
    "kind": "texture",
-   "name": "pbr_Bricks032",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_blue_plaster_weathered",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Bricks032",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/blue_plaster_weathered",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 16
   },
@@ -67,10 +67,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock060",
+   "name": "pbr_Rock049",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock060",
+   "url": "https://ambientcg.com/view?id=Rock049",
    "source": "ambientCG",
    "attribution": false,
    "uses": 22
@@ -127,10 +127,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_brown_planks_03",
-   "author": "Rob Tuytel",
+   "name": "pbr_worn_planks",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/brown_planks_03",
+   "url": "https://polyhaven.com/a/worn_planks",
    "source": "polyhaven",
    "attribution": false,
    "uses": 9
@@ -177,16 +177,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_nature-kit_cliff_diagonal_rock",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/nature-kit",
-   "source": "Kenney Nature Kit",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
    "name": "lib/kenney_pirate-kit_palm-straight",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -211,6 +201,16 @@
    "author": "Rob Tuytel, Rico Cilliers",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/island_tree_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_namaqualand_boulder_04",
+   "author": "Jenelle van Heerden",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/namaqualand_boulder_04",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1

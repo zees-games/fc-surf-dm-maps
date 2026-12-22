@@ -7,17 +7,16 @@
   "looked_up": 28,
   "drawn": 25,
   "by_tier": {
-   "addon": 14,
-   "default": 9,
-   "map": 5
+   "addon": 12,
+   "default": 8,
+   "map": 8
   },
   "free_by_tier": {
    "addon": 17,
    "default": 7
   },
   "nearest_photo": [
-   "custom/skystone",
-   "de_tides/tides_storagedoor"
+   "custom/skystone"
   ]
  },
  "models": {
