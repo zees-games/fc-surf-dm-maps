@@ -1,0 +1,10 @@
+# Map tier for surf_meister_v3_final2: the shared picks draw the brown cliff rock as mossy grey-green, plain painted panels as corrugated iron, rusty grate or flaked rust, and the lined concrete as plain plaster.
+# Not yet in worlds/: the rockwall_blend row is ignored until the converter applies map rows to blends, and a
+# regen before that draws these cliffs as square masonry (rock_tile_floor_02). Regen after the converter fix.
+de_dust/rockwall_blend	pbr_Rock049	
+metal/metalhull010b	pbr_Metal001	
+metal/metalwall013d	pbr_Metal001	
+metal/metalwall013a	pbr_red_plaster_weathered	
+concrete/concretewall007a	pbr_concrete_wall_001	
+concrete/concreteceiling001a	pbr_dirty_concrete	
+concrete/concretefloor008a	pbr_brushed_concrete	
