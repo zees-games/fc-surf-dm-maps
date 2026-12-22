@@ -57,13 +57,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Ground014",
+   "name": "pbr_Wallpaper001A",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
+   "url": "https://ambientcg.com/view?id=Wallpaper001A",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 12
+   "uses": 4
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Metal029",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal029",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 9
   },
   {
    "kind": "texture",
@@ -137,10 +147,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalPlates007",
+   "name": "pbr_MetalWalkway006",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalPlates007",
+   "url": "https://ambientcg.com/view?id=MetalWalkway006",
    "source": "ambientCG",
    "attribution": false,
    "uses": 9
@@ -154,16 +164,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 13
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Wallpaper001A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wallpaper001A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "texture",
