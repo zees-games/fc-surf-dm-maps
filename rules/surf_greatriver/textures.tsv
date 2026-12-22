@@ -1,9 +1,12 @@
 # Map tier for surf_greatriver: the colour match drew a cut-out leaf litter (black stripes) for the dirt-grass ground,
-# cobbles and paving for the cliff, rock and cave walls, grey gravel for brown dirt and flat marble for red cobbles.
-nature/blenddirtgrass001b	pbr_mud_forest
-nature/dirtfloor012a	pbr_mud_forest
-nature/mudfloor005a	pbr_mud_forest
+# cobbles and paving for the cliff, rock and cave walls, grey gravel for brown dirt and flat marble for red cobbles
+# (the cobbles are tinted towards the original red-brown; drawn where the full PBR set is, not on the fallback).
+nature/blenddirtgrass001b	pbr_Ground047
+nature/dirtfloor012a	pbr_Ground047
+nature/mudfloor005a	pbr_Ground047
 nature/cliffface002a	pbr_rock_boulder_dry
 nature/rockwall009b	pbr_aerial_ground_rock
 nature/cavewall005a	pbr_Rock050
-stone/infflra	pbr_cobblestone_floor_08
+stone/infflra	pbr_cobblestone_floor_08	#ffd4cc
+# the colour match drew banded marble for the rippled wet sand
+nature/blendsandsand008a	pbr_Ground059
