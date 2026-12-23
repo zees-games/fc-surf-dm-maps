@@ -13,7 +13,7 @@
    "url": "https://polyhaven.com/a/rough_block_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 4435
+   "uses": 3282
   },
   {
    "kind": "texture",
@@ -24,6 +24,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 13
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_white_sandstone_blocks_02",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/white_sandstone_blocks_02",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 1153
   },
   {
    "kind": "texture",
