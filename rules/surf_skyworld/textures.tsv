@@ -1,6 +1,6 @@
-# surf_skyworld: sets picked beside the source sheet (large grey stone slabs, dark stone wall, tiled floors, ribbed metal door).
+# surf_skyworld: sets picked beside the source sheet (large grey stone slabs, small rough brown stones, tiled floors, ribbed metal door).
 de_piranesi/pi_cobbles	pbr_rock_tile_floor	
-de_piranesi/castle02	pbr_stone_wall_05	
+de_piranesi/castle02	pbr_broken_wall	0.40,0.39,0.36
 de_piranesi/marblefloor08	pbr_Tiles141	
-de_piranesi/marblefloor06	pbr_granite_tile	
+de_piranesi/marblefloor06	pbr_granite_tile_04	0.83,0.92,1.02
 de_train/train_largemetal_door_01	pbr_CorrugatedSteel009	
