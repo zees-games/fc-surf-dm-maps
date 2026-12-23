@@ -17,10 +17,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Wood033",
+   "name": "pbr_Planks022",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wood033",
+   "url": "https://ambientcg.com/view?id=Planks022",
    "source": "ambientCG",
    "attribution": false,
    "uses": 44
@@ -67,13 +67,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedPlaster006",
+   "name": "pbr_Tiles141",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster006",
+   "url": "https://ambientcg.com/view?id=Tiles141",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 20
+   "uses": 64
   },
   {
    "kind": "texture",
@@ -147,10 +147,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_stone_tile_wall",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_corrugated_iron",
+   "author": "Jenelle van Heerden, Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_tile_wall",
+   "url": "https://polyhaven.com/a/corrugated_iron",
    "source": "polyhaven",
    "attribution": false,
    "uses": 8
@@ -164,16 +164,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 4
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Tiles039",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles039",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 44
   },
   {
    "kind": "texture",
@@ -237,11 +227,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_pavement",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Asphalt003",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_pavement",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Asphalt003",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 15
   },
@@ -287,6 +277,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_barrel_03",
+   "author": "Serhii Khromov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/barrel_03",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_island_tree_01",
    "author": "Rob Tuytel, Rico Cilliers",
    "licence": "CC0-1.0",
@@ -304,16 +304,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 7
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_oil_drum_61b602",
-   "author": "kubassa",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-61b602b7e959408f9c6c5bf6392bc4b7",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 4
   },
   {
    "kind": "sound",

@@ -7,9 +7,9 @@
   "looked_up": 35,
   "drawn": 34,
   "by_tier": {
-   "addon": 18,
-   "default": 10,
-   "map": 7
+   "addon": 15,
+   "default": 9,
+   "map": 11
   },
   "free_by_tier": {
    "addon": 27,
@@ -17,14 +17,14 @@
   },
   "nearest_photo": [
    "de_cbble/rooftile02",
-   "stone/infstairsatp",
-   "stone/stonecolumn001a"
+   "stone/infstairsatp"
   ]
  },
  "models": {
   "looked_up": 4,
   "by_tier": {
-   "default": 4
+   "default": 3,
+   "map": 1
   }
  },
  "sounds": {
@@ -88,8 +88,8 @@
   "gameplay_lost": 2
  },
  "prop_fit": {
-  "rescaled": 20,
-  "fits": 34,
+  "fits": 38,
+  "rescaled": 16,
   "fitted_in": 7
  }
 }
