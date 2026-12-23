@@ -1,10 +1,23 @@
 # Map tier for surf_torque2: floors drew as herringbone brick, diamond plate, rust and plaster; pin plain surfaces where the shared table did not fit.
 de_train/train_cement_floor_03	pbr_Concrete044C	
-metal/metalfloor003a	pbr_Concrete030	
+metal/metalfloor003a	pbr_Tiles141	0.44,0.46,0.49
 metal/train_metalceiling_02_white	pbr_Concrete030	
-metal/metalhull003a	pbr_MetalPlates005	
+metal/metalhull003a	pbr_Concrete042B	0.55,0.52,0.48
 metal/citadel_tilefloor016a_cheap	pbr_Tiles007	0.21,0.18,0.14
-metal/metalfloor003a_blue	pbr_Metal049A	0.19,0.22,0.61
-metal/metalfloor003a_pink	pbr_Metal049A	0.61,0.19,0.46
+metal/metalfloor003a_blue	pbr_Tiles141	0.23,0.28,0.66
+metal/metalfloor003a_pink	pbr_Tiles141	0.57,0.24,0.61
 metal/prodcaution_blue	pbr_gs_caution_blue	
 metal/prodcaution_white	pbr_Metal049A	0.61,0.61,0.62
+# surf_torque2 (map-refill): picked against the original textures. Panel walls drew as striped slabs, plate floor as streaks, white brick as square
+# tiles, the dark panel concrete as brown blocks, ribbed conveyor rubber as plain metal; the coloured metals with no source image lost their colour.
+# The metalfloor003a variants are square-panel walls in the original: Tiles141, tinted to the same averages, keeps the grid.
+concrete/concretewall064a	pbr_Concrete008	
+cs_havana/concrete01	pbr_Concrete007	0.5,0.47,0.43
+de_chateau/intbrickk	pbr_stone_tile_wall	
+concrete/concretefloor001a	pbr_Concrete009	
+vehicle/rubbertrainfloor001a	pbr_corrugated_iron_02	0.56,0.57,0.61
+metal/train_metalceiling_02_pink	pbr_Metal041A	0.26,0.09,0.16
+metal/train_metalceiling_02_red	pbr_Metal041A	0.26,0.09,0.09
+metal/train_metalceiling_02_blue	pbr_Metal041A	0.09,0.16,0.26
+metal/metalfloor003a_red	pbr_Tiles141	0.57,0.24,0.26
+metal/metalfloor003a_black	pbr_Tiles141	0.1,0.1,0.11
