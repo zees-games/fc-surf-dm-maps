@@ -13,7 +13,7 @@
    "url": "https://ambientcg.com/view?id=Metal028",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 327
+   "uses": 361
   },
   {
    "kind": "texture",
@@ -27,23 +27,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_metal_plate_02",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/metal_plate_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 114
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_SheetMetal001",
+   "name": "pbr_MetalPlates005",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=SheetMetal001",
+   "url": "https://ambientcg.com/view?id=MetalPlates005",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 34
+   "uses": 114
   },
   {
    "kind": "texture",

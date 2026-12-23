@@ -1,5 +1,5 @@
-# source	set. Metal036: Metal022 drew the plain walls heavily rusted; metal_plate_02: panels, not corrugated iron
+# source	set. Metal036: Metal022 drew the plain walls heavily rusted; MetalPlates005: flat grey panels, metal_plate_02 drew them brown; Metal028: SheetMetal001 drew white speckles
 metal/metalwall030a	pbr_Metal036
-metal/metalwall005b	pbr_metal_plate_02
+metal/metalwall005b	pbr_MetalPlates005
 cs_havana/white	pbr_OfficeCeiling001
-dev/dev_waterbeneath2	pbr_Concrete007
+de_train/train_metalceiling_01	pbr_Metal028
