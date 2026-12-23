@@ -7,17 +7,15 @@
   "looked_up": 35,
   "drawn": 34,
   "by_tier": {
-   "addon": 8,
+   "addon": 7,
    "default": 5,
-   "map": 22
+   "map": 23
   },
   "free_by_tier": {
-   "addon": 29,
-   "default": 5
+   "addon": 28,
+   "default": 6
   },
-  "nearest_photo": [
-   "effects/tp_eyefx/tpeye"
-  ]
+  "nearest_photo": []
  },
  "models": {
   "looked_up": 4,
