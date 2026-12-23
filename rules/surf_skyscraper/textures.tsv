@@ -8,3 +8,9 @@ de_tides/blend_concrete_dirt	pbr_brown_mud
 metal/metalwall018a	pbr_corrugated_iron	
 concrete/concretefloor001a	pbr_Tiles007	
 fy_c4tnip/tileceramiclarge128	pbr_Fabric048	0.86,0.75,0.58
+# pass 2: square bath tiles, ribbed cladding, rust patches and fish-scale roof tiles stood in for painted blocks, a stained
+# concrete wall with ledges, a red seamed metal roof and flat tar paper.
+de_chateau/intbrickk	pbr_Tiles011	0.74,0.74,0.73
+de_tides/tides_brick_wall_i	pbr_concrete_slab_wall	0.65,0.68,0.68
+metal/metalroof004a	pbr_rusty_painted_metal	
+props/tarpaperroof002a	pbr_Asphalt003	0.83,0.80,0.72

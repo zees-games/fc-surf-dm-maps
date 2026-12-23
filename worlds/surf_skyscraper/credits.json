@@ -17,31 +17,31 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_exterior_wall_cladding",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_concrete_slab_wall",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/exterior_wall_cladding",
+   "url": "https://polyhaven.com/a/concrete_slab_wall",
    "source": "polyhaven",
    "attribution": false,
    "uses": 236
   },
   {
    "kind": "texture",
-   "name": "pbr_Tiles039",
+   "name": "pbr_Tiles011",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles039",
+   "url": "https://ambientcg.com/view?id=Tiles011",
    "source": "ambientCG",
    "attribution": false,
    "uses": 310
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal041C",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_rusty_painted_metal",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal041C",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/rusty_painted_metal",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 111
   },
@@ -77,10 +77,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_RoofingTiles004",
+   "name": "pbr_Asphalt003",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=RoofingTiles004",
+   "url": "https://ambientcg.com/view?id=Asphalt003",
    "source": "ambientCG",
    "attribution": false,
    "uses": 14
