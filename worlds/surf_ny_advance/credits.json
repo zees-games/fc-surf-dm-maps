@@ -67,31 +67,21 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete042B",
+   "name": "pbr_Concrete012",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete042B",
+   "url": "https://ambientcg.com/view?id=Concrete012",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 27
+   "uses": 46
   },
   {
    "kind": "texture",
-   "name": "pbr_worn_mossy_plasterwall",
-   "author": "Amal Kumar",
+   "name": "pbr_Tiles141",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/worn_mossy_plasterwall",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 19
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_plastered_wall_04",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/plastered_wall_04",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Tiles141",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 6
   },
@@ -127,11 +117,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rusty_painted_metal",
-   "author": "Amal Kumar",
+   "name": "pbr_MetalPlates003",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rusty_painted_metal",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=MetalPlates003",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 444
   },
