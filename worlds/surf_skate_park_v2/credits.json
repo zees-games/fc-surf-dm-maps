@@ -7,11 +7,11 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_red_bricks_04",
-   "author": "Rob Tuytel",
+   "name": "pbr_Bricks082B",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/red_bricks_04",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Bricks082B",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 88
   },
@@ -47,11 +47,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_corrugated_iron",
-   "author": "Jenelle van Heerden, Dimitrios Savva",
+   "name": "pbr_Metal041A",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/corrugated_iron",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Metal041A",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 17
   },
@@ -67,21 +67,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedMetal013",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_hazard_yellow",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedMetal013",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 5
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_rusty_metal_03",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rusty_metal_03",
-   "source": "polyhaven",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
+   "source": "GameSpice",
    "attribution": false,
    "uses": 5
   },
@@ -97,11 +87,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Wood080",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_painted_metal_shutter",
+   "author": "Dario Barresi, Rico Cilliers, Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wood080",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/painted_metal_shutter",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 1
   }
