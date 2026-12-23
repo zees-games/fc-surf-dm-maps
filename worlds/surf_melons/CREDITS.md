@@ -2,7 +2,7 @@
 
 Every texture of this map is a free replacement; the original map's textures and models are not used.
 
-- pbr (pbr_cobblestone_floor_07): polyhaven, Rob Tuytel, CC0-1.0, https://polyhaven.com/a/cobblestone_floor_07
+- pbr (pbr_stone_tiles): polyhaven, Christopher Melani, CC0-1.0, https://polyhaven.com/a/stone_tiles
 - pbr (pbr_white_sandstone_blocks_02): polyhaven, Rob Tuytel, CC0-1.0, https://polyhaven.com/a/white_sandstone_blocks_02
 - pbr (pbr_stone_wall): polyhaven, Dario Barresi, Charlotte Baglioni, CC0-1.0, https://polyhaven.com/a/stone_wall
 - pbr (pbr_wooden_garage_door): polyhaven, Dimitrios Savva, CC0-1.0, https://polyhaven.com/a/wooden_garage_door

@@ -1,7 +1,7 @@
 # surf_melons: the shared table draws these as checkered paving, smooth marble, herringbone, square floor tiles and black veneer; picked against the originals.
 de_aztec/stonework05	pbr_stone_wall	
 cs_havana/stonework01	pbr_white_sandstone_blocks_02	
-de_tides/tides_floor_stone_2	pbr_cobblestone_floor_07	
+de_tides/tides_floor_stone_2	pbr_stone_tiles	
 cs_italy/picrate2	pbr_old_planks_02	
 de_chateau/rockf_blend	pbr_Rock049	
 wood/milwall018	pbr_worn_planks	
