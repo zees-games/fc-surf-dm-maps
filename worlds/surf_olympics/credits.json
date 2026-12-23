@@ -7,30 +7,20 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_PaintedPlaster006",
+   "name": "pbr_Concrete034",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster006",
+   "url": "https://ambientcg.com/view?id=Concrete034",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 1
+   "uses": 755
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete013",
+   "name": "pbr_Concrete040",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete013",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 754
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Concrete042B",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete042B",
+   "url": "https://ambientcg.com/view?id=Concrete040",
    "source": "ambientCG",
    "attribution": false,
    "uses": 555
@@ -113,7 +103,7 @@
    "url": "https://ambientcg.com/view?id=Snow007C",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 2
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -157,10 +147,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_stone_wall",
-   "author": "Dario Barresi, Charlotte Baglioni",
+   "name": "pbr_stone_wall_04",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_wall",
+   "url": "https://polyhaven.com/a/stone_wall_04",
    "source": "polyhaven",
    "attribution": false,
    "uses": 52
@@ -197,13 +187,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete008",
+   "name": "pbr_Concrete025",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete008",
+   "url": "https://ambientcg.com/view?id=Concrete025",
    "source": "ambientCG",
    "attribution": false,
    "uses": 34
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Snow006",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Snow006",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -214,6 +214,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_pirate-kit_palm-straight",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/pirate-kit",
+   "source": "Kenney Pirate Kit",
+   "attribution": false,
+   "uses": 14
   },
   {
    "kind": "model",
@@ -233,7 +243,7 @@
    "url": "https://sketchfab.com/3d-models/none-d45218a3fab349e5b1de040f29e7b6f9",
    "source": "Sketchfab",
    "attribution": true,
-   "uses": 20
+   "uses": 6
   }
  ]
 }
