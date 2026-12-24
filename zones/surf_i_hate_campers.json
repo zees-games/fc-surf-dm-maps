@@ -14,5 +14,12 @@
   "tdm",
   "gungame"
  ],
- "kind_why": "A combat surf map: built to fight on rather than to time. 'arena' marks it for game-fatal-contact's deathmatch."
+ "kind_why": "A combat surf map: built to fight on rather than to time. 'arena' marks it for game-fatal-contact's deathmatch.",
+ "sealed_teleports": {
+  "targets": [
+   "ct_spawn",
+   "t_spawn"
+  ],
+  "why": "the two destinations are closed team rooms a faller cannot leave (fall-out walk); sent to a spawn instead"
+ }
 }

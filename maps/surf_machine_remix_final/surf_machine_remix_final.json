@@ -1735,6 +1735,90 @@
     -22.0
    ],
    "destination_yaw": -90.0
+  },
+  {
+   "kind": "RESPAWN",
+   "track": 0,
+   "min": [
+    2645.0,
+    -6953.0,
+    -226.0
+   ],
+   "max": [
+    9981.0,
+    -6561.0,
+    5073.0
+   ],
+   "inflated": false,
+   "destination": [
+    -2835.77,
+    2596.11,
+    197.501
+   ],
+   "destination_yaw": -90.0
+  },
+  {
+   "kind": "RESPAWN",
+   "track": 0,
+   "min": [
+    2645.0,
+    -6953.0,
+    -5525.0
+   ],
+   "max": [
+    9981.0,
+    -6561.0,
+    -226.0
+   ],
+   "inflated": false,
+   "destination": [
+    -2835.77,
+    2596.11,
+    197.501
+   ],
+   "destination_yaw": -90.0
+  },
+  {
+   "kind": "RESPAWN",
+   "track": 0,
+   "min": [
+    -4692.0,
+    -6953.0,
+    -5525.0
+   ],
+   "max": [
+    2645.0,
+    -6561.0,
+    -226.0
+   ],
+   "inflated": false,
+   "destination": [
+    -2835.77,
+    2596.11,
+    197.501
+   ],
+   "destination_yaw": -90.0
+  },
+  {
+   "kind": "RESPAWN",
+   "track": 0,
+   "min": [
+    -4692.0,
+    -6953.0,
+    -226.0
+   ],
+   "max": [
+    2645.0,
+    -6561.0,
+    5073.0
+   ],
+   "inflated": false,
+   "destination": [
+    -2835.77,
+    2596.11,
+    197.501
+   ],
+   "destination_yaw": -90.0
   }
  ],
  "track_names": {
@@ -1742,8 +1826,8 @@
  },
  "teleport_audit": {
   "teleports": 20,
-  "pits": 14,
-  "claimed": 6,
+  "pits": 18,
+  "claimed": 2,
   "broken": []
  },
  "respawn_volumes": [
@@ -2137,6 +2221,118 @@
     3154.0,
     112.0,
     -3368.98
+   ]
+  },
+  {
+   "min": [
+    2645.0,
+    -5073.0,
+    -6953.0
+   ],
+   "max": [
+    9981.0,
+    226.0,
+    -6561.0
+   ],
+   "inflated": false,
+   "hung": false,
+   "cleared": false,
+   "trimmed": false,
+   "stood": false,
+   "track": 0,
+   "original_min": [
+    2645.0,
+    -5073.0,
+    -6953.0
+   ],
+   "original_max": [
+    9981.0,
+    226.0,
+    -6561.0
+   ]
+  },
+  {
+   "min": [
+    2645.0,
+    226.0,
+    -6953.0
+   ],
+   "max": [
+    9981.0,
+    5525.0,
+    -6561.0
+   ],
+   "inflated": false,
+   "hung": false,
+   "cleared": false,
+   "trimmed": false,
+   "stood": false,
+   "track": 0,
+   "original_min": [
+    2645.0,
+    226.0,
+    -6953.0
+   ],
+   "original_max": [
+    9981.0,
+    5525.0,
+    -6561.0
+   ]
+  },
+  {
+   "min": [
+    -4692.0,
+    226.0,
+    -6953.0
+   ],
+   "max": [
+    2645.0,
+    5525.0,
+    -6561.0
+   ],
+   "inflated": false,
+   "hung": false,
+   "cleared": false,
+   "trimmed": false,
+   "stood": false,
+   "track": 0,
+   "original_min": [
+    -4692.0,
+    226.0,
+    -6953.0
+   ],
+   "original_max": [
+    2645.0,
+    5525.0,
+    -6561.0
+   ]
+  },
+  {
+   "min": [
+    -4692.0,
+    -5073.0,
+    -6953.0
+   ],
+   "max": [
+    2645.0,
+    226.0,
+    -6561.0
+   ],
+   "inflated": false,
+   "hung": false,
+   "cleared": false,
+   "trimmed": false,
+   "stood": false,
+   "track": 0,
+   "original_min": [
+    -4692.0,
+    -5073.0,
+    -6953.0
+   ],
+   "original_max": [
+    2645.0,
+    226.0,
+    -6561.0
    ]
   }
  ],

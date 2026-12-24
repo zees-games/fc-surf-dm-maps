@@ -1498,6 +1498,27 @@
    "kind": "RESPAWN",
    "track": 0,
    "min": [
+    -2137.0,
+    -1312.0,
+    -3449.0
+   ],
+   "max": [
+    -1878.0,
+    -1120.0,
+    -3250.0
+   ],
+   "inflated": true,
+   "destination": [
+    -656.0,
+    103.0,
+    -3312.0
+   ],
+   "destination_yaw": -90.0
+  },
+  {
+   "kind": "RESPAWN",
+   "track": 0,
+   "min": [
     -2612.0,
     -1312.0,
     -3095.0
@@ -1773,11 +1794,38 @@
  },
  "teleport_audit": {
   "teleports": 14,
-  "claimed": 1,
-  "pits": 13,
+  "pits": 14,
   "broken": []
  },
  "respawn_volumes": [
+  {
+   "min": [
+    -2137.0,
+    3250.0,
+    -1312.0
+   ],
+   "max": [
+    -1878.0,
+    3449.0,
+    -1120.0
+   ],
+   "inflated": true,
+   "hung": true,
+   "cleared": false,
+   "trimmed": false,
+   "stood": false,
+   "track": 0,
+   "original_min": [
+    -2137.0,
+    3250.0,
+    -1172.0
+   ],
+   "original_max": [
+    -1878.0,
+    3449.0,
+    -1120.0
+   ]
+  },
   {
    "min": [
     -2612.0,

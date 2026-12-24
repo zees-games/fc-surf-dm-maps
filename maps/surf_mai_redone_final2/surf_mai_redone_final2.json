@@ -2493,7 +2493,13 @@
     -105.0,
     -535.0
    ],
-   "inflated": true
+   "inflated": true,
+   "destination": [
+    5672.0,
+    68.0,
+    -13.0
+   ],
+   "destination_yaw": 90.0
   },
   {
    "kind": "RESPAWN",

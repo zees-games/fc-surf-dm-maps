@@ -14,5 +14,14 @@
   "tdm",
   "gungame"
  ],
- "kind_why": "A combat surf map: built to fight on rather than to time. 'arena' marks it for game-fatal-contact's deathmatch."
+ "kind_why": "A combat surf map: built to fight on rather than to time. 'arena' marks it for game-fatal-contact's deathmatch.",
+ "sealed_teleports": {
+  "targets": [
+   "jail1",
+   "jail2",
+   "jail3",
+   "jail4"
+  ],
+  "why": "the whole floor under the ramps aims at four jail cells whose only way out is a push and a door the map's scripts work; sent to a spawn instead, since without the volume a faller stands on the bottom of the skybox"
+ }
 }

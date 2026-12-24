@@ -82,7 +82,7 @@ class Teleports(unittest.TestCase):
             src = ct.source_of(mid, STORE, None)
             bsp = ct.Bsp(str(src))
             bsp.load()
-            fails = [p for p in ct.check_map(bsp, m) if p[0] in ct.FAILS]
+            fails = [p for p in ct.check_map(bsp, m, ct.bi.load_overrides(str(ROOT / "zones"), mid)) if p[0] in ct.FAILS]
             self.assertEqual(fails, [], mid)
 
 

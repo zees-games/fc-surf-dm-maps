@@ -1541,7 +1541,13 @@
     12035.3,
     783.0
    ],
-   "inflated": true
+   "inflated": true,
+   "destination": [
+    7337.0,
+    12720.0,
+    -581.5
+   ],
+   "destination_yaw": -90.0
   },
   {
    "kind": "RESPAWN",
@@ -1556,7 +1562,13 @@
     11993.991164244377,
     783.0
    ],
-   "inflated": true
+   "inflated": true,
+   "destination": [
+    7337.0,
+    12720.0,
+    -581.5
+   ],
+   "destination_yaw": -90.0
   },
   {
    "kind": "RESPAWN",
@@ -2306,7 +2318,13 @@
     12036.3,
     783.0
    ],
-   "inflated": true
+   "inflated": true,
+   "destination": [
+    7337.0,
+    12720.0,
+    581.5
+   ],
+   "destination_yaw": -90.0
   },
   {
    "kind": "RESPAWN",
@@ -2321,7 +2339,13 @@
     11994.991164244377,
     783.0
    ],
-   "inflated": true
+   "inflated": true,
+   "destination": [
+    7337.0,
+    12720.0,
+    581.5
+   ],
+   "destination_yaw": -90.0
   },
   {
    "kind": "RESPAWN",
@@ -61801,10 +61825,10 @@
  },
  "teleport_audit": {
   "teleports": 36,
-  "pits": 30,
-  "drawn_overlap": 4,
+  "pits": 34,
+  "drawn_overlap": 5,
   "filter_stack": 1,
-  "claimed": 6,
+  "claimed": 2,
   "broken": []
  },
  "respawn_volumes": [
