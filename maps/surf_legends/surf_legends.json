@@ -46,7 +46,8 @@
     0.7529411764705882,
     0.7529411764705882
    ],
-   "enabled": true
+   "enabled": true,
+   "max_density": 0.6
   },
   "sky_name": "sky_day01_09",
   "sky_camera": {

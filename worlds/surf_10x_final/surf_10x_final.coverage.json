@@ -7,22 +7,18 @@
   "looked_up": 70,
   "drawn": 69,
   "by_tier": {
-   "addon": 32,
-   "default": 28,
+   "addon": 33,
+   "default": 27,
    "map": 10
   },
   "free_by_tier": {
-   "addon": 56,
-   "default": 12
+   "addon": 53,
+   "default": 15
   },
   "nearest_photo": [
    "building_template/building_template024a",
-   "dev/valuesand80",
-   "effects/tp_eyefx/tpeye",
-   "effects/tp_eyefx/tpeye3",
    "halflife/c3a2a_telred1d",
    "metal/awning001a",
-   "metal/citadel_metalwall101b",
    "models/props/cs_assault/light_shop2_off",
    "models/props/cs_assault/pylon",
    "models/props_animated_breakable/smokestack/brick_chimney01",

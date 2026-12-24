@@ -13,7 +13,7 @@
    "url": "https://ambientcg.com/view?id=MetalPlates005",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 1548
+   "uses": 1532
   },
   {
    "kind": "texture",
@@ -23,7 +23,7 @@
    "url": "https://ambientcg.com/view?id=Metal049A",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 240
+   "uses": 232
   },
   {
    "kind": "texture",
@@ -33,7 +33,7 @@
    "url": "https://ambientcg.com/view?id=MetalPlates008",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 862
+   "uses": 872
   },
   {
    "kind": "texture",
@@ -43,7 +43,7 @@
    "url": "https://ambientcg.com/view?id=Metal027",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 81
+   "uses": 86
   },
   {
    "kind": "texture",
@@ -53,7 +53,7 @@
    "url": "https://ambientcg.com/view?id=Metal046B",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 70
+   "uses": 65
   },
   {
    "kind": "texture",
@@ -73,7 +73,7 @@
    "url": "https://ambientcg.com/view?id=Concrete013",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 2522
+   "uses": 2520
   },
   {
    "kind": "texture",
@@ -83,17 +83,7 @@
    "url": "https://ambientcg.com/view?id=PaintedPlaster017",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 14
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_gs_caution_yellow",
-   "author": "TMC (generated for gs-map-convert)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
-   "source": "GameSpice",
-   "attribution": false,
-   "uses": 22
+   "uses": 18
   },
   {
    "kind": "texture",
@@ -103,7 +93,17 @@
    "url": "https://ambientcg.com/view?id=MetalPlates012",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 3
+   "uses": 4
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_gs_caution_yellow",
+   "author": "TMC (generated for gs-map-convert)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
+   "source": "GameSpice",
+   "attribution": false,
+   "uses": 23
   },
   {
    "kind": "texture",
