@@ -23,7 +23,7 @@
    "url": "https://polyhaven.com/a/black_painted_planks",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 109
+   "uses": 103
   },
   {
    "kind": "texture",
@@ -33,7 +33,7 @@
    "url": "https://ambientcg.com/view?id=Ground045",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 88
+   "uses": 86
   },
   {
    "kind": "texture",
@@ -43,17 +43,17 @@
    "url": "https://ambientcg.com/view?id=Plaster002",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 90
+   "uses": 85
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedPlaster006",
+   "name": "pbr_Plaster007",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster006",
+   "url": "https://ambientcg.com/view?id=Plaster007",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 58
+   "uses": 44
   },
   {
    "kind": "texture",
@@ -87,10 +87,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal033",
+   "name": "pbr_PaintedPlaster006",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal033",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster006",
    "source": "ambientCG",
    "attribution": false,
    "uses": 4

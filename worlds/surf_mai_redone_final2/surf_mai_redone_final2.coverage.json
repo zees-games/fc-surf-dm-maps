@@ -12,13 +12,11 @@
    "map": 4
   },
   "free_by_tier": {
-   "addon": 20,
-   "default": 5
+   "addon": 18,
+   "default": 7
   },
   "nearest_photo": [
    "customs/mai_redone_credits",
-   "effects/bluelaser1",
-   "effects/tp_eyefx/tpeye",
    "sprites/strider_bluebeam"
   ]
  },

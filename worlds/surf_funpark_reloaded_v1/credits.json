@@ -7,13 +7,23 @@
  "works": [
   {
    "kind": "texture",
+   "name": "pbr_Asphalt027A",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Asphalt027A",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 25
+  },
+  {
+   "kind": "texture",
    "name": "pbr_dirty_concrete",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/dirty_concrete",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 118
+   "uses": 117
   },
   {
    "kind": "texture",
@@ -24,16 +34,6 @@
    "source": "GameSpice",
    "attribution": false,
    "uses": 12
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Asphalt027A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Asphalt027A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 15
   },
   {
    "kind": "texture",
@@ -137,10 +137,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Grate001",
+   "name": "pbr_MetalWalkway003",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Grate001",
+   "url": "https://ambientcg.com/view?id=MetalWalkway003",
    "source": "ambientCG",
    "attribution": false,
    "uses": 2

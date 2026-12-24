@@ -12,11 +12,10 @@
    "map": 5
   },
   "free_by_tier": {
-   "addon": 12,
-   "default": 5
+   "addon": 11,
+   "default": 6
   },
   "nearest_photo": [
-   "effects/tp_eyefx/tpeye3",
    "sprites/combineball_glow_black_1"
   ]
  },

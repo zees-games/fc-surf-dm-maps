@@ -12,13 +12,11 @@
    "map": 16
   },
   "free_by_tier": {
-   "addon": 48,
-   "default": 6
+   "addon": 46,
+   "default": 8
   },
   "nearest_photo": [
-   "effects/combinemuzzle2_dark",
-   "metal/metaldoor003a",
-   "sprites/640hud7"
+   "metal/metaldoor003a"
   ]
  },
  "models": {

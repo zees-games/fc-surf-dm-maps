@@ -13,7 +13,7 @@
    "url": "https://polyhaven.com/a/stone_tiles",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 495
+   "uses": 494
   },
   {
    "kind": "texture",
@@ -33,7 +33,7 @@
    "url": "https://polyhaven.com/a/stone_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 436
+   "uses": 435
   },
   {
    "kind": "texture",
@@ -177,6 +177,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxbaretreetall",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_pirate-kit_palm-straight",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -223,26 +233,6 @@
    "url": "https://polyhaven.com/a/rubber_duck_toy",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_pine_tree_d45218",
-   "author": "evolveduk",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d45218a3fab349e5b1de040f29e7b6f9",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_pine_tree_ps1_low_poly_d71cee",
-   "author": "Wersaus33",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d71ceeb303644e649d09fe8038aa5e47",
-   "source": "Sketchfab",
-   "attribution": true,
    "uses": 1
   },
   {

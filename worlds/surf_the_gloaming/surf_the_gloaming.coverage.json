@@ -12,8 +12,8 @@
    "map": 6
   },
   "free_by_tier": {
-   "addon": 16,
-   "default": 2
+   "addon": 14,
+   "default": 4
   },
   "nearest_photo": [
    "custom/areyouanelephant"

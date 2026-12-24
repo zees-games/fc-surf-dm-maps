@@ -43,7 +43,7 @@
    "url": "https://ambientcg.com/view?id=Metal010",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 6
+   "uses": 12
   },
   {
    "kind": "texture",
@@ -127,11 +127,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_volcanic_herringbone_01",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_Concrete032",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/volcanic_herringbone_01",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Concrete032",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 2
   },

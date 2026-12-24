@@ -7,6 +7,16 @@
  "works": [
   {
    "kind": "texture",
+   "name": "pbr_sand_01",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/sand_01",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 80
+  },
+  {
+   "kind": "texture",
    "name": "pbr_concrete_wall_009",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
@@ -23,7 +33,7 @@
    "url": "https://ambientcg.com/view?id=Metal062A",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 264
+   "uses": 263
   },
   {
    "kind": "texture",
@@ -44,16 +54,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 14
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_RoofingTiles003",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=RoofingTiles003",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 7
   },
   {
    "kind": "texture",
@@ -94,16 +94,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 15
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Fabric017",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Fabric017",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "texture",
@@ -192,16 +182,6 @@
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=Tiles003",
    "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_sand_01",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/sand_01",
-   "source": "polyhaven",
    "attribution": false,
    "uses": 1
   },

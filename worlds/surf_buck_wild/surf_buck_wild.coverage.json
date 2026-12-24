@@ -4,10 +4,10 @@
  "map": "surf_buck_wild",
  "sha256": "1a4a9150afd3da7b34a3704eea7919fe79c81787f346f57f2bd541f901013213",
  "textures": {
-  "looked_up": 69,
+  "looked_up": 70,
   "drawn": 56,
   "by_tier": {
-   "addon": 27,
+   "addon": 28,
    "default": 40,
    "map": 2
   },
@@ -24,9 +24,9 @@
    "bucknasty/droughtvmf",
    "bucknasty/insanityvmf",
    "bucknasty/nocturnalvmf",
+   "bucknasty/spacedoutvmf",
    "bucknasty/thriller2vmf",
-   "bucknasty/thrillervmf",
-   "effects/tp_eyefx/tpeye"
+   "bucknasty/thrillervmf"
   ]
  },
  "models": {

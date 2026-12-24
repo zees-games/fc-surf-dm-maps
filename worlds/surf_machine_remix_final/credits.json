@@ -13,7 +13,7 @@
    "url": "https://ambientcg.com/view?id=Concrete023",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 307
+   "uses": 305
   },
   {
    "kind": "texture",
@@ -23,7 +23,7 @@
    "url": "https://ambientcg.com/view?id=Asphalt027A",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 3
+   "uses": 7
   },
   {
    "kind": "texture",
@@ -33,7 +33,7 @@
    "url": "https://ambientcg.com/view?id=Tiles038",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 203
+   "uses": 201
   },
   {
    "kind": "texture",
@@ -83,7 +83,7 @@
    "url": "https://ambientcg.com/view?id=Metal028",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 153
+   "uses": 144
   },
   {
    "kind": "texture",

@@ -12,13 +12,13 @@
    "map": 11
   },
   "free_by_tier": {
-   "addon": 58,
-   "default": 17
+   "addon": 57,
+   "default": 17,
+   "nearest": 1
   },
   "nearest_photo": [
    "360g/spraylogo",
    "commune3tp/triangle_final_256x256_v1",
-   "concrete/prodflrb",
    "cs_assault/assault_police_tape01",
    "cs_italy/pwtrim2",
    "custom/creditsvelocity",

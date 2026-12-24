@@ -12,11 +12,10 @@
    "map": 4
   },
   "free_by_tier": {
-   "addon": 14,
-   "default": 7
+   "addon": 13,
+   "default": 8
   },
   "nearest_photo": [
-   "effects/bluelaser1",
    "halflife/c3a2a_telred1d"
   ]
  },

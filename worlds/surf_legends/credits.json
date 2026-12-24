@@ -13,7 +13,7 @@
    "url": "https://polyhaven.com/a/rough_block_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 3282
+   "uses": 3299
   },
   {
    "kind": "texture",
@@ -33,7 +33,7 @@
    "url": "https://polyhaven.com/a/white_sandstone_blocks_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 1153
+   "uses": 1156
   },
   {
    "kind": "texture",
@@ -43,7 +43,7 @@
    "url": "https://polyhaven.com/a/brown_mud",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 70
+   "uses": 75
   },
   {
    "kind": "model",
