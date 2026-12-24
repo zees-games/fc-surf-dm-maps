@@ -317,6 +317,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/own_box_69x142x16_a8a090",
+   "author": "Gamespice (generated for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Gamespice generated model",
+   "attribution": false,
+   "uses": 10
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_large_castle_door",
    "author": "Tina",
    "licence": "CC0-1.0",

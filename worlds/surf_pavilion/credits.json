@@ -7,13 +7,13 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Metal028",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_corrugated_iron_02",
+   "author": "Jenelle van Heerden, Sergej Majboroda",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal028",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/corrugated_iron_02",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 347
+   "uses": 244
   },
   {
    "kind": "texture",
@@ -227,6 +227,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Metal028",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal028",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 109
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Planks037B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -304,16 +314,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_corrugated_iron_02",
-   "author": "Jenelle van Heerden, Sergej Majboroda",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/corrugated_iron_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 6
   },
   {
    "kind": "texture",
@@ -577,13 +577,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_set_110x183x26_6a7270_wallconsole1d5ddba",
+   "name": "lib/own_box_12x46x42_909088",
    "author": "Gamespice (generated for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Gamespice generated model",
    "attribution": false,
-   "uses": 4
+   "uses": 6
   },
   {
    "kind": "model",
