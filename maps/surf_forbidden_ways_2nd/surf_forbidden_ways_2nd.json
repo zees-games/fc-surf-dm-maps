@@ -32,7 +32,28 @@
    "enabled": true
   },
   "sky_name": "sky_day01_01",
-  "baked_light_count": 0
+  "baked_light_count": 0,
+  "sun": {
+   "colour": [
+    1.0,
+    0.96,
+    0.9
+   ],
+   "brightness": 64.0,
+   "pitch_src": -55.0,
+   "yaw_src": -35.0,
+   "ambient_colour": [
+    0.5,
+    0.52,
+    0.56
+   ],
+   "default": true
+  },
+  "sky_top": [
+   0.36,
+   0.55,
+   0.82
+  ]
  },
  "surfaces": [
   {

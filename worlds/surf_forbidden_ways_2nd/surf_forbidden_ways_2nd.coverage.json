@@ -11,8 +11,8 @@
    "default": 4
   },
   "free_by_tier": {
-   "addon": 4,
-   "default": 3
+   "addon": 3,
+   "default": 4
   },
   "nearest_photo": []
  },
