@@ -2,3 +2,5 @@ metal/citadel_metalwall078a	pbr_MetalPlates005	0.45,0.57,0.65
 metal/citadel_tilewall005a	pbr_MetalPlates003
 # The camera monitor screen drew as dirt: a dark, nearly blank panel.
 dev/dev_tvmonitor1a	pbr_Metal031	0.12,0.14,0.16
+# Ribbed dark rubber: the shared pick (Metal036) drew brown.
+vehicle/rubbertrainfloor001a	pbr_corrugated_iron_02	0.56,0.57,0.61
