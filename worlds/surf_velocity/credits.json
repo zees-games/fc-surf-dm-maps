@@ -67,13 +67,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_hangar_concrete_floor",
-   "author": "Dimitrios Savva",
+   "name": "pbr_Metal020",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/hangar_concrete_floor",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Metal020",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 1053
+   "uses": 960
   },
   {
    "kind": "texture",
@@ -137,10 +137,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_wood_peeling_paint_weathered",
-   "author": "Rob Tuytel, Dimitrios Savva",
+   "name": "pbr_pebble_embedded_concrete_02",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wood_peeling_paint_weathered",
+   "url": "https://polyhaven.com/a/pebble_embedded_concrete_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 14
@@ -174,6 +174,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 18
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_hangar_concrete_floor",
+   "author": "Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/hangar_concrete_floor",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 93
   },
   {
    "kind": "texture",

@@ -7,11 +7,11 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Metal028",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_shard_strips",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal028",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/citadel_textures.py",
+   "source": "GameSpice",
    "attribution": false,
    "uses": 793
   },
@@ -47,10 +47,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_climbing_wall_base",
-   "author": "Dimitrios Savva",
+   "name": "pbr_concrete_layers_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/climbing_wall_base",
+   "url": "https://polyhaven.com/a/concrete_layers_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 5

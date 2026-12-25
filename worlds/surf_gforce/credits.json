@@ -7,13 +7,13 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_MetalPlates005",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_shard_plates_dark",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalPlates005",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/citadel_textures.py",
+   "source": "GameSpice",
    "attribution": false,
-   "uses": 1532
+   "uses": 2398
   },
   {
    "kind": "texture",
@@ -24,16 +24,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 232
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_MetalPlates008",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalPlates008",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 872
   },
   {
    "kind": "texture",
@@ -87,6 +77,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_MetalPlates005",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=MetalPlates005",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 6
+  },
+  {
+   "kind": "texture",
    "name": "pbr_MetalPlates012",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -104,36 +104,6 @@
    "source": "GameSpice",
    "attribution": false,
    "uses": 23
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PaintedWood003",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedWood003",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Fabric074",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Fabric074",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Fabric024",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Fabric024",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "sound",

@@ -7,10 +7,10 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Rock060",
+   "name": "pbr_Rock026",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock060",
+   "url": "https://ambientcg.com/view?id=Rock026",
    "source": "ambientCG",
    "attribution": false,
    "uses": 282
@@ -107,10 +107,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_climbing_wall_base",
-   "author": "Dimitrios Savva",
+   "name": "pbr_concrete_layers_02",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/climbing_wall_base",
+   "url": "https://polyhaven.com/a/concrete_layers_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 18

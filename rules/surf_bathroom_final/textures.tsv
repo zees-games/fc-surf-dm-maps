@@ -1,6 +1,5 @@
 # material<TAB>set: the original is the reference (ashlar column, green grass, plaster and white block facades).
 de_chateau/chatcolumn01	pbr_white_sandstone_blocks_02
-cs_havana/ground01grass	pbr_Grass004
 building_template/building_template015a	pbr_PaintedPlaster017	0.94,0.87,0.64
 building_template/building_template015i	pbr_PaintedPlaster017	0.84,0.80,0.64
 building_template/building_template014k	pbr_PaintedPlaster017	0.83,0.79,0.67

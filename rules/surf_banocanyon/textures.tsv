@@ -1,6 +1,6 @@
 # Brick wall with broken plaster, not smooth plaster.
 de_dust/residbwall01a	pbr_rough_plaster_brick_02	
 # Cracked rock for the canyon; a slate floor tile drew cobbles on the walls.
-de_dust/rockwall01	pbr_Rock060	0.96,0.72,0.45
+de_dust/rockwall01	pbr_Rock026	0.58,0.44,0.31
 # Upright weathered boards; the shared table draws horizontal siding.
 de_cbble/pi_wood3	pbr_weathered_planks	0.84,0.8,0.7

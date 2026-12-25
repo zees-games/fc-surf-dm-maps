@@ -7,9 +7,9 @@
   "looked_up": 41,
   "drawn": 40,
   "by_tier": {
-   "addon": 13,
+   "addon": 14,
    "default": 11,
-   "map": 17
+   "map": 16
   },
   "free_by_tier": {
    "addon": 37,
@@ -122,7 +122,7 @@
  "gameplay": {
   "findings": {
    "class_unsupported": 6,
-   "input_unimplemented": 2,
+   "input_unimplemented": 1,
    "player_input": 1
   },
   "severity": {
@@ -170,7 +170,6 @@
   ],
   "links_unresolved": [],
   "inputs_unimplemented": [
-   "point_spotlight.LightOff",
    "prop_ragdoll.ignite"
   ],
   "surfaces_opaque": [],
@@ -181,7 +180,6 @@
    "class_unsupported:prop_ragdoll (approximated)",
    "class_unsupported:weapon_awp (approximated)",
    "class_unsupported:weapon_deagle (approximated)",
-   "input_unimplemented:point_spotlight.LightOff",
    "input_unimplemented:prop_ragdoll.ignite",
    "player_input:addoutput health x1"
   ]
@@ -194,9 +192,9 @@
   "classes_unmapped": 0,
   "keys_unmapped": 24,
   "links_unresolved": 0,
-  "inputs_unimplemented": 2,
+  "inputs_unimplemented": 1,
   "surfaces_opaque": 0,
-  "gameplay_lost": 9
+  "gameplay_lost": 8
  },
  "prop_fit": {
   "fits": 13,

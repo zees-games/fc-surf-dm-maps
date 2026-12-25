@@ -5,18 +5,19 @@
  "sha256": "5e2b3f493ae1e4830773ab08ab89d0ab58baed8985b81cbed3dfb1889248c52b",
  "textures": {
   "looked_up": 28,
-  "drawn": 25,
+  "drawn": 26,
   "by_tier": {
    "addon": 12,
    "default": 8,
    "map": 8
   },
   "free_by_tier": {
-   "addon": 17,
+   "addon": 18,
    "default": 7
   },
   "nearest_photo": [
-   "custom/skystone"
+   "custom/skystone",
+   "de_chateau/rockf_blend"
   ]
  },
  "models": {

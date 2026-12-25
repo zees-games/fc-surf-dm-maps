@@ -7,10 +7,10 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Grass004",
+   "name": "pbr_Ground047",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Grass004",
+   "url": "https://ambientcg.com/view?id=Ground047",
    "source": "ambientCG",
    "attribution": false,
    "uses": 80

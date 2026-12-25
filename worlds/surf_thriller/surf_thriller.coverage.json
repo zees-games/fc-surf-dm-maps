@@ -7,17 +7,15 @@
   "looked_up": 30,
   "drawn": 19,
   "by_tier": {
-   "addon": 12,
-   "default": 14,
+   "addon": 13,
+   "default": 13,
    "map": 4
   },
   "free_by_tier": {
    "addon": 14,
    "default": 3
   },
-  "nearest_photo": [
-   "models/combine_citadel/combine_citadel001"
-  ]
+  "nearest_photo": []
  },
  "models": {
   "looked_up": 3,

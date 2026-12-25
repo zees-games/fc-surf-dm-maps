@@ -13,17 +13,17 @@
    "url": "https://polyhaven.com/a/black_painted_planks",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 593
+   "uses": 594
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal029",
+   "name": "pbr_Metal020",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal029",
+   "url": "https://ambientcg.com/view?id=Metal020",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 1634
+   "uses": 1714
   },
   {
    "kind": "texture",
@@ -33,7 +33,7 @@
    "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
    "source": "GameSpice",
    "attribution": false,
-   "uses": 888
+   "uses": 908
   },
   {
    "kind": "texture",
@@ -43,7 +43,7 @@
    "url": "https://ambientcg.com/view?id=Concrete030",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 329
+   "uses": 331
   },
   {
    "kind": "texture",
@@ -63,7 +63,7 @@
    "url": "https://ambientcg.com/view?id=Concrete042C",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 30
+   "uses": 31
   },
   {
    "kind": "texture",

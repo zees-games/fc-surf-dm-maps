@@ -5,14 +5,14 @@
  "sha256": "6f096b6b819fd997027c6bd70c1e96c76a14a7f6f015ad0f1623a940023f99ea",
  "textures": {
   "looked_up": 86,
-  "drawn": 86,
+  "drawn": 87,
   "by_tier": {
    "addon": 56,
    "default": 20,
    "map": 10
   },
   "free_by_tier": {
-   "addon": 66,
+   "addon": 67,
    "default": 16
   },
   "nearest_photo": [
@@ -20,6 +20,7 @@
    "concrete/concretewall075e",
    "concrete/concretewall076h",
    "concrete/concretewall076j",
+   "de_chateau/rockf_blend",
    "halflife/generic015p",
    "metal/metalpipe006a",
    "metal/metalwall033a",

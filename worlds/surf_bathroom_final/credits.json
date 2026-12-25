@@ -77,10 +77,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Grass004",
+   "name": "pbr_Ground047",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Grass004",
+   "url": "https://ambientcg.com/view?id=Ground047",
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
@@ -452,26 +452,6 @@
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/marble_tiles",
    "source": "polyhaven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Fabric074",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Fabric074",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PaintedWood003",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedWood003",
-   "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },
