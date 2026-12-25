@@ -35,6 +35,7 @@ jobs:
             - run: python3 -P tools/check_dev_rules.py
               env:
                   GS_MAP_CONVERT_PATH: gs-map-convert-src
+            - run: python3 -P tools/test_map_rules.py
 
     # Every spawn and teleport destination lands in playable space: not in a solid, not out
     # of bounds, over a floor, not in a pit; failures the importer has not fixed yet are held

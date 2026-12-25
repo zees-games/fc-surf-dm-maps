@@ -7,16 +7,15 @@
   "looked_up": 109,
   "drawn": 99,
   "by_tier": {
-   "addon": 70,
+   "addon": 69,
    "default": 29,
-   "map": 10
+   "map": 11
   },
   "free_by_tier": {
    "addon": 90,
    "default": 8
   },
   "nearest_photo": [
-   "concrete/concretewall013d",
    "concrete/concretewall028a",
    "de_chateau/stairmarble01",
    "de_prodigy/ceiling01",

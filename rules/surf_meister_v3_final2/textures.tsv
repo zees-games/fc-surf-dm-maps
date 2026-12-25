@@ -8,5 +8,7 @@ concrete/concreteceiling001a	pbr_dirty_concrete
 concrete/concretefloor008a	pbr_brushed_concrete	
 concrete/concretewall013a	pbr_PaintedPlaster006	
 stone/stonewall014a	pbr_PavingStones032	
-# The original ceiling is black iron (reflectivity 0.012) baked at 0.025: true to it, the roof of every hall reads as a black hole. A lighter iron keeps its ribs visible.
-de_train/train_metalceiling_02	pbr_corrugated_iron_02	#6a655e
+# The shared slab pick has pale ribs and dark joints that read as bands across the hall's upper walls; the original is plain stained concrete.
+concrete/concretewall010b	pbr_Concrete034	#d4d0c6
+# The original ceiling is black iron (reflectivity 0.012) under almost no baked light (0.02), so a true copy reads as a black hole. The lighter iron goes untinted: any tint puts it back near black.
+de_train/train_metalceiling_02	pbr_corrugated_iron_02	
