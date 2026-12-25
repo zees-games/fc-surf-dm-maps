@@ -7,13 +7,13 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Metal028",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_worn_shutter",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal028",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/worn_shutter",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 698
+   "uses": 654
   },
   {
    "kind": "texture",
@@ -107,16 +107,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_worn_shutter",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/worn_shutter",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 38
-  },
-  {
-   "kind": "texture",
    "name": "pbr_corrugated_iron_02",
    "author": "Jenelle van Heerden, Sergej Majboroda",
    "licence": "CC0-1.0",
@@ -207,16 +197,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal046B",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal046B",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 135
-  },
-  {
-   "kind": "texture",
    "name": "pbr_WoodFloor022",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -277,6 +257,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Metal028",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal028",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 82
+  },
+  {
+   "kind": "texture",
    "name": "pbr_PaintedPlaster015",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -324,16 +314,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 23
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Grass005",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Grass005",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 73
   },
   {
    "kind": "texture",
@@ -487,6 +467,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Grass005",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Grass005",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 48
+  },
+  {
+   "kind": "texture",
    "name": "pbr_white_maple_veneer",
    "author": "Jenelle van Heerden",
    "licence": "CC0-1.0",
@@ -504,16 +494,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Tiles011",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles011",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "texture",
@@ -577,6 +557,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Metal046B",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal046B",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 6
+  },
+  {
+   "kind": "texture",
    "name": "pbr_rusty_painted_metal",
    "author": "Amal Kumar",
    "licence": "CC0-1.0",
@@ -637,13 +627,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal049A",
+   "name": "pbr_Ground094A",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal049A",
+   "url": "https://ambientcg.com/view?id=Ground094A",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 6
+   "uses": 3
   },
   {
    "kind": "texture",

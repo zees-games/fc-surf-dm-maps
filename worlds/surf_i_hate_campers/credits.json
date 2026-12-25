@@ -37,10 +37,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete042B",
+   "name": "pbr_Concrete044D",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete042B",
+   "url": "https://ambientcg.com/view?id=Concrete044D",
    "source": "ambientCG",
    "attribution": false,
    "uses": 111
@@ -57,13 +57,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_SheetMetal001",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_worn_shutter",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=SheetMetal001",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/worn_shutter",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 34
+   "uses": 48
   },
   {
    "kind": "texture",
@@ -77,23 +77,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalWalkway014",
+   "name": "pbr_Metal047B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway014",
+   "url": "https://ambientcg.com/view?id=Metal047B",
    "source": "ambientCG",
    "attribution": false,
    "uses": 11
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal028",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal028",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 16
   },
   {
    "kind": "texture",
@@ -107,21 +97,21 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_bicolour_gravel",
-   "author": "Dimitrios Savva",
+   "name": "pbr_Ground001",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/bicolour_gravel",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Ground001",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },
   {
    "kind": "texture",
-   "name": "pbr_corrugated_iron",
-   "author": "Jenelle van Heerden, Dimitrios Savva",
+   "name": "pbr_Metal041A",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/corrugated_iron",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Metal041A",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 9
   },
@@ -137,23 +127,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_worn_shutter",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/worn_shutter",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
    "name": "pbr_DiamondPlate007C",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=DiamondPlate007C",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 1
+   "uses": 4
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_SheetMetal001",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=SheetMetal001",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 12
   },
   {
    "kind": "texture",
@@ -163,7 +153,7 @@
    "url": "https://ambientcg.com/view?id=DiamondPlate008D",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 1
+   "uses": 2
   },
   {
    "kind": "sound",

@@ -13,7 +13,7 @@
    "url": "https://ambientcg.com/view?id=Concrete023",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 389
+   "uses": 388
   },
   {
    "kind": "texture",
@@ -23,17 +23,17 @@
    "url": "https://ambientcg.com/view?id=MetalPlates015B",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 71
+   "uses": 61
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal028",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_worn_shutter",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal028",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/worn_shutter",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 551
+   "uses": 470
   },
   {
    "kind": "texture",
@@ -67,6 +67,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_MetalPlates012",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=MetalPlates012",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 30
+  },
+  {
+   "kind": "texture",
    "name": "pbr_rough_block_wall",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
@@ -83,7 +93,17 @@
    "url": "https://ambientcg.com/view?id=Concrete036",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 64
+   "uses": 72
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Metal028",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal028",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 7
   },
   {
    "kind": "texture",
@@ -93,7 +113,7 @@
    "url": "https://polyhaven.com/a/gravel_embedded_concrete",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 14
+   "uses": 18
   },
   {
    "kind": "texture",
@@ -117,23 +137,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_climbing_wall_base",
-   "author": "Dimitrios Savva",
+   "name": "pbr_concrete_pavement_02",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/climbing_wall_base",
+   "url": "https://polyhaven.com/a/concrete_pavement_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 6
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_MetalPlates012",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalPlates012",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 38
   },
   {
    "kind": "texture",
@@ -147,23 +157,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_rusted_shutter",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rusted_shutter",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 4
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_MetalWalkway013",
+   "name": "pbr_Metal036",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway013",
+   "url": "https://ambientcg.com/view?id=Metal036",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 10
+   "uses": 4
   },
   {
    "kind": "texture",

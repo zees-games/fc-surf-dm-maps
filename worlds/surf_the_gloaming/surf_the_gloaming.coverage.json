@@ -110,7 +110,7 @@
  "gameplay": {
   "findings": {
    "class_unsupported": 9,
-   "input_unimplemented": 4,
+   "input_unimplemented": 2,
    "parent_dangling": 6,
    "player_input": 1,
    "target_dangling": 1,
@@ -172,8 +172,6 @@
   ],
   "inputs_unimplemented": [
    "env_muzzleflash.Fire",
-   "point_spotlight.LightOff",
-   "point_spotlight.LightOn",
    "point_teleport.Teleport"
   ],
   "surfaces_opaque": [],
@@ -188,8 +186,6 @@
    "class_unsupported:weapon_m4a1 (approximated)",
    "class_unsupported:weapon_ump45 (approximated)",
    "input_unimplemented:env_muzzleflash.Fire",
-   "input_unimplemented:point_spotlight.LightOff",
-   "input_unimplemented:point_spotlight.LightOn",
    "input_unimplemented:point_teleport.Teleport",
    "player_input:setdamagefilter x14",
    "volume_parented:trigger_hurt#299 -> autoheal_shotgun"
@@ -203,9 +199,9 @@
   "classes_unmapped": 0,
   "keys_unmapped": 27,
   "links_unresolved": 1,
-  "inputs_unimplemented": 4,
+  "inputs_unimplemented": 2,
   "surfaces_opaque": 0,
-  "gameplay_lost": 15
+  "gameplay_lost": 13
  },
  "prop_fit": {
   "rescaled": 37,

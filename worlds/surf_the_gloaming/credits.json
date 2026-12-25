@@ -43,17 +43,7 @@
    "url": "https://polyhaven.com/a/worn_shutter",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 39
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal028",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal028",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1267
+   "uses": 1306
   },
   {
    "kind": "texture",

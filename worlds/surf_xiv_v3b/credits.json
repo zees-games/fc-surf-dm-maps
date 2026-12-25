@@ -13,7 +13,7 @@
    "url": "https://polyhaven.com/a/white_plaster_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 665
+   "uses": 666
   },
   {
    "kind": "texture",
@@ -63,7 +63,7 @@
    "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
    "source": "GameSpice",
    "attribution": false,
-   "uses": 45
+   "uses": 49
   },
   {
    "kind": "texture",
@@ -113,17 +113,17 @@
    "url": "https://ambientcg.com/view?id=WoodSiding003",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 27
+   "uses": 50
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal028",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_worn_shutter",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal028",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/worn_shutter",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 134
+   "uses": 104
   },
   {
    "kind": "texture",
@@ -153,7 +153,7 @@
    "url": "https://polyhaven.com/a/corrugated_iron",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 289
+   "uses": 288
   },
   {
    "kind": "texture",
@@ -233,7 +233,7 @@
    "url": "https://polyhaven.com/a/clay_roof_tiles_03",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 3
+   "uses": 11
   },
   {
    "kind": "texture",
@@ -273,7 +273,7 @@
    "url": "https://ambientcg.com/view?id=Fabric048",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 44
+   "uses": 67
   },
   {
    "kind": "texture",
@@ -357,13 +357,23 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Metal028",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal028",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 30
+  },
+  {
+   "kind": "texture",
    "name": "pbr_MetalWalkway001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=MetalWalkway001",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 149
+   "uses": 153
   },
   {
    "kind": "texture",
@@ -423,7 +433,7 @@
    "url": "https://ambientcg.com/view?id=RoofingTiles003",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 9
+   "uses": 1
   },
   {
    "kind": "texture",
@@ -467,10 +477,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedBricks005",
+   "name": "pbr_Tiles015",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedBricks005",
+   "url": "https://ambientcg.com/view?id=Tiles015",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
@@ -533,7 +543,7 @@
    "url": "https://ambientcg.com/view?id=Concrete034",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 414
+   "uses": 421
   },
   {
    "kind": "texture",
@@ -723,7 +733,7 @@
    "url": "https://ambientcg.com/view?id=Asphalt003",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 260
+   "uses": 259
   },
   {
    "kind": "texture",

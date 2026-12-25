@@ -17,13 +17,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal028",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_worn_shutter",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal028",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/worn_shutter",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 480
+   "uses": 423
   },
   {
    "kind": "texture",
@@ -114,6 +114,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 11
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Metal028",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Metal028",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 59
   },
   {
    "kind": "texture",
@@ -327,16 +337,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_worn_shutter",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/worn_shutter",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "texture",
    "name": "pbr_PavingStones070",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -397,10 +397,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal027",
+   "name": "pbr_MetalPlates001",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal027",
+   "url": "https://ambientcg.com/view?id=MetalPlates001",
    "source": "ambientCG",
    "attribution": false,
    "uses": 3

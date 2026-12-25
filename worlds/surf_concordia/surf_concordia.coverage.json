@@ -12,13 +12,12 @@
    "map": 4
   },
   "free_by_tier": {
-   "addon": 33,
-   "default": 4
+   "addon": 32,
+   "default": 5
   },
   "nearest_photo": [
    "buildings/trim10",
    "concrete/concrete_floor_06",
-   "effects/combinemuzzle2_dark",
    "models/models/razermodels/concordiaramp_3/train_metalceiling_02",
    "models/razermodels/concordiaboost1/train_metalceiling_02",
    "models/razermodels/concordiaboost2/train_metalceiling_02",

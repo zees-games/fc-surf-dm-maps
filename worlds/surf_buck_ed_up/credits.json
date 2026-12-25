@@ -13,17 +13,27 @@
    "url": "https://ambientcg.com/view?id=Concrete022",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 365
+   "uses": 269
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal028",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_worn_shutter",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal028",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/worn_shutter",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 305
+   "uses": 169
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_gs_caution_yellow",
+   "author": "TMC (generated for gs-map-convert)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
+   "source": "GameSpice",
+   "attribution": false,
+   "uses": 16
   },
   {
    "kind": "texture",
@@ -37,16 +47,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Marble016",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Marble016",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "texture",
    "name": "pbr_WoodFloor039",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -57,13 +57,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_gs_caution_yellow",
-   "author": "TMC (generated for gs-map-convert)",
+   "name": "pbr_Marble016",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
-   "source": "GameSpice",
+   "url": "https://ambientcg.com/view?id=Marble016",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 68
+   "uses": 3
   }
  ]
 }

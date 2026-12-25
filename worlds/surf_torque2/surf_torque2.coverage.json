@@ -12,13 +12,12 @@
    "map": 19
   },
   "free_by_tier": {
-   "addon": 35,
+   "addon": 34,
    "default": 9,
    "nearest": 1
   },
   "nearest_photo": [
    "custom/torque2",
-   "metal/metalwall013a_black",
    "metal/metalwall013a_white",
    "metal/metalwall046a"
   ]
