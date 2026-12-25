@@ -157,11 +157,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_bicolour_gravel",
-   "author": "Dimitrios Savva",
+   "name": "pbr_Gravel021",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/bicolour_gravel",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Gravel021",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 9
   },
@@ -207,11 +207,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete",
-   "author": "Rob Tuytel",
+   "name": "pbr_Concrete013",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Concrete013",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },
