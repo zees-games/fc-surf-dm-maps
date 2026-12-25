@@ -1845,11 +1845,11 @@
    ],
    "inflated": true,
    "destination": [
-    2496.0,
-    -839.0,
-    1088.0
+    10547.0,
+    2696.0,
+    781.0
    ],
-   "destination_yaw": -90.0
+   "destination_yaw": 90.0
   },
   {
    "kind": "RESPAWN",
