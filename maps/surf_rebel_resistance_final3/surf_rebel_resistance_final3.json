@@ -29,16 +29,29 @@
     0.9725490196078431,
     0.8274509803921568
    ],
-   "brightness": 600.0,
+   "brightness": 33.885,
    "ambient_colour": [
-    0.6901960784313725,
-    0.8156862745098039,
-    0.8235294117647058
+    0.6705,
+    0.7924,
+    0.8
    ],
-   "ambient_brightness": 20.0
+   "ambient_brightness": 20.0,
+   "unbaked": {
+    "brightness": 600.0,
+    "ambient_colour": [
+     0.6901960784313725,
+     0.8156862745098039,
+     0.8235294117647058
+    ]
+   }
   },
   "sky_name": "sky_borealis01",
-  "baked_light_count": 0
+  "baked_light_count": 0,
+  "sky_top": [
+   0.03,
+   0.05,
+   0.12
+  ]
  },
  "surfaces": [
   {
