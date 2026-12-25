@@ -14,5 +14,11 @@
   "tdm",
   "gungame"
  ],
- "kind_why": "A combat surf map: built to fight on rather than to time. 'arena' marks it for game-fatal-contact's deathmatch."
+ "kind_why": "A combat surf map: built to fight on rather than to time. 'arena' marks it for game-fatal-contact's deathmatch.",
+ "sealed_teleports": {
+  "targets": [
+   "dest1"
+  ],
+  "why": "the catch under the whole map aims into a water tank closed on all sides by world glass and concrete, so a faller swam there for good; sent to a spawn instead"
+ }
 }
