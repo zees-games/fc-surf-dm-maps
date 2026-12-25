@@ -123,7 +123,7 @@
    "url": "https://ambientcg.com/view?id=Bricks053",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 42
+   "uses": 41
   },
   {
    "kind": "texture",
@@ -167,13 +167,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_wall_004",
-   "author": "Dario Barresi, Charlotte Baglioni",
+   "name": "pbr_Concrete022",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_wall_004",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Concrete022",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 192
+   "uses": 201
   },
   {
    "kind": "texture",
@@ -217,6 +217,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxbaretreetall",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 6
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_pirate-kit_palm-straight",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -234,16 +244,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 20
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_pine_tree_d45218",
-   "author": "evolveduk",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d45218a3fab349e5b1de040f29e7b6f9",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 6
   }
  ]
 }
