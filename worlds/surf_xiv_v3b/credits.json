@@ -573,7 +573,7 @@
    "url": "https://ambientcg.com/view?id=Grass001",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 52
+   "uses": 41
   },
   {
    "kind": "texture",
@@ -657,13 +657,23 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_stone_wall_04",
-   "author": "Amal Kumar",
+   "name": "pbr_stone_tile_wall",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/stone_wall_04",
+   "url": "https://polyhaven.com/a/stone_tile_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 237
+   "uses": 42
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Ground023",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Ground023",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 11
   },
   {
    "kind": "texture",
@@ -764,6 +774,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 259
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_stone_wall_04",
+   "author": "Amal Kumar",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/stone_wall_04",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 195
   },
   {
    "kind": "texture",

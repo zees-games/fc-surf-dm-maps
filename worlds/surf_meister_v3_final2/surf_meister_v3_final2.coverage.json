@@ -5,19 +5,20 @@
  "sha256": "579e5cf27505a2c10d918f7077e418aaea2443920fd95c94e8686116876d5c61",
  "textures": {
   "looked_up": 109,
-  "drawn": 99,
+  "drawn": 100,
   "by_tier": {
    "addon": 69,
    "default": 29,
    "map": 11
   },
   "free_by_tier": {
-   "addon": 90,
+   "addon": 91,
    "default": 8
   },
   "nearest_photo": [
    "concrete/concretewall028a",
    "de_chateau/stairmarble01",
+   "de_dust/rockwall_blend",
    "de_prodigy/ceiling01",
    "metal/industrialbellbottomon02",
    "metal/metalwall042a",

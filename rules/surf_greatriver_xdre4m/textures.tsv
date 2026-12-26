@@ -8,4 +8,4 @@ de_cbble/grounddirt	pbr_Ground045
 # Original is brown dirt with gravel; the match gave flat concrete.
 de_train/blendgraveldirt001a	pbr_Ground023	
 # Original is stacked rough stone courses; stone_tiles_02 is crazy paving.
-stone/stonewall014b	pbr_stone_wall_04	
+stone/stonewall014b	pbr_stone_tile_wall	

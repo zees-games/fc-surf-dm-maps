@@ -1,11 +1,11 @@
-# Colour-matched pins (tint multiplies the set): muted olive grass, dark carpet green, dry tan grass, brown stacked stone, plain brown concrete floor, speckled snow-grey concrete, clean light skybox concrete; crate, corrugated wall and sand as before.
+# Colour-matched pins (tint multiplies the set): muted olive grass, dark carpet green, dry tan grass, light block stone, plain brown concrete floor, speckled snow-grey concrete, clean light skybox concrete; crate, corrugated wall and sand as before.
 dev/valuesand50	pbr_Ground097	
 cs_italy/picrate2	pbr_old_planks_02	
 metal/metalwall001a	pbr_CorrugatedSteel005	
 de_cbble/grassdirt_blend	pbr_Grass004	0.81,0.72,1.0
 props/carpetfloor003a	pbr_Grass001	0.86,0.79,1.0
 nature/grassfloor003a	pbr_Ground037	0.93,0.87,1.0
-stone/stonewall014a	pbr_stone_wall_04	
+stone/stonewall014a	pbr_stone_tile_wall	
 concrete/concretefloor008a	pbr_Concrete040	0.73,0.76,0.83
 concrete/offflrasnow	pbr_Concrete025	0.83,0.85,0.86
 building_template/building_template007a	pbr_Concrete034	

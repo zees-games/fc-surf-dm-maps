@@ -8,7 +8,7 @@ de_dust/residwall06	pbr_white_plaster_02
 de_piranesi/castle01	pbr_stone_wall_04	
 concrete/concretefloor026a	pbr_Concrete044D	
 concrete/concretefloor028a_c17	pbr_Concrete023	
-stone/stonewall014a	pbr_stone_wall_04	
+stone/stonewall014a	pbr_stone_tile_wall	
 dev/valuesand20	pbr_Ground100	
 commune3_smooth/directions	pbr_Fabric048	0.18,0.37,0.13
 commune3_smooth/entrance_sign	pbr_Fabric048	0.29,0.27,0.26
