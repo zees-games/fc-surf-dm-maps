@@ -71,6 +71,10 @@ games:
         # ... one line per map in maps.json
 ```
 
+## Vehicle pads
+
+None of these maps has default vehicle spawns: surf ramps leave no flat ground a vehicle could be driven on, so there is no `.pads.json` here on purpose.
+
 ## Quality and ongoing improvement
 
 The models, textures, animations, sounds and maps in this pack are improved automatically and recursively by AI agents. [Nightly](https://github.com/gamemann/nightly) keeps a board of improvement items. Agents pick up an item, make the change, render fresh frames and check them with a visual judge. Judge findings become new items, and the loop repeats until the result is production quality. Improvements ship as new pack versions, and the screenshots in this README are re-shot each time. Some assets are still low quality today.
