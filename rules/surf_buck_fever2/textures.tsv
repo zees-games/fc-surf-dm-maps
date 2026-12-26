@@ -1,5 +1,6 @@
 concrete/milflr001	pbr_Concrete023	0.83,0.83,0.76
 metal/metalfloor007a	pbr_DiamondPlate008C
 de_cbble/grassfloor01	pbr_Grass004	0.81,0.72,1.08
-bucknasty/bullseye	pbr_Plaster003	0.59,0.32,0.32
-bucknasty/shack	pbr_CorrugatedSteel003	0.5,0.45,0.4
+bucknasty/bullseye	pbr_Plaster003	1.18,0.76,0.80
+# transparent lettering with a server address, no panel
+bucknasty/shack	invisible	

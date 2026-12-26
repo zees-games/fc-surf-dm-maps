@@ -4,15 +4,15 @@
  "map": "surf_buck_fever2",
  "sha256": "d8692e9fac4c0b54ef0ea3b94bd2dda8b4e862aeee9e46dd1fb6f5246ed51bcf",
  "textures": {
-  "looked_up": 15,
-  "drawn": 13,
+  "looked_up": 14,
+  "drawn": 12,
   "by_tier": {
    "addon": 6,
    "default": 3,
-   "map": 6
+   "map": 5
   },
   "free_by_tier": {
-   "addon": 7,
+   "addon": 6,
    "default": 6
   },
   "nearest_photo": []

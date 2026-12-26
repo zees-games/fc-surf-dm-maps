@@ -2,6 +2,5 @@
 de_tides/tides_grass_a	pbr_Grass004	
 metal/metalhull010b	pbr_Concrete034	
 metal/metalfloor005a	pbr_metal_plate
-# 010c is the same concrete with a painted lower band, not speckled metal; ceiling_01 is vertically ribbed.
-metal/metalhull010c	pbr_Concrete034
-de_train/train_metalceiling_01	pbr_corrugated_iron
+# 010c is the same concrete with a painted lower band, not speckled metal; tinted to its own grey.
+metal/metalhull010c	pbr_Concrete034	0.82,0.82,0.81

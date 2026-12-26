@@ -36,6 +36,11 @@ jobs:
               env:
                   GS_MAP_CONVERT_PATH: gs-map-convert-src
             - run: python3 -P tools/test_map_rules.py
+            # the texture ratchet over the committed world manifests: a regen may only shrink tools/texture_gate_known.json (gsbsp imports numpy)
+            - run: python3 -m pip install numpy
+            - run: python3 -P tools/texture_gate.py
+              env:
+                  GS_MAP_CONVERT_PATH: gs-map-convert-src
 
     # Every spawn and teleport destination lands in playable space: not in a solid, not out
     # of bounds, over a floor, not in a pit; failures the importer has not fixed yet are held
