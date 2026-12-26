@@ -73,7 +73,7 @@ games:
 
 ## Vehicle pads
 
-None of these maps has default vehicle spawns: surf ramps leave no flat ground a vehicle could be driven on, so there is no `.pads.json` here on purpose.
+None of these maps has default vehicle spawns: surf is about riding the ramps, not driving, so there is no `.pads.json` here on purpose.
 
 ## Quality and ongoing improvement
 
