@@ -135,9 +135,9 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_buck_fever2",
 			"into": "maps/surf_buck_fever2",
 			"kind": "store",
-			"manifest_sha256": "008b1bbbb2f025815c636135e33e5e4b76f9f0aeb866504a42b0a57df37f571a",
+			"manifest_sha256": "e7e46241aa905ce1c3c489e7cf8f9870557116cd76345bdcbfd3d5018a5887ed",
 			"optional": true,
-			"version": "1.2.10"
+			"version": "1.2.16-dev.3"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_buck_wild",
@@ -247,9 +247,9 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_funpark_reloaded_v1",
 			"into": "maps/surf_funpark_reloaded_v1",
 			"kind": "store",
-			"manifest_sha256": "5cb04d85ef688cd601ca4390c48af6104d4f6ca947175d8c207528a7593937b1",
+			"manifest_sha256": "1060b42abdc289844ca6123aba0ffe2fc7e6de2997bd9bffd120614ad28a8b7d",
 			"optional": true,
-			"version": "1.2.10"
+			"version": "1.2.16-dev.6"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_gforce",
@@ -543,9 +543,9 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_the_flow",
 			"into": "maps/surf_the_flow",
 			"kind": "store",
-			"manifest_sha256": "b3b4a234734ced588f361956815a430d0bd7d5d6cc45f21a56d4ad918a269f39",
+			"manifest_sha256": "28a3960adb7452147b2aaab6babac7c971d68f4b99b854368f6690d7d6efcdf3",
 			"optional": true,
-			"version": "1.2.10"
+			"version": "1.2.16-dev.6"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_the_gloaming",
