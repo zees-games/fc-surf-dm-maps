@@ -7013,6 +7013,126 @@
    "prop": 3
   },
   {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    4.6947,
+    28.8672,
+    -6.873
+   ],
+   "yaw": 253.29,
+   "angles": [
+    27.42,
+    253.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 4
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    7.2977,
+    28.8672,
+    -6.9538
+   ],
+   "yaw": 253.29,
+   "angles": [
+    27.42,
+    253.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 5
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    7.3127,
+    28.8672,
+    2.8527
+   ],
+   "yaw": 253.29,
+   "angles": [
+    27.42,
+    253.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 6
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    4.7097,
+    28.8672,
+    2.9335
+   ],
+   "yaw": 253.29,
+   "angles": [
+    27.42,
+    253.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 7
+  },
+  {
    "model": "models/props/cs_office/sofa.mdl",
    "at": [
     -20.9741,

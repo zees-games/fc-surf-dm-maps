@@ -31,49 +31,49 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_110b_austinpowers",
 			"into": "maps/surf_110b_austinpowers",
 			"kind": "store",
-			"manifest_sha256": "7ba346b16207fcad9c6abeba1aad8c5f505690521def444851accb09b8e3fac8",
+			"manifest_sha256": "ade77ebff0f94c2a59f40ed1082e582857cf33160528c77aa512d0d5f832365e",
 			"optional": true,
-			"version": "1.2.15"
+			"version": "1.2.16-dev.3"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_2012_beta12",
 			"into": "maps/surf_2012_beta12",
 			"kind": "store",
-			"manifest_sha256": "f14ea86c770299b4994a1a9f9f99d62dca8a14c4600c4ab5552ac9a37dcac94a",
+			"manifest_sha256": "4f56ac1f7a3d620a00a55c37a552be7e4ed2baae968d9d53907b3114ff529b20",
 			"optional": true,
-			"version": "1.2.15"
+			"version": "1.2.16-dev.7"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_29_12_06",
 			"into": "maps/surf_29_12_06",
 			"kind": "store",
-			"manifest_sha256": "05607fd4146afa5563647139a5bd0a057152d2c374fa495250303c7c3a236ceb",
+			"manifest_sha256": "7d28ed771f747421a26024e604b17004123da4cf1451a999759bf44b6ee96ea3",
 			"optional": true,
-			"version": "1.2.14"
+			"version": "1.2.15-dev.1"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_2heaven_b1",
 			"into": "maps/surf_2heaven_b1",
 			"kind": "store",
-			"manifest_sha256": "4f5a7bfd464a5cd289b99aef076d5806ddfdf618bdd533cd47d79ac8b65c3853",
+			"manifest_sha256": "d8eadff627efddb6a59999670e9a4ddf5fc09dd8ebcaad30b469446415d41dd6",
 			"optional": true,
-			"version": "1.2.15"
+			"version": "1.2.16-dev.2"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_adverse",
 			"into": "maps/surf_adverse",
 			"kind": "store",
-			"manifest_sha256": "16d48d0c6bbd2225bab3ed157bff35a448834516384b677c14ee0b5de51b0970",
+			"manifest_sha256": "82e19236eac9925fb16860c0c67fefcca0c007dbeba83b7ddde60f3f553668bd",
 			"optional": true,
-			"version": "1.2.15"
+			"version": "1.2.16-dev.6"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_ag_texture_final",
 			"into": "maps/surf_ag_texture_final",
 			"kind": "store",
-			"manifest_sha256": "4773b91081574e1a5d811054b311f215cce5938d7b37458a03dbdd47c00c2acf",
+			"manifest_sha256": "cb0f6a805469a7590a6b94f6ed7308a6fe91d3dc7fc411d8a42a8d7bb03398d7",
 			"optional": true,
-			"version": "1.2.14"
+			"version": "1.2.15-dev.1"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_aim_akcolt",
@@ -87,17 +87,17 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_akai_final",
 			"into": "maps/surf_akai_final",
 			"kind": "store",
-			"manifest_sha256": "aa2e02356345d49c04a08dce604caaf51497b32eafc6bd73006819eb023cecce",
+			"manifest_sha256": "030aca1e9f2352af2e66d8eba7c6aee645b74a22418c326a197d1bd5c24ab7af",
 			"optional": true,
-			"version": "1.2.14"
+			"version": "1.2.15-dev.1"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_amplitude_encore",
 			"into": "maps/surf_amplitude_encore",
 			"kind": "store",
-			"manifest_sha256": "2e67ab150d79de5b46ab313b8f95342ee568d461b7a80d6390e91dcdc869dd4d",
+			"manifest_sha256": "2e22c5c363c37481336acbe1f68e0935d514a526d65adee399a5c8105197ec1d",
 			"optional": true,
-			"version": "1.2.15"
+			"version": "1.2.16-dev.4"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_banocanyon",
@@ -111,17 +111,17 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_bathroom_final",
 			"into": "maps/surf_bathroom_final",
 			"kind": "store",
-			"manifest_sha256": "cd9acb9f72e429c8213486ef78b840ebf837faac27ff231873840112c70186d0",
+			"manifest_sha256": "9567d3d61b3e9818318272531e733e2efec66bb2cae7162a73caaec23ee325f4",
 			"optional": true,
-			"version": "1.2.15"
+			"version": "1.2.16-dev.1"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_bedroom",
 			"into": "maps/surf_bedroom",
 			"kind": "store",
-			"manifest_sha256": "15eb54e029d32f29577e71a45ebcc4186d02a3fc7a911c454468ba3e7410e84f",
+			"manifest_sha256": "3d8330d912b79c17e92c35bd1a0353830790e84e78509a7cc4f206595ba31866",
 			"optional": true,
-			"version": "1.2.15"
+			"version": "1.2.16-dev.3"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_buck_ed_up",
@@ -143,25 +143,25 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_buck_wild",
 			"into": "maps/surf_buck_wild",
 			"kind": "store",
-			"manifest_sha256": "507c9d6b5bb8129d53514b4c4f950147f29670e4c53247694a26f9455bb66532",
+			"manifest_sha256": "5f087542f74aba3590152a1c057a55fdefbe237265676c2168237e80a1bc301b",
 			"optional": true,
-			"version": "1.2.12"
+			"version": "1.2.13-dev.1"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_buzzkill2",
 			"into": "maps/surf_buzzkill2",
 			"kind": "store",
-			"manifest_sha256": "27b2556dc1dadd76e8c76d7608d0a6429de42684c3166dab992a745034e0aeb2",
+			"manifest_sha256": "6801b3d3ac0dff068648237fe97e111b5c097e43898bff00d7fab1a97ab1660a",
 			"optional": true,
-			"version": "1.2.15"
+			"version": "1.2.16-dev.2"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_concordia",
 			"into": "maps/surf_concordia",
 			"kind": "store",
-			"manifest_sha256": "6944a48849809021bd8960651fe90863c4f221f9bef12d0d499f54da9e9e95f5",
+			"manifest_sha256": "e91b019541de22d6e249bb81e031eeff1877a978485f25ca5265d1030b27fae3",
 			"optional": true,
-			"version": "1.2.15"
+			"version": "1.2.16-dev.6"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_construction",
@@ -175,25 +175,25 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_crzyfrog_reloaded",
 			"into": "maps/surf_crzyfrog_reloaded",
 			"kind": "store",
-			"manifest_sha256": "5c8601248669b35cacbfed0e9f21d06d22393664725b8ef299c0907e33cbed5f",
+			"manifest_sha256": "e0e951ba5929dc55c0be6223de52c90eec0163fc927173b614bbc26357e51a85",
 			"optional": true,
-			"version": "1.2.15"
+			"version": "1.2.16-dev.7"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_dust2_2008_final",
 			"into": "maps/surf_dust2_2008_final",
 			"kind": "store",
-			"manifest_sha256": "f18964a2f61bdf1581404409e637dc2bd58f3c254edc7d59d1b93f3ed087bf0e",
+			"manifest_sha256": "62fe8f4f342fd3817e35069dc3292907e4ed92164fea4dfed683238938e2344c",
 			"optional": true,
-			"version": "1.2.11"
+			"version": "1.2.12-dev.1"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_dusty_roads",
 			"into": "maps/surf_dusty_roads",
 			"kind": "store",
-			"manifest_sha256": "d1087f2772c8d34fa8716879b749dc3b9f434b9d370dfb75dbda94b8e132fdeb",
+			"manifest_sha256": "18adc5d339d28cb21a07c82d696c99b49c29cc10d302080ed787ced0408487b4",
 			"optional": true,
-			"version": "1.2.15"
+			"version": "1.2.16-dev.3"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_eternity_v1",
@@ -207,25 +207,25 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_fastspiral_retro",
 			"into": "maps/surf_fastspiral_retro",
 			"kind": "store",
-			"manifest_sha256": "88662657798787c9ecaaad62970462dc10676df99b0b96b6303c43db3100d965",
+			"manifest_sha256": "542e3f8af68d3bf9eaf4237ee9233326d17476bed7356e97ff4fb04c81e775e9",
 			"optional": true,
-			"version": "1.2.15"
+			"version": "1.2.16-dev.2"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_flowing",
 			"into": "maps/surf_flowing",
 			"kind": "store",
-			"manifest_sha256": "2f36a9a3a060367e67fe89311c4e58565cf9ce3be1f344d92785ac20deba5fbd",
+			"manifest_sha256": "be6f44623a18636e740767dab31c47753934c331c72cb155a6e3bdeeee75a4fe",
 			"optional": true,
-			"version": "1.2.10"
+			"version": "1.2.11-dev.1"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_forbidden_ways_2nd",
 			"into": "maps/surf_forbidden_ways_2nd",
 			"kind": "store",
-			"manifest_sha256": "bc91f42e47e353d064838f620cd7d24902d3498aecfab211ee4097c59ad7a833",
+			"manifest_sha256": "cf7d5f6c1843c1be374d731999f584fb9555fa40f05b94d31e2cdd6ad617bb29",
 			"optional": true,
-			"version": "1.2.12"
+			"version": "1.2.13-dev.1"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_forbidden_ways_reloaded",
@@ -239,17 +239,17 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_fruits",
 			"into": "maps/surf_fruits",
 			"kind": "store",
-			"manifest_sha256": "11e0b2b8543745a2090178595a6fd90f6b613174148e70d1e618b83c1ff69305",
+			"manifest_sha256": "2de6e40e46906e8676d000b0ff819cd06b6f086c77c6c73235384fcfc21d6868",
 			"optional": true,
-			"version": "1.2.15"
+			"version": "1.2.16-dev.1"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_funpark_reloaded_v1",
 			"into": "maps/surf_funpark_reloaded_v1",
 			"kind": "store",
-			"manifest_sha256": "1060b42abdc289844ca6123aba0ffe2fc7e6de2997bd9bffd120614ad28a8b7d",
+			"manifest_sha256": "6a4894c40733ddd6c87c3b11eba3b551d87afa5acc74a9078e1eee8c0408d6ba",
 			"optional": true,
-			"version": "1.2.16-dev.6"
+			"version": "1.2.16-dev.7"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_gforce",
@@ -263,9 +263,9 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_grave_reloaded",
 			"into": "maps/surf_grave_reloaded",
 			"kind": "store",
-			"manifest_sha256": "8965b3c2e0e4f9bf375deae6622d1d48201b479d7cb859b692603ac7157cc7e1",
+			"manifest_sha256": "5cae9496c8299151123bf153bb1a6413bc332e2abc165d8131853d4285b47159",
 			"optional": true,
-			"version": "1.2.9"
+			"version": "1.2.16-dev.4"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_greatriver",
@@ -287,9 +287,9 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_greatriver_xdre4m",
 			"into": "maps/surf_greatriver_xdre4m",
 			"kind": "store",
-			"manifest_sha256": "5c659f0d258e21b6f015de6346a393dbaf0761d2f5905c8ffb67ec92807212fc",
+			"manifest_sha256": "e6eaf3b4bebc260c0c98e38c716be23ee9da2ea0ccdb674260b320946321f02f",
 			"optional": true,
-			"version": "1.2.16-dev.3"
+			"version": "1.2.16-dev.4"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_i_hate_campers",
@@ -303,41 +303,41 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_japan_ptad",
 			"into": "maps/surf_japan_ptad",
 			"kind": "store",
-			"manifest_sha256": "12a8e9d2624c0fed1b2dbec709dedc9677098b73b4d05fc110aafb88a50d2ba4",
+			"manifest_sha256": "99562d72ea77a4287f545d8eef923a18094902e17943482553486db462ac1184",
 			"optional": true,
-			"version": "1.2.14"
+			"version": "1.2.15-dev.1"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_legends",
 			"into": "maps/surf_legends",
 			"kind": "store",
-			"manifest_sha256": "f057f6a245b9856a10a68376f01f13b10b66d677e1e9629f9e7dce7ae2c57609",
+			"manifest_sha256": "b1de5361b9d840b4d77e6f7575bf8a32f64c69c99220513b634f4f210aaa5818",
 			"optional": true,
-			"version": "1.2.15"
+			"version": "1.2.16-dev.2"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_machine",
 			"into": "maps/surf_machine",
 			"kind": "store",
-			"manifest_sha256": "212d19cbb571adf55713be4d239f00a9cbce4b2b11bb5977c6acd8d7ba794d27",
+			"manifest_sha256": "eb7e46ef49a22bdb510a7010cdb0c5408d38a173660ba4db78885c102dcea9ca",
 			"optional": true,
-			"version": "1.2.15"
+			"version": "1.2.16-dev.3"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_machine2",
 			"into": "maps/surf_machine2",
 			"kind": "store",
-			"manifest_sha256": "9ecfc88441047fed375bcde54827f9734db4d7c94ed690d2ce06bb11973732b0",
+			"manifest_sha256": "05dbf991b3a8a26966b1023c0dce5799bbed0123e50bbd80c0d1c0b82d004d9a",
 			"optional": true,
-			"version": "1.2.15"
+			"version": "1.2.16-dev.5"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_machine_remix_final",
 			"into": "maps/surf_machine_remix_final",
 			"kind": "store",
-			"manifest_sha256": "be0403f92b472b350b384cb0999576274cab9a34062f654911bea520ebaf1f05",
+			"manifest_sha256": "f76dc148fb287445691fff80d49621d83f328cb6a911953477c94419423f10a3",
 			"optional": true,
-			"version": "1.2.15"
+			"version": "1.2.16-dev.6"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_machinery",
@@ -351,49 +351,49 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_mai_redone_final2",
 			"into": "maps/surf_mai_redone_final2",
 			"kind": "store",
-			"manifest_sha256": "333240dfbd84ab99297296b5d26f93e1bcb10c703a81b89c9a68f19be25ce842",
+			"manifest_sha256": "9d0ad0be828fa46af46f93912b2fc8d131a4713ccd4de592b639da041b980e00",
 			"optional": true,
-			"version": "1.2.14"
+			"version": "1.2.15-dev.1"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_mai_remix",
 			"into": "maps/surf_mai_remix",
 			"kind": "store",
-			"manifest_sha256": "24d05c9bc03953ab995b6db35e6a2d684506529a285b4a472db2c4c89cf02c5c",
+			"manifest_sha256": "0da18136e471c631c73387a343112e42af05fde8c7f52d275a7cc088092a5242",
 			"optional": true,
-			"version": "1.2.15"
+			"version": "1.2.16-dev.2"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_matrix_v8",
 			"into": "maps/surf_matrix_v8",
 			"kind": "store",
-			"manifest_sha256": "45ca92ba1382a34765ff9bdcf491c284985d0d0ea315e2cb2c17624a5b693df1",
+			"manifest_sha256": "f7e7196490a870d68573f8db3d0da3121c86b03ae321457f379d6dfe81fcf346",
 			"optional": true,
-			"version": "1.2.16-dev.3"
+			"version": "1.2.16-dev.4"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_megamachine",
 			"into": "maps/surf_megamachine",
 			"kind": "store",
-			"manifest_sha256": "8a6a99d8a8e21b629f7c41bdd226b99d2c84615b12d509ae52e714aec387babb",
+			"manifest_sha256": "b3ce4aa29600486d3788cbc28d483d6f7e32bb488aacd14548729002ddb4d681",
 			"optional": true,
-			"version": "1.2.14"
+			"version": "1.2.15-dev.1"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_meister_v3_final2",
 			"into": "maps/surf_meister_v3_final2",
 			"kind": "store",
-			"manifest_sha256": "62875c3c495aad9576aa77e35841305da0ce29b93f4abceb5829fe0feb6c486d",
+			"manifest_sha256": "dcd7920ca5c9a070155b69c00b082f047db567ea4f4a05ef2dd39eabdf2a4be5",
 			"optional": true,
-			"version": "1.2.16-dev.5"
+			"version": "1.2.16-dev.6"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_melons",
 			"into": "maps/surf_melons",
 			"kind": "store",
-			"manifest_sha256": "a9fd7e51d9626a68c8a5a6f451eb8555767d72ab4991f889801f2a1534e81b66",
+			"manifest_sha256": "509251e2f8dbe157c78bedb77e58876ffb7c5c72e3c143cf7e14274c11d4533b",
 			"optional": true,
-			"version": "1.2.15"
+			"version": "1.2.16-dev.4"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_ny_advance",
@@ -423,41 +423,41 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_olympics",
 			"into": "maps/surf_olympics",
 			"kind": "store",
-			"manifest_sha256": "b9565b09735f81b3f935f09c9321e5a320712e8a286f56355a4445c1af2c2414",
+			"manifest_sha256": "2f12af0161ab9f41a742f0d752fd4138d5f1f75ac1c35dee948b040bc242bea7",
 			"optional": true,
-			"version": "1.2.16-dev.3"
+			"version": "1.2.16-dev.4"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_parrot_selector",
 			"into": "maps/surf_parrot_selector",
 			"kind": "store",
-			"manifest_sha256": "27902efb14fb843dfcb0650d8a577389ed1292bab73255f214a67b171f731c85",
+			"manifest_sha256": "b4778e9430ac523fbf3b7c0d67c1eb947ca2870b610e70abc2aadc7df0d6c370",
 			"optional": true,
-			"version": "1.2.15"
+			"version": "1.2.16-dev.6"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_pavilion",
 			"into": "maps/surf_pavilion",
 			"kind": "store",
-			"manifest_sha256": "846146a8a3c9f16a32f732358865e216046d2cac2d60aff1fad4f4c6b5abcca4",
+			"manifest_sha256": "c66e462d0f88a180ef3aede8962ef2d6393e7d07bebcaad1af714434e82d83fe",
 			"optional": true,
-			"version": "1.2.15"
+			"version": "1.2.16-dev.6"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_phenomenon",
 			"into": "maps/surf_phenomenon",
 			"kind": "store",
-			"manifest_sha256": "22ca491604486441a10f0b07021ad12e9e3dfd29e7613f4a2a132cb9ae4d1a00",
+			"manifest_sha256": "2385e7a35b5ed5efe9582a57fd28748ee7fae34f7d7f9aabb283b855919cc921",
 			"optional": true,
-			"version": "1.2.15"
+			"version": "1.2.16-dev.2"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_poolday",
 			"into": "maps/surf_poolday",
 			"kind": "store",
-			"manifest_sha256": "b8bd2cc204f59d0c8bc92156527fa04e1eec35acfe06cae4b2a5d842baa649a0",
+			"manifest_sha256": "64ca2029c0b824a3953005384320a0cc1daad66c9bea1c8b1a9c7eb7e626b972",
 			"optional": true,
-			"version": "1.2.15"
+			"version": "1.2.16-dev.4"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_pox",
@@ -471,17 +471,17 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_prisoner_v2",
 			"into": "maps/surf_prisoner_v2",
 			"kind": "store",
-			"manifest_sha256": "75b0ba44dd4177aa2c47769feed98257a340692e63af4eaf099bc8477b313419",
+			"manifest_sha256": "e43e3c1e79da30cf990b3af09a6a278bed0ff2c329138138209fd96b3dbb6903",
 			"optional": true,
-			"version": "1.2.15"
+			"version": "1.2.16-dev.3"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_rebel_resistance_final3",
 			"into": "maps/surf_rebel_resistance_final3",
 			"kind": "store",
-			"manifest_sha256": "2563af8f91f9782cd4bfbf164317230581172f64360712eb8f41533f2d627b07",
+			"manifest_sha256": "6282b9a85095b76e132124091ce8724dc4991d729d97ad161ee9f450cc9e6057",
 			"optional": true,
-			"version": "1.2.14"
+			"version": "1.2.15-dev.1"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_skate_park_v2",
@@ -495,17 +495,17 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_ski_2",
 			"into": "maps/surf_ski_2",
 			"kind": "store",
-			"manifest_sha256": "f78e9af59463a14878878bf87271ec26027105a10bc7fe2f6b36b491db1a277d",
+			"manifest_sha256": "49ba3b6209f40f8074ed25ed9689a346ad372fe2adf7ce99c17890c663635054",
 			"optional": true,
-			"version": "1.2.16-dev.6"
+			"version": "1.2.16-dev.7"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_ski_2_source",
 			"into": "maps/surf_ski_2_source",
 			"kind": "store",
-			"manifest_sha256": "65a9d9bf02840bbe9523ecda59d5421ac9d5a5e46c9e0c9822e81b87ee230345",
+			"manifest_sha256": "86b69d58aaea4c63ebc5c61a3b6627769f0ce02126c6d98ca984e35a137b11a4",
 			"optional": true,
-			"version": "1.2.12"
+			"version": "1.2.13-dev.1"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_skyscraper",
@@ -527,9 +527,9 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_snipers_island",
 			"into": "maps/surf_snipers_island",
 			"kind": "store",
-			"manifest_sha256": "3aa0ce55c1679363cf1af2d335448de7d60df31823fd6514ee3962785544a9e2",
+			"manifest_sha256": "2085f26e31ef1d1e7e6beab1eea4945071015a5ddc8b2df453663ae14fc13679",
 			"optional": true,
-			"version": "1.2.14"
+			"version": "1.2.15-dev.1"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_snowycave",
@@ -551,17 +551,17 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_the_gloaming",
 			"into": "maps/surf_the_gloaming",
 			"kind": "store",
-			"manifest_sha256": "60cf20fae4484d3fb662b54123679c58d10ebad78cf6eb26463d314d38e5199d",
+			"manifest_sha256": "9b3418dcd4b7588d132b97f152cd30cf088b6468fc2e536cddc4edb912d70024",
 			"optional": true,
-			"version": "1.2.12"
+			"version": "1.2.13-dev.1"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_thriller",
 			"into": "maps/surf_thriller",
 			"kind": "store",
-			"manifest_sha256": "110a1b5f38b1148faf3cde94dc590538ccab10404b0b206b7fa5036daf642d35",
+			"manifest_sha256": "bd666a5bd93a1dd4dbdb6f15813305f5b46ec30d3bdce7eb7fedaad55b12bed9",
 			"optional": true,
-			"version": "1.2.15"
+			"version": "1.2.16-dev.4"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_torque2",
@@ -575,9 +575,9 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_velocity",
 			"into": "maps/surf_velocity",
 			"kind": "store",
-			"manifest_sha256": "f412bff16b10c390355ab5b5568808b0eac00b970e5132c52df7dc36e47dbf61",
+			"manifest_sha256": "9d07554dc25f72d8f4919285d66e95371e2baabb18271fc36bcda2b41db960a6",
 			"optional": true,
-			"version": "1.2.16-dev.4"
+			"version": "1.2.16-dev.5"
 		},
 		{
 			"id": "gamemann/fc-surf-dm-maps-surf_vindictive",
@@ -591,9 +591,9 @@
 			"id": "gamemann/fc-surf-dm-maps-surf_xiv_v3b",
 			"into": "maps/surf_xiv_v3b",
 			"kind": "store",
-			"manifest_sha256": "9ef10d7a3f5b0bfbfe3db6d2f1597c6383f0d49f36e46fc81894ebc4d4de0fa7",
+			"manifest_sha256": "e90d2732561e1c3555eb229b38b273277649ae588d9b74c3a99e7dda76d9782e",
 			"optional": true,
-			"version": "1.2.16-dev.6"
+			"version": "1.2.16-dev.7"
 		}
 	]
 }

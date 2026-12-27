@@ -7450,6 +7450,966 @@
  ],
  "phys_props": [
   {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -122.8523,
+    70.1716,
+    -75.258
+   ],
+   "yaw": 163.29,
+   "angles": [
+    27.42,
+    163.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 0
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -126.9764,
+    70.1716,
+    -75.258
+   ],
+   "yaw": 163.29,
+   "angles": [
+    27.42,
+    163.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 1
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -130.9129,
+    70.1716,
+    -75.258
+   ],
+   "yaw": 163.29,
+   "angles": [
+    27.42,
+    163.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 2
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -135.5057,
+    70.1716,
+    -75.258
+   ],
+   "yaw": 163.29,
+   "angles": [
+    27.42,
+    163.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 3
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -140.3985,
+    70.1716,
+    -75.258
+   ],
+   "yaw": 163.29,
+   "angles": [
+    27.42,
+    163.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 4
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -145.7786,
+    70.1716,
+    -75.258
+   ],
+   "yaw": 163.29,
+   "angles": [
+    27.42,
+    163.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 5
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -150.8025,
+    70.1716,
+    -75.258
+   ],
+   "yaw": 163.29,
+   "angles": [
+    27.42,
+    163.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 6
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -155.8452,
+    70.185,
+    -75.2445
+   ],
+   "yaw": 163.29,
+   "angles": [
+    27.42,
+    163.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 7
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -157.2301,
+    70.1692,
+    -72.6079
+   ],
+   "yaw": 253.29,
+   "angles": [
+    27.42,
+    253.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 8
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -157.2301,
+    70.1692,
+    -68.7537
+   ],
+   "yaw": 253.29,
+   "angles": [
+    27.42,
+    253.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 9
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -157.2301,
+    70.1692,
+    -65.075
+   ],
+   "yaw": 253.29,
+   "angles": [
+    27.42,
+    253.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 10
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -157.2301,
+    70.1692,
+    -60.7828
+   ],
+   "yaw": 253.29,
+   "angles": [
+    27.42,
+    253.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 11
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -157.2301,
+    70.1692,
+    -56.2106
+   ],
+   "yaw": 253.29,
+   "angles": [
+    27.42,
+    253.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 12
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -157.2301,
+    70.1692,
+    -51.1828
+   ],
+   "yaw": 253.29,
+   "angles": [
+    27.42,
+    253.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 13
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -157.2301,
+    70.1692,
+    -46.4877
+   ],
+   "yaw": 253.29,
+   "angles": [
+    27.42,
+    253.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 14
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -157.2166,
+    70.1825,
+    -41.7753
+   ],
+   "yaw": 253.29,
+   "angles": [
+    27.42,
+    253.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 15
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -122.8695,
+    70.1716,
+    -37.92
+   ],
+   "yaw": 163.29,
+   "angles": [
+    27.42,
+    163.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 16
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -126.9917,
+    70.1716,
+    -37.92
+   ],
+   "yaw": 163.29,
+   "angles": [
+    27.42,
+    163.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 17
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -130.9263,
+    70.1716,
+    -37.92
+   ],
+   "yaw": 163.29,
+   "angles": [
+    27.42,
+    163.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 18
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -135.5169,
+    70.1716,
+    -37.92
+   ],
+   "yaw": 163.29,
+   "angles": [
+    27.42,
+    163.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 19
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -140.4071,
+    70.1716,
+    -37.92
+   ],
+   "yaw": 163.29,
+   "angles": [
+    27.42,
+    163.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 20
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -145.7847,
+    70.1716,
+    -37.92
+   ],
+   "yaw": 163.29,
+   "angles": [
+    27.42,
+    163.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 21
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -150.8061,
+    70.1716,
+    -37.92
+   ],
+   "yaw": 163.29,
+   "angles": [
+    27.42,
+    163.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 22
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -155.8463,
+    70.185,
+    -37.9065
+   ],
+   "yaw": 163.29,
+   "angles": [
+    27.42,
+    163.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 23
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -120.1207,
+    70.1716,
+    -72.626
+   ],
+   "yaw": 253.29,
+   "angles": [
+    27.42,
+    253.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 24
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -120.1207,
+    70.1716,
+    -68.7699
+   ],
+   "yaw": 253.29,
+   "angles": [
+    27.42,
+    253.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 25
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -120.1207,
+    70.1716,
+    -65.0889
+   ],
+   "yaw": 253.29,
+   "angles": [
+    27.42,
+    253.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 26
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -120.1207,
+    70.1716,
+    -60.7946
+   ],
+   "yaw": 253.29,
+   "angles": [
+    27.42,
+    253.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 27
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -120.1207,
+    70.1716,
+    -56.22
+   ],
+   "yaw": 253.29,
+   "angles": [
+    27.42,
+    253.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 28
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -120.1207,
+    70.1716,
+    -51.1894
+   ],
+   "yaw": 253.29,
+   "angles": [
+    27.42,
+    253.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 29
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -120.1207,
+    70.1716,
+    -46.4919
+   ],
+   "yaw": 253.29,
+   "angles": [
+    27.42,
+    253.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 30
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -120.1072,
+    70.185,
+    -41.777
+   ],
+   "yaw": 253.29,
+   "angles": [
+    27.42,
+    253.29,
+    -25.18
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 1000.0,
+     "force": 80.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 8.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 31
+  },
+  {
    "model": "models/props_wasteland/prison_padlock001a.mdl",
    "at": [
     246.3089,
@@ -7510,6 +8470,96 @@
    },
    "drop": [],
    "prop": 35
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -120.2246,
+    70.1231,
+    -75.2285
+   ],
+   "yaw": 164.6,
+   "angles": [
+    -16.0,
+    164.6,
+    -12.97
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 500.0,
+     "force": 40.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 1.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 36
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -120.1484,
+    70.1231,
+    -38.0429
+   ],
+   "yaw": 254.6,
+   "angles": [
+    -16.0,
+    254.6,
+    -12.97
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 500.0,
+     "force": 40.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 1.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 37
+  },
+  {
+   "model": "models/weapons/w_c4.mdl",
+   "at": [
+    -157.1435,
+    70.1231,
+    -39.7383
+   ],
+   "yaw": 254.6,
+   "angles": [
+    -16.0,
+    254.6,
+    -12.97
+   ],
+   "scale": 1.0,
+   "size": 0.21,
+   "stand_in": "lib/dm_weaponc4",
+   "phys": {
+    "explode": {
+     "damage": 500.0,
+     "force": 40.0,
+     "radius": 5.71
+    },
+    "health": 25.0,
+    "kind": "generic",
+    "mass": 1.4,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 38
   }
  ]
 }
