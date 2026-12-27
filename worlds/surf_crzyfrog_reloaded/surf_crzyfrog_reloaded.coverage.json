@@ -140,5 +140,9 @@
   "rescaled": 6,
   "boxed": 3,
   "fits": 8
+ },
+ "collision": {
+  "props_without_collision": 0,
+  "undrawn_collision": 35
  }
 }

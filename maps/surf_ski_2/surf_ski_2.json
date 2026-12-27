@@ -1088,14 +1088,14 @@
   }
  ],
  "collision": {
-  "hull_count": 1009,
+  "hull_count": 1132,
   "hull_offset": 1630544,
-  "displacement_vertex_offset": 1740096,
+  "displacement_vertex_offset": 1752396,
   "displacement_vertex_count": 0,
-  "displacement_index_offset": 1740096,
+  "displacement_index_offset": 1752396,
   "displacement_index_count": 0,
   "playerclip_hulls": 0,
-  "prop_hulls": 0,
+  "prop_hulls": 123,
   "hull_kinds": {
    "fence": [
     175,
@@ -1169,7 +1169,8 @@
     417,
     418
    ]
-  }
+  },
+  "stock_prop_hulls": 123
  },
  "skybox": null,
  "static_props": {
@@ -3743,6 +3744,635 @@
     -3697.8
    ],
    "yaw": -90.0
+  }
+ ],
+ "phys_props": [
+  {
+   "model": "models/props/cs_office/chair_office.mdl",
+   "at": [
+    64.7243,
+    -44.6529,
+    -10.4611
+   ],
+   "yaw": 171.0,
+   "scale": 1.0,
+   "size": 0.916,
+   "stretch": 1.35,
+   "stand_in": "lib/kenney_furniture-kit_chairDesk",
+   "phys": {
+    "health": 0.0,
+    "kind": "furniture",
+    "mass": 12.0,
+    "material": "metal"
+   },
+   "drop": [
+    1009
+   ],
+   "prop": 0
+  },
+  {
+   "model": "models/props/cs_office/chair_office.mdl",
+   "at": [
+    63.105,
+    -44.6529,
+    -13.8139
+   ],
+   "yaw": 213.0,
+   "scale": 1.0,
+   "size": 0.916,
+   "stretch": 1.35,
+   "stand_in": "lib/kenney_furniture-kit_chairDesk",
+   "phys": {
+    "health": 0.0,
+    "kind": "furniture",
+    "mass": 12.0,
+    "material": "metal"
+   },
+   "drop": [
+    1010
+   ],
+   "prop": 1
+  },
+  {
+   "model": "models/props/cs_office/chair_office.mdl",
+   "at": [
+    60.2856,
+    -44.6529,
+    -9.8325
+   ],
+   "yaw": 48.0,
+   "scale": 1.0,
+   "size": 0.916,
+   "stretch": 1.35,
+   "stand_in": "lib/kenney_furniture-kit_chairDesk",
+   "phys": {
+    "health": 0.0,
+    "kind": "furniture",
+    "mass": 12.0,
+    "material": "metal"
+   },
+   "drop": [
+    1011
+   ],
+   "prop": 2
+  },
+  {
+   "model": "models/props/cs_office/chair_office.mdl",
+   "at": [
+    62.9336,
+    -44.6529,
+    -8.2704
+   ],
+   "yaw": 120.0,
+   "scale": 1.0,
+   "size": 0.916,
+   "stretch": 1.35,
+   "stand_in": "lib/kenney_furniture-kit_chairDesk",
+   "phys": {
+    "health": 0.0,
+    "kind": "furniture",
+    "mass": 12.0,
+    "material": "metal"
+   },
+   "drop": [
+    1012
+   ],
+   "prop": 3
+  },
+  {
+   "model": "models/props/cs_office/chair_office.mdl",
+   "at": [
+    63.8289,
+    -44.6529,
+    -9.28
+   ],
+   "yaw": 150.0,
+   "scale": 1.0,
+   "size": 0.916,
+   "stretch": 1.35,
+   "stand_in": "lib/kenney_furniture-kit_chairDesk",
+   "phys": {
+    "health": 0.0,
+    "kind": "furniture",
+    "mass": 12.0,
+    "material": "metal"
+   },
+   "drop": [
+    1013
+   ],
+   "prop": 4
+  },
+  {
+   "model": "models/props/cs_office/chair_office.mdl",
+   "at": [
+    63.9813,
+    -44.6529,
+    -12.8995
+   ],
+   "yaw": 210.0,
+   "scale": 1.0,
+   "size": 0.916,
+   "stretch": 1.35,
+   "stand_in": "lib/kenney_furniture-kit_chairDesk",
+   "phys": {
+    "health": 0.0,
+    "kind": "furniture",
+    "mass": 12.0,
+    "material": "metal"
+   },
+   "drop": [
+    1014
+   ],
+   "prop": 5
+  },
+  {
+   "model": "models/props/cs_office/chair_office.mdl",
+   "at": [
+    64.5147,
+    -44.6529,
+    -11.8518
+   ],
+   "yaw": 200.0,
+   "scale": 1.0,
+   "size": 0.916,
+   "stretch": 1.35,
+   "stand_in": "lib/kenney_furniture-kit_chairDesk",
+   "phys": {
+    "health": 0.0,
+    "kind": "furniture",
+    "mass": 12.0,
+    "material": "metal"
+   },
+   "drop": [
+    1015
+   ],
+   "prop": 6
+  },
+  {
+   "model": "models/props/cs_office/file_cabinet1_group.mdl",
+   "at": [
+    58.1767,
+    -44.792,
+    -9.202
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.0689,
+   "stretch": 2.5,
+   "stand_in": "lib/dm_filecabinetlow",
+   "phys": {
+    "health": 0.0,
+    "kind": "furniture",
+    "mass": 45.0,
+    "material": "metal"
+   },
+   "drop": [
+    1016
+   ],
+   "prop": 7
+  },
+  {
+   "model": "models/props/cs_office/computer_monitor.mdl",
+   "at": [
+    61.7792,
+    -44.3103,
+    -10.5537
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.4346,
+   "stretch": 1.35,
+   "stand_in": "lib/dm_controlmonitor",
+   "phys": {
+    "health": 15.0,
+    "kind": "debris",
+    "mass": 10.0,
+    "material": "glass"
+   },
+   "drop": [
+    1017
+   ],
+   "prop": 8
+  },
+  {
+   "model": "models/props/cs_office/computer_caseb.mdl",
+   "at": [
+    61.427,
+    -44.7502,
+    -10.0624
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.5115,
+   "stretch": 1.35,
+   "stand_in": "lib/dm_drivecase",
+   "phys": {
+    "health": 0.0,
+    "kind": "debris",
+    "mass": 4.0,
+    "material": "plastic"
+   },
+   "drop": [
+    1018
+   ],
+   "prop": 9
+  },
+  {
+   "model": "models/props/cs_office/projector_remote.mdl",
+   "at": [
+    61.8752,
+    -44.3157,
+    -10.2723
+   ],
+   "yaw": 408.0,
+   "scale": 1.0,
+   "size": 0.145,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_filmstrip_projector_8mm",
+   "phys": {
+    "health": 0.0,
+    "kind": "generic",
+    "mass": 1.0,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 12
+  },
+  {
+   "model": "models/props/cs_office/table_coffee.mdl",
+   "at": [
+    65.2272,
+    -44.7675,
+    -18.1356
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.179,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_CoffeeTable_01",
+   "phys": {
+    "health": 80.0,
+    "kind": "furniture",
+    "mass": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    1051
+   ],
+   "prop": 13
+  },
+  {
+   "model": "models/props/cs_office/trash_can.mdl",
+   "at": [
+    58.0933,
+    -44.7692,
+    -10.0812
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.427,
+   "stretch": 1.15,
+   "stand_in": "lib/kenney_furniture-kit_trashcan",
+   "phys": {
+    "health": 0.0,
+    "kind": "debris",
+    "mass": 12.0,
+    "material": "metal"
+   },
+   "drop": [
+    1052
+   ],
+   "prop": 14
+  },
+  {
+   "model": "models/props/cs_office/table_coffee.mdl",
+   "at": [
+    66.5988,
+    -44.7675,
+    -18.1356
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.179,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_CoffeeTable_01",
+   "phys": {
+    "health": 80.0,
+    "kind": "furniture",
+    "mass": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    1054
+   ],
+   "prop": 16
+  },
+  {
+   "model": "models/props/cs_office/table_coffee.mdl",
+   "at": [
+    66.5988,
+    -44.7675,
+    -17.3736
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.179,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_CoffeeTable_01",
+   "phys": {
+    "health": 80.0,
+    "kind": "furniture",
+    "mass": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    1055
+   ],
+   "prop": 17
+  },
+  {
+   "model": "models/props/cs_office/table_coffee.mdl",
+   "at": [
+    65.2272,
+    -44.7675,
+    -17.3736
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.179,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_CoffeeTable_01",
+   "phys": {
+    "health": 80.0,
+    "kind": "furniture",
+    "mass": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    1056
+   ],
+   "prop": 18
+  },
+  {
+   "model": "models/props_c17/furniturecouch001a.mdl",
+   "at": [
+    64.4864,
+    -44.8416,
+    -19.6983
+   ],
+   "yaw": 303.0,
+   "scale": 1.0,
+   "size": 1.6506,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "health": 120.0,
+    "kind": "furniture",
+    "mass": 55.0,
+    "material": "wood"
+   },
+   "drop": [
+    1089
+   ],
+   "prop": 20
+  },
+  {
+   "model": "models/props_c17/furniturecouch001a.mdl",
+   "at": [
+    66.9244,
+    -44.8416,
+    -19.925
+   ],
+   "yaw": 252.0,
+   "scale": 1.0,
+   "size": 1.6506,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "health": 120.0,
+    "kind": "furniture",
+    "mass": 55.0,
+    "material": "wood"
+   },
+   "drop": [
+    1090
+   ],
+   "prop": 21
+  },
+  {
+   "model": "models/props_interiors/furniture_couch01a.mdl",
+   "at": [
+    68.561,
+    -44.8528,
+    -18.669
+   ],
+   "yaw": 202.0,
+   "scale": 1.0,
+   "size": 1.5807,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_Sofa_01",
+   "phys": {
+    "health": 120.0,
+    "kind": "furniture",
+    "mass": 55.0,
+    "material": "wood"
+   },
+   "drop": [
+    1091,
+    1092,
+    1093,
+    1094,
+    1095,
+    1096,
+    1097,
+    1098,
+    1099,
+    1100,
+    1101,
+    1102,
+    1103,
+    1104,
+    1105,
+    1106,
+    1107,
+    1108
+   ],
+   "prop": 22
+  },
+  {
+   "model": "models/props_interiors/furniture_couch01a.mdl",
+   "at": [
+    68.6181,
+    -44.8528,
+    -16.764
+   ],
+   "yaw": 154.0,
+   "scale": 1.0,
+   "size": 1.5807,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_Sofa_01",
+   "phys": {
+    "health": 120.0,
+    "kind": "furniture",
+    "mass": 55.0,
+    "material": "wood"
+   },
+   "drop": [
+    1109,
+    1110,
+    1111,
+    1112,
+    1113,
+    1114,
+    1115,
+    1116,
+    1117,
+    1118,
+    1119,
+    1120,
+    1121,
+    1122,
+    1123,
+    1124,
+    1125,
+    1126
+   ],
+   "prop": 23
+  },
+  {
+   "model": "models/props_interiors/furniture_couch02a.mdl",
+   "at": [
+    66.9419,
+    -44.8391,
+    -15.6963
+   ],
+   "yaw": 106.0,
+   "scale": 1.0,
+   "size": 0.89,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "health": 120.0,
+    "kind": "furniture",
+    "mass": 55.0,
+    "material": "wood"
+   },
+   "drop": [
+    1127
+   ],
+   "prop": 24
+  },
+  {
+   "model": "models/props_interiors/furniture_couch02a.mdl",
+   "at": [
+    64.7317,
+    -44.8391,
+    -15.6011
+   ],
+   "yaw": 79.0,
+   "scale": 1.0,
+   "size": 0.89,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "health": 120.0,
+    "kind": "furniture",
+    "mass": 55.0,
+    "material": "wood"
+   },
+   "drop": [
+    1128
+   ],
+   "prop": 25
+  },
+  {
+   "model": "models/props_interiors/furniture_couch02a.mdl",
+   "at": [
+    59.9504,
+    -44.8391,
+    -4.8569
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.89,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "health": 120.0,
+    "kind": "furniture",
+    "mass": 55.0,
+    "material": "wood"
+   },
+   "drop": [
+    1129
+   ],
+   "prop": 26
+  },
+  {
+   "model": "models/props/cs_office/computer_keyboard.mdl",
+   "at": [
+    61.5315,
+    -44.3103,
+    -10.5537
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.5264,
+   "stretch": 2.5,
+   "stand_in": "lib/dm_keyboard",
+   "phys": {
+    "health": 0.0,
+    "kind": "debris",
+    "mass": 4.0,
+    "material": "plastic"
+   },
+   "drop": [
+    1130
+   ],
+   "prop": 27
+  },
+  {
+   "model": "models/props/cs_office/computer_mouse.mdl",
+   "at": [
+    61.5686,
+    -44.3103,
+    -10.264
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.1083,
+   "stand_in": "lib/kenney_furniture-kit_computerMouse",
+   "phys": {
+    "health": 0.0,
+    "kind": "debris",
+    "mass": 4.0,
+    "material": "plastic"
+   },
+   "drop": [],
+   "prop": 28
+  },
+  {
+   "model": "models/props/cs_office/projector.mdl",
+   "at": [
+    61.5605,
+    -44.3105,
+    -10.9553
+   ],
+   "yaw": 360.0,
+   "scale": 1.0,
+   "size": 0.4298,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_filmstrip_projector_8mm",
+   "phys": {
+    "health": 0.0,
+    "kind": "generic",
+    "mass": 2.3,
+    "material": "other"
+   },
+   "drop": [
+    1131
+   ],
+   "prop": 29
   }
  ]
 }

@@ -1556,14 +1556,14 @@
   }
  ],
  "collision": {
-  "hull_count": 778,
+  "hull_count": 990,
   "hull_offset": 2254540,
-  "displacement_vertex_offset": 2344352,
+  "displacement_vertex_offset": 2365552,
   "displacement_vertex_count": 19679,
-  "displacement_index_offset": 2580500,
+  "displacement_index_offset": 2601700,
   "displacement_index_count": 112128,
   "playerclip_hulls": 2,
-  "prop_hulls": 2,
+  "prop_hulls": 214,
   "hull_kinds": {
    "clip": [
     0,
@@ -1600,7 +1600,8 @@
     324,
     325
    ]
-  }
+  },
+  "stock_prop_hulls": 214
  },
  "skybox": null,
  "static_props": {
@@ -2587,6 +2588,1327 @@
     -1641.4
    ],
    "yaw": -180.0
+  }
+ ],
+ "phys_props": [
+  {
+   "model": "models/props/de_dust/grainbasket01c.mdl",
+   "at": [
+    -20.1922,
+    8.5483,
+    -21.9447
+   ],
+   "yaw": 25.92,
+   "angles": [
+    0.01,
+    25.92,
+    0.0
+   ],
+   "scale": 1.0,
+   "size": 0.6658,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_cement_bag",
+   "phys": {
+    "health": 20.0,
+    "kind": "debris",
+    "mass": 4.0,
+    "material": "wood"
+   },
+   "drop": [
+    776
+   ],
+   "prop": 0
+  },
+  {
+   "model": "models/props_c17/oildrum001.mdl",
+   "at": [
+    -10.8966,
+    8.8596,
+    -23.4696
+   ],
+   "yaw": 270.14,
+   "angles": [
+    -11.37,
+    270.14,
+    -90.0
+   ],
+   "scale": 1.0,
+   "size": 0.8512,
+   "skin": 1,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "health": 0.0,
+    "kind": "barrel",
+    "mass": 40.0,
+    "material": "metal"
+   },
+   "drop": [
+    777
+   ],
+   "prop": 1
+  },
+  {
+   "model": "models/props_c17/oildrum001.mdl",
+   "at": [
+    -9.2387,
+    8.5405,
+    -23.0177
+   ],
+   "yaw": 228.08,
+   "angles": [
+    0.06,
+    228.08,
+    0.08
+   ],
+   "scale": 1.0,
+   "size": 0.8512,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "health": 0.0,
+    "kind": "barrel",
+    "mass": 40.0,
+    "material": "metal"
+   },
+   "drop": [
+    778
+   ],
+   "prop": 2
+  },
+  {
+   "model": "models/props_c17/oildrum001.mdl",
+   "at": [
+    -8.9236,
+    8.5408,
+    -22.4118
+   ],
+   "yaw": 40.08,
+   "angles": [
+    -0.1,
+    40.08,
+    -0.02
+   ],
+   "scale": 1.0,
+   "size": 0.8512,
+   "skin": 1,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "health": 0.0,
+    "kind": "barrel",
+    "mass": 40.0,
+    "material": "metal"
+   },
+   "drop": [
+    779
+   ],
+   "prop": 3
+  },
+  {
+   "model": "models/props_c17/oildrum001.mdl",
+   "at": [
+    -2.4784,
+    8.5344,
+    -15.6972
+   ],
+   "yaw": 61.98,
+   "angles": [
+    -0.08,
+    61.98,
+    0.06
+   ],
+   "scale": 1.0,
+   "size": 0.8512,
+   "skin": 1,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "health": 0.0,
+    "kind": "barrel",
+    "mass": 40.0,
+    "material": "metal"
+   },
+   "drop": [
+    780
+   ],
+   "prop": 4
+  },
+  {
+   "model": "models/props_c17/oildrum001.mdl",
+   "at": [
+    2.286,
+    9.2202,
+    -23.9916
+   ],
+   "yaw": 320.15,
+   "angles": [
+    -3.07,
+    320.15,
+    4.66
+   ],
+   "scale": 1.0,
+   "size": 0.8512,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "health": 0.0,
+    "kind": "barrel",
+    "mass": 40.0,
+    "material": "metal"
+   },
+   "drop": [
+    781
+   ],
+   "prop": 5
+  },
+  {
+   "model": "models/props_c17/oildrum001.mdl",
+   "at": [
+    3.048,
+    9.2202,
+    -24.0901
+   ],
+   "yaw": 165.85,
+   "angles": [
+    -0.54,
+    165.85,
+    0.3
+   ],
+   "scale": 1.0,
+   "size": 0.8512,
+   "skin": 1,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "health": 0.0,
+    "kind": "barrel",
+    "mass": 40.0,
+    "material": "metal"
+   },
+   "drop": [
+    782
+   ],
+   "prop": 6
+  },
+  {
+   "model": "models/props_junk/garbage_plasticbottle001a.mdl",
+   "at": [
+    11.2692,
+    5.8463,
+    -7.0235
+   ],
+   "yaw": 305.39,
+   "angles": [
+    10.46,
+    305.39,
+    119.98
+   ],
+   "scale": 1.0,
+   "size": 0.4681,
+   "stand_in": "lib/dm_plasticbottle",
+   "phys": {
+    "health": 1.0,
+    "kind": "debris",
+    "mass": 1.0,
+    "material": "glass"
+   },
+   "drop": [
+    783
+   ],
+   "prop": 7
+  },
+  {
+   "model": "models/props_junk/plasticcrate01a.mdl",
+   "at": [
+    11.0399,
+    5.8689,
+    -8.0312
+   ],
+   "yaw": 46.61,
+   "angles": [
+    -12.71,
+    46.61,
+    -9.67
+   ],
+   "scale": 1.0,
+   "size": 0.4952,
+   "stand_in": "lib/ph_plastic_crate_02",
+   "phys": {
+    "health": 0.0,
+    "kind": "crate",
+    "mass": 3.0,
+    "material": "plastic"
+   },
+   "drop": [
+    784
+   ],
+   "prop": 8
+  },
+  {
+   "model": "models/props_c17/oildrum001.mdl",
+   "at": [
+    -10.668,
+    6.096,
+    13.1826
+   ],
+   "yaw": 61.76,
+   "angles": [
+    2.14,
+    61.76,
+    1.21
+   ],
+   "scale": 1.0,
+   "size": 0.8512,
+   "skin": 4,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "health": 0.0,
+    "kind": "barrel",
+    "mass": 40.0,
+    "material": "metal"
+   },
+   "drop": [
+    785
+   ],
+   "prop": 9
+  },
+  {
+   "model": "models/props_c17/oildrum001.mdl",
+   "at": [
+    -9.3726,
+    6.096,
+    13.1064
+   ],
+   "yaw": 59.65,
+   "angles": [
+    -1.45,
+    59.65,
+    -1.1
+   ],
+   "scale": 1.0,
+   "size": 0.8512,
+   "skin": 1,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "health": 0.0,
+    "kind": "barrel",
+    "mass": 40.0,
+    "material": "metal"
+   },
+   "drop": [
+    786
+   ],
+   "prop": 10
+  },
+  {
+   "model": "models/props_c17/oildrum001.mdl",
+   "at": [
+    -0.683,
+    6.477,
+    5.4864
+   ],
+   "yaw": 359.87,
+   "angles": [
+    -33.91,
+    359.87,
+    90.18
+   ],
+   "scale": 1.0,
+   "size": 0.8512,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "health": 0.0,
+    "kind": "barrel",
+    "mass": 40.0,
+    "material": "metal"
+   },
+   "drop": [
+    787
+   ],
+   "prop": 11
+  },
+  {
+   "model": "models/props_junk/plasticbucket001a.mdl",
+   "at": [
+    -0.0605,
+    6.207,
+    5.0212
+   ],
+   "yaw": 276.09,
+   "angles": [
+    -21.67,
+    276.09,
+    89.64
+   ],
+   "scale": 1.0,
+   "size": 0.4273,
+   "stand_in": "lib/ph_wooden_bucket_01",
+   "phys": {
+    "health": 0.0,
+    "kind": "debris",
+    "mass": 3.0,
+    "material": "metal"
+   },
+   "drop": [
+    788
+   ],
+   "prop": 12
+  },
+  {
+   "model": "models/props_junk/plasticcrate01a.mdl",
+   "at": [
+    0.2716,
+    6.1823,
+    4.572
+   ],
+   "yaw": 320.35,
+   "angles": [
+    89.15,
+    320.35,
+    44.08
+   ],
+   "scale": 1.0,
+   "size": 0.4952,
+   "stand_in": "lib/ph_plastic_crate_02",
+   "phys": {
+    "health": 0.0,
+    "kind": "crate",
+    "mass": 3.0,
+    "material": "plastic"
+   },
+   "drop": [
+    789
+   ],
+   "prop": 13
+  },
+  {
+   "model": "models/props_junk/garbage_metalcan002a.mdl",
+   "at": [
+    0.5534,
+    6.1723,
+    4.191
+   ],
+   "yaw": 185.65,
+   "angles": [
+    -25.83,
+    185.65,
+    -90.15
+   ],
+   "scale": 1.0,
+   "size": 0.1511,
+   "skin": 1,
+   "stand_in": "lib/ph_can_rusted",
+   "phys": {
+    "health": 0.0,
+    "kind": "debris",
+    "mass": 3.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 14
+  },
+  {
+   "model": "models/props_junk/garbage_plasticbottle001a.mdl",
+   "at": [
+    0.5101,
+    6.0452,
+    5.1054
+   ],
+   "yaw": 97.34,
+   "angles": [
+    68.01,
+    97.34,
+    90.46
+   ],
+   "scale": 1.0,
+   "size": 0.4681,
+   "stand_in": "lib/dm_plasticbottle",
+   "phys": {
+    "health": 1.0,
+    "kind": "debris",
+    "mass": 1.0,
+    "material": "glass"
+   },
+   "drop": [
+    790
+   ],
+   "prop": 15
+  },
+  {
+   "model": "models/props_junk/garbage_milkcarton002a.mdl",
+   "at": [
+    -0.2519,
+    6.0432,
+    4.7229
+   ],
+   "yaw": 93.29,
+   "angles": [
+    0.1,
+    93.29,
+    89.75
+   ],
+   "scale": 1.0,
+   "size": 0.3331,
+   "stretch": 1.35,
+   "stand_in": "lib/dm_milkcarton",
+   "phys": {
+    "health": 10.0,
+    "kind": "crate",
+    "mass": 4.0,
+    "material": "other"
+   },
+   "drop": [
+    791
+   ],
+   "prop": 16
+  },
+  {
+   "model": "models/props_junk/plasticcrate01a.mdl",
+   "at": [
+    -1.8288,
+    6.1542,
+    23.7744
+   ],
+   "yaw": 131.01,
+   "angles": [
+    -2.34,
+    131.01,
+    0.42
+   ],
+   "scale": 1.0,
+   "size": 0.4952,
+   "stand_in": "lib/ph_plastic_crate_02",
+   "phys": {
+    "health": 0.0,
+    "kind": "crate",
+    "mass": 3.0,
+    "material": "plastic"
+   },
+   "drop": [
+    792
+   ],
+   "prop": 17
+  },
+  {
+   "model": "models/props_junk/garbage_metalcan002a.mdl",
+   "at": [
+    -1.8288,
+    6.1193,
+    21.336
+   ],
+   "yaw": 99.04,
+   "angles": [
+    67.63,
+    99.04,
+    -88.61
+   ],
+   "scale": 1.0,
+   "size": 0.1511,
+   "skin": 1,
+   "stand_in": "lib/ph_can_rusted",
+   "phys": {
+    "health": 0.0,
+    "kind": "debris",
+    "mass": 3.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 18
+  },
+  {
+   "model": "models/props_junk/garbage_plasticbottle001a.mdl",
+   "at": [
+    -3.048,
+    6.0811,
+    23.7744
+   ],
+   "yaw": 24.88,
+   "angles": [
+    31.81,
+    24.88,
+    -85.01
+   ],
+   "scale": 1.0,
+   "size": 0.4681,
+   "stand_in": "lib/dm_plasticbottle",
+   "phys": {
+    "health": 1.0,
+    "kind": "debris",
+    "mass": 1.0,
+    "material": "glass"
+   },
+   "drop": [
+    793
+   ],
+   "prop": 19
+  },
+  {
+   "model": "models/props_junk/plasticbucket001a.mdl",
+   "at": [
+    -3.0479,
+    6.1757,
+    21.3279
+   ],
+   "yaw": 266.34,
+   "angles": [
+    20.76,
+    266.34,
+    84.12
+   ],
+   "scale": 1.0,
+   "size": 0.4273,
+   "stand_in": "lib/ph_wooden_bucket_01",
+   "phys": {
+    "health": 0.0,
+    "kind": "debris",
+    "mass": 3.0,
+    "material": "metal"
+   },
+   "drop": [
+    794
+   ],
+   "prop": 20
+  },
+  {
+   "model": "models/props_junk/garbage_milkcarton002a.mdl",
+   "at": [
+    -2.6106,
+    6.0686,
+    24.4685
+   ],
+   "yaw": 263.76,
+   "angles": [
+    0.53,
+    263.76,
+    -94.46
+   ],
+   "scale": 1.0,
+   "size": 0.3331,
+   "stand_in": "lib/dm_milkcarton",
+   "phys": {
+    "health": 10.0,
+    "kind": "crate",
+    "mass": 4.0,
+    "material": "other"
+   },
+   "drop": [
+    795
+   ],
+   "prop": 21
+  },
+  {
+   "model": "models/props_junk/plasticcrate01a.mdl",
+   "at": [
+    -2.4384,
+    6.2478,
+    21.9456
+   ],
+   "yaw": 194.59,
+   "angles": [
+    81.65,
+    194.59,
+    21.27
+   ],
+   "scale": 1.0,
+   "size": 0.4952,
+   "skin": 1,
+   "stand_in": "lib/ph_plastic_crate_02",
+   "phys": {
+    "health": 0.0,
+    "kind": "crate",
+    "mass": 3.0,
+    "material": "plastic"
+   },
+   "drop": [
+    796
+   ],
+   "prop": 22
+  },
+  {
+   "model": "models/props_junk/garbage_metalcan002a.mdl",
+   "at": [
+    -4.2672,
+    6.1242,
+    21.336
+   ],
+   "yaw": 146.3,
+   "angles": [
+    -22.93,
+    146.3,
+    -89.79
+   ],
+   "scale": 1.0,
+   "size": 0.1511,
+   "skin": 1,
+   "stand_in": "lib/ph_can_rusted",
+   "phys": {
+    "health": 0.0,
+    "kind": "debris",
+    "mass": 3.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 23
+  },
+  {
+   "model": "models/props/de_dust/grainbasket01a.mdl",
+   "at": [
+    -20.8025,
+    8.5315,
+    -21.8696
+   ],
+   "yaw": 345.0,
+   "scale": 1.0,
+   "size": 0.8578,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_compost_bag_02",
+   "phys": {
+    "health": 20.0,
+    "kind": "debris",
+    "mass": 4.0,
+    "material": "wood"
+   },
+   "drop": [
+    910
+   ],
+   "prop": 124
+  },
+  {
+   "model": "models/props/de_dust/grainbasket01a.mdl",
+   "at": [
+    -21.4121,
+    8.5315,
+    -22.3268
+   ],
+   "yaw": 345.0,
+   "scale": 1.0,
+   "size": 0.8578,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_compost_bag_02",
+   "phys": {
+    "health": 20.0,
+    "kind": "debris",
+    "mass": 4.0,
+    "material": "wood"
+   },
+   "drop": [
+    911
+   ],
+   "prop": 125
+  },
+  {
+   "model": "models/props/de_dust/grainbasket01a.mdl",
+   "at": [
+    -21.548,
+    8.5315,
+    -23.2385
+   ],
+   "yaw": 345.0,
+   "scale": 1.0,
+   "size": 0.8578,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_compost_bag_02",
+   "phys": {
+    "health": 20.0,
+    "kind": "debris",
+    "mass": 4.0,
+    "material": "wood"
+   },
+   "drop": [
+    912
+   ],
+   "prop": 126
+  },
+  {
+   "model": "models/props/de_dust/grainbasket01a.mdl",
+   "at": [
+    -20.8622,
+    8.5315,
+    -23.0861
+   ],
+   "yaw": 345.0,
+   "scale": 1.0,
+   "size": 0.8578,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_compost_bag_02",
+   "phys": {
+    "health": 20.0,
+    "kind": "debris",
+    "mass": 4.0,
+    "material": "wood"
+   },
+   "drop": [
+    913
+   ],
+   "prop": 127
+  },
+  {
+   "model": "models/props/de_dust/grainbasket01a.mdl",
+   "at": [
+    -20.1764,
+    8.5315,
+    -23.2385
+   ],
+   "yaw": 345.0,
+   "scale": 1.0,
+   "size": 0.8578,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_compost_bag_02",
+   "phys": {
+    "health": 20.0,
+    "kind": "debris",
+    "mass": 4.0,
+    "material": "wood"
+   },
+   "drop": [
+    914
+   ],
+   "prop": 128
+  },
+  {
+   "model": "models/props/de_dust/grainbasket01b.mdl",
+   "at": [
+    -20.4977,
+    8.5315,
+    -22.5554
+   ],
+   "yaw": 345.0,
+   "scale": 1.0,
+   "size": 0.842,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_compost_bag_02",
+   "phys": {
+    "health": 20.0,
+    "kind": "debris",
+    "mass": 4.0,
+    "material": "wood"
+   },
+   "drop": [
+    915
+   ],
+   "prop": 129
+  },
+  {
+   "model": "models/props/de_dust/grainbasket01b.mdl",
+   "at": [
+    -14.9261,
+    8.5398,
+    -20.1193
+   ],
+   "yaw": 345.0,
+   "scale": 1.0,
+   "size": 0.842,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_compost_bag_02",
+   "phys": {
+    "health": 20.0,
+    "kind": "debris",
+    "mass": 4.0,
+    "material": "wood"
+   },
+   "drop": [
+    916
+   ],
+   "prop": 130
+  },
+  {
+   "model": "models/props/de_dust/grainbasket01b.mdl",
+   "at": [
+    -15.3833,
+    8.5398,
+    -20.8051
+   ],
+   "yaw": 345.0,
+   "scale": 1.0,
+   "size": 0.842,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_compost_bag_02",
+   "phys": {
+    "health": 20.0,
+    "kind": "debris",
+    "mass": 4.0,
+    "material": "wood"
+   },
+   "drop": [
+    917
+   ],
+   "prop": 131
+  },
+  {
+   "model": "models/props/de_dust/du_crate_64x64.mdl",
+   "at": [
+    -13.6309,
+    9.7536,
+    -23.7416
+   ],
+   "yaw": 358.5,
+   "scale": 1.0,
+   "size": 1.2545,
+   "skin": 7,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "health": 80.0,
+    "kind": "crate",
+    "mass": 60.0,
+    "material": "wood"
+   },
+   "drop": [
+    918
+   ],
+   "prop": 132
+  },
+  {
+   "model": "models/props/de_dust/du_crate_64x64.mdl",
+   "at": [
+    -12.3353,
+    9.7536,
+    -23.7035
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.2545,
+   "skin": 7,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "health": 80.0,
+    "kind": "crate",
+    "mass": 60.0,
+    "material": "wood"
+   },
+   "drop": [
+    919
+   ],
+   "prop": 133
+  },
+  {
+   "model": "models/props/de_dust/du_crate_64x64.mdl",
+   "at": [
+    -12.3734,
+    8.5344,
+    -23.7416
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.2545,
+   "skin": 7,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "health": 80.0,
+    "kind": "crate",
+    "mass": 60.0,
+    "material": "wood"
+   },
+   "drop": [
+    920
+   ],
+   "prop": 134
+  },
+  {
+   "model": "models/props/de_dust/du_crate_64x64.mdl",
+   "at": [
+    -13.6309,
+    8.5344,
+    -23.7416
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.2545,
+   "skin": 7,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "health": 80.0,
+    "kind": "crate",
+    "mass": 60.0,
+    "material": "wood"
+   },
+   "drop": [
+    921
+   ],
+   "prop": 135
+  },
+  {
+   "model": "models/props/de_dust/grainbasket01b.mdl",
+   "at": [
+    -10.2869,
+    8.5398,
+    -16.9166
+   ],
+   "yaw": 345.0,
+   "scale": 1.0,
+   "size": 0.842,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_compost_bag_02",
+   "phys": {
+    "health": 20.0,
+    "kind": "debris",
+    "mass": 4.0,
+    "material": "wood"
+   },
+   "drop": [
+    922
+   ],
+   "prop": 136
+  },
+  {
+   "model": "models/props/de_dust/grainbasket01b.mdl",
+   "at": [
+    -11.6585,
+    8.5398,
+    -16.9928
+   ],
+   "yaw": 345.0,
+   "scale": 1.0,
+   "size": 0.842,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_compost_bag_02",
+   "phys": {
+    "health": 20.0,
+    "kind": "debris",
+    "mass": 4.0,
+    "material": "wood"
+   },
+   "drop": [
+    923
+   ],
+   "prop": 137
+  },
+  {
+   "model": "models/props/de_dust/du_crate_64x64.mdl",
+   "at": [
+    -5.3394,
+    8.5344,
+    -17.0776
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.2545,
+   "skin": 7,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "health": 80.0,
+    "kind": "crate",
+    "mass": 60.0,
+    "material": "wood"
+   },
+   "drop": [
+    924
+   ],
+   "prop": 138
+  },
+  {
+   "model": "models/props/de_dust/du_crate_64x64.mdl",
+   "at": [
+    -5.187,
+    8.5344,
+    -18.4492
+   ],
+   "yaw": 345.0,
+   "scale": 1.0,
+   "size": 1.2545,
+   "skin": 7,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "health": 80.0,
+    "kind": "crate",
+    "mass": 60.0,
+    "material": "wood"
+   },
+   "drop": [
+    925
+   ],
+   "prop": 139
+  },
+  {
+   "model": "models/props/de_dust/du_crate_64x64.mdl",
+   "at": [
+    -1.6818,
+    8.5344,
+    -17.992
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.2545,
+   "skin": 7,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "health": 80.0,
+    "kind": "crate",
+    "mass": 60.0,
+    "material": "wood"
+   },
+   "drop": [
+    926
+   ],
+   "prop": 140
+  },
+  {
+   "model": "models/props/de_dust/du_crate_64x64.mdl",
+   "at": [
+    0.6858,
+    6.4716,
+    -14.5542
+   ],
+   "yaw": 0.0,
+   "angles": [
+    0.0,
+    0.0,
+    15.0
+   ],
+   "scale": 1.0,
+   "size": 1.2545,
+   "skin": 7,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "health": 80.0,
+    "kind": "crate",
+    "mass": 60.0,
+    "material": "wood"
+   },
+   "drop": [
+    951
+   ],
+   "prop": 146
+  },
+  {
+   "model": "models/props/de_dust/du_crate_96x96.mdl",
+   "at": [
+    -11.7843,
+    4.2672,
+    -14.9086
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.8762,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "health": 80.0,
+    "kind": "crate",
+    "mass": 60.0,
+    "material": "wood"
+   },
+   "drop": [
+    952
+   ],
+   "prop": 147
+  },
+  {
+   "model": "models/props/de_dust/du_crate_96x96.mdl",
+   "at": [
+    -13.6132,
+    3.81,
+    -14.9086
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.8762,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "health": 80.0,
+    "kind": "crate",
+    "mass": 60.0,
+    "material": "wood"
+   },
+   "drop": [
+    953
+   ],
+   "prop": 148
+  },
+  {
+   "model": "models/props/de_dust/du_crate_64x64.mdl",
+   "at": [
+    -13.8418,
+    5.6388,
+    -15.1372
+   ],
+   "yaw": 10.0,
+   "scale": 1.0,
+   "size": 1.2545,
+   "skin": 7,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "health": 80.0,
+    "kind": "crate",
+    "mass": 60.0,
+    "material": "wood"
+   },
+   "drop": [
+    954
+   ],
+   "prop": 149
+  },
+  {
+   "model": "models/props/de_dust/du_crate_96x96.mdl",
+   "at": [
+    -23.1648,
+    3.6576,
+    -14.7066
+   ],
+   "yaw": 36.5,
+   "scale": 1.0,
+   "size": 1.8762,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "health": 80.0,
+    "kind": "crate",
+    "mass": 60.0,
+    "material": "wood"
+   },
+   "drop": [
+    955
+   ],
+   "prop": 150
+  },
+  {
+   "model": "models/props/de_dust/du_crate_96x96.mdl",
+   "at": [
+    -27.7315,
+    3.6576,
+    -13.101
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.8762,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "health": 80.0,
+    "kind": "crate",
+    "mass": 60.0,
+    "material": "wood"
+   },
+   "drop": [
+    956
+   ],
+   "prop": 151
+  },
+  {
+   "model": "models/props/de_dust/du_crate_64x64.mdl",
+   "at": [
+    -28.0363,
+    5.4864,
+    -13.4058
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.2545,
+   "skin": 7,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "health": 80.0,
+    "kind": "crate",
+    "mass": 60.0,
+    "material": "wood"
+   },
+   "drop": [
+    957
+   ],
+   "prop": 152
+  },
+  {
+   "model": "models/props/de_dust/du_crate_64x64.mdl",
+   "at": [
+    -26.4361,
+    3.6576,
+    -8.2243
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.2545,
+   "skin": 7,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "health": 80.0,
+    "kind": "crate",
+    "mass": 60.0,
+    "material": "wood"
+   },
+   "drop": [
+    958
+   ],
+   "prop": 153
+  },
+  {
+   "model": "models/props/de_dust/du_crate_64x64.mdl",
+   "at": [
+    -26.4361,
+    4.8768,
+    -8.2243
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.2545,
+   "skin": 7,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "health": 80.0,
+    "kind": "crate",
+    "mass": 60.0,
+    "material": "wood"
+   },
+   "drop": [
+    959
+   ],
+   "prop": 154
+  },
+  {
+   "model": "models/props/de_dust/du_crate_96x96.mdl",
+   "at": [
+    -16.1544,
+    6.0906,
+    11.2776
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.8762,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "health": 80.0,
+    "kind": "crate",
+    "mass": 60.0,
+    "material": "wood"
+   },
+   "drop": [
+    981
+   ],
+   "prop": 156
+  },
+  {
+   "model": "models/props/de_dust/du_crate_96x96.mdl",
+   "at": [
+    -19.3548,
+    6.0906,
+    10.8966
+   ],
+   "yaw": 335.0,
+   "scale": 1.0,
+   "size": 1.8762,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "health": 80.0,
+    "kind": "crate",
+    "mass": 60.0,
+    "material": "wood"
+   },
+   "drop": [
+    982
+   ],
+   "prop": 157
+  },
+  {
+   "model": "models/props/de_dust/du_crate_96x96.mdl",
+   "at": [
+    -17.6784,
+    7.9194,
+    10.9728
+   ],
+   "yaw": 8.0,
+   "scale": 1.0,
+   "size": 1.8762,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "health": 80.0,
+    "kind": "crate",
+    "mass": 60.0,
+    "material": "wood"
+   },
+   "drop": [
+    983
+   ],
+   "prop": 158
   }
  ]
 }

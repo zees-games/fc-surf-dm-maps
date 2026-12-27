@@ -499,14 +499,14 @@
   }
  ],
  "collision": {
-  "hull_count": 4123,
+  "hull_count": 4124,
   "hull_offset": 6152668,
-  "displacement_vertex_offset": 6751160,
+  "displacement_vertex_offset": 6751260,
   "displacement_vertex_count": 0,
-  "displacement_index_offset": 6751160,
+  "displacement_index_offset": 6751260,
   "displacement_index_count": 0,
   "playerclip_hulls": 12,
-  "prop_hulls": 0,
+  "prop_hulls": 1,
   "hull_kinds": {
    "glass": [
     1,
@@ -940,7 +940,8 @@
     3928,
     3929
    ]
-  }
+  },
+  "stock_prop_hulls": 1
  },
  "skybox": null,
  "static_props": {
@@ -34143,6 +34144,72 @@
     -302.1
    ],
    "yaw": -90.0
+  }
+ ],
+ "phys_props": [
+  {
+   "model": "models/props_junk/watermelon01.mdl",
+   "at": [
+    13.716,
+    22.7179,
+    20.7264
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.308,
+   "stretch": 1.35,
+   "stand_in": "lib/dm_watermelon",
+   "phys": {
+    "health": 5.0,
+    "kind": "debris",
+    "mass": 4.0,
+    "material": "other"
+   },
+   "drop": [
+    4123
+   ],
+   "prop": 0
+  },
+  {
+   "model": "models/props/cs_italy/bananna.mdl",
+   "at": [
+    -193.8327,
+    25.8658,
+    0.0022
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.242,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_bananas",
+   "phys": {
+    "health": 0.0,
+    "kind": "generic",
+    "mass": 1.0,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 1
+  },
+  {
+   "model": "models/props/cs_italy/orange.mdl",
+   "at": [
+    6.0198,
+    -111.5387,
+    -0.0
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.1225,
+   "stand_in": "lib/dm_orange",
+   "phys": {
+    "health": 0.0,
+    "kind": "generic",
+    "mass": 1.0,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 2
   }
  ]
 }

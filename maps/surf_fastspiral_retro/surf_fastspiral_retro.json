@@ -1270,14 +1270,14 @@
   }
  ],
  "collision": {
-  "hull_count": 486,
+  "hull_count": 504,
   "hull_offset": 1571180,
-  "displacement_vertex_offset": 1624448,
+  "displacement_vertex_offset": 1626248,
   "displacement_vertex_count": 0,
-  "displacement_index_offset": 1624448,
+  "displacement_index_offset": 1626248,
   "displacement_index_count": 0,
   "playerclip_hulls": 1,
-  "prop_hulls": 0,
+  "prop_hulls": 18,
   "hull_kinds": {
    "sky": [
     0,
@@ -1336,7 +1336,8 @@
     461,
     462
    ]
-  }
+  },
+  "stock_prop_hulls": 18
  },
  "skybox": {
   "camera": [
@@ -8413,6 +8414,393 @@
     -1970.8
    ],
    "yaw": -112.5
+  }
+ ],
+ "phys_props": [
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -44.9866,
+    161.8487,
+    -41.2646
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "explode": {
+     "damage": 150.0,
+     "force": 12.0,
+     "radius": 6.0
+    },
+    "health": 25.0,
+    "kind": "barrel",
+    "mass": 45.0,
+    "material": "metal"
+   },
+   "drop": [
+    486
+   ],
+   "prop": 0
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -44.877,
+    161.8487,
+    -36.5187
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "explode": {
+     "damage": 150.0,
+     "force": 12.0,
+     "radius": 6.0
+    },
+    "health": 25.0,
+    "kind": "barrel",
+    "mass": 45.0,
+    "material": "metal"
+   },
+   "drop": [
+    487
+   ],
+   "prop": 1
+  },
+  {
+   "model": "models/props_c17/oildrum001.mdl",
+   "at": [
+    -72.1328,
+    -104.5411,
+    34.6615
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8512,
+   "skin": 5,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "health": 0.0,
+    "kind": "barrel",
+    "mass": 40.0,
+    "material": "metal"
+   },
+   "drop": [
+    488
+   ],
+   "prop": 2
+  },
+  {
+   "model": "models/props_c17/oildrum001.mdl",
+   "at": [
+    -77.1811,
+    -104.522,
+    35.2139
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8512,
+   "skin": 5,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "health": 0.0,
+    "kind": "barrel",
+    "mass": 40.0,
+    "material": "metal"
+   },
+   "drop": [
+    489
+   ],
+   "prop": 3
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -72.1424,
+    -103.6892,
+    34.6615
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "explode": {
+     "damage": 150.0,
+     "force": 12.0,
+     "radius": 6.0
+    },
+    "health": 25.0,
+    "kind": "barrel",
+    "mass": 45.0,
+    "material": "metal"
+   },
+   "drop": [
+    490
+   ],
+   "prop": 4
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -77.1906,
+    -103.6702,
+    35.2139
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "explode": {
+     "damage": 150.0,
+     "force": 12.0,
+     "radius": 6.0
+    },
+    "health": 25.0,
+    "kind": "barrel",
+    "mass": 45.0,
+    "material": "metal"
+   },
+   "drop": [
+    491
+   ],
+   "prop": 5
+  },
+  {
+   "model": "models/props_junk/cardboard_box001a.mdl",
+   "at": [
+    -76.2463,
+    -104.5376,
+    33.7116
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.7609,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_cardboard_box_01",
+   "phys": {
+    "health": 10.0,
+    "kind": "crate",
+    "mass": 4.0,
+    "material": "other"
+   },
+   "drop": [
+    492
+   ],
+   "prop": 6
+  },
+  {
+   "model": "models/props_junk/cardboard_box002a.mdl",
+   "at": [
+    -76.2463,
+    -104.5376,
+    34.4736
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.7609,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_cardboard_box_01",
+   "phys": {
+    "health": 10.0,
+    "kind": "crate",
+    "mass": 4.0,
+    "material": "other"
+   },
+   "drop": [
+    493
+   ],
+   "prop": 7
+  },
+  {
+   "model": "models/props_junk/cardboard_box001a.mdl",
+   "at": [
+    -76.2463,
+    -104.0613,
+    34.4736
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.7609,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_cardboard_box_01",
+   "phys": {
+    "health": 10.0,
+    "kind": "crate",
+    "mass": 4.0,
+    "material": "other"
+   },
+   "drop": [
+    494
+   ],
+   "prop": 8
+  },
+  {
+   "model": "models/props_junk/cardboard_box002a.mdl",
+   "at": [
+    -76.2463,
+    -104.0613,
+    33.7116
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.7609,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_cardboard_box_01",
+   "phys": {
+    "health": 10.0,
+    "kind": "crate",
+    "mass": 4.0,
+    "material": "other"
+   },
+   "drop": [
+    495
+   ],
+   "prop": 9
+  },
+  {
+   "model": "models/props_junk/cardboard_box002a.mdl",
+   "at": [
+    -76.2463,
+    -103.5851,
+    34.4736
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.7609,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_cardboard_box_01",
+   "phys": {
+    "health": 10.0,
+    "kind": "crate",
+    "mass": 4.0,
+    "material": "other"
+   },
+   "drop": [
+    496
+   ],
+   "prop": 10
+  },
+  {
+   "model": "models/props_junk/cardboard_box001a.mdl",
+   "at": [
+    -76.2463,
+    -103.5851,
+    33.7116
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.7609,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_cardboard_box_01",
+   "phys": {
+    "health": 10.0,
+    "kind": "crate",
+    "mass": 4.0,
+    "material": "other"
+   },
+   "drop": [
+    497
+   ],
+   "prop": 11
+  },
+  {
+   "model": "models/props_junk/wood_crate001a_damagedmax.mdl",
+   "at": [
+    56.8697,
+    235.3002,
+    42.688
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8284,
+   "stretch": 2.5,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "health": 80.0,
+    "kind": "crate",
+    "mass": 60.0,
+    "material": "wood"
+   },
+   "drop": [
+    498
+   ],
+   "prop": 12
+  },
+  {
+   "model": "models/props_junk/wood_crate001a_damagedmax.mdl",
+   "at": [
+    50.8118,
+    235.3002,
+    50.2322
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8284,
+   "skin": 1,
+   "stretch": 2.5,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "health": 80.0,
+    "kind": "crate",
+    "mass": 60.0,
+    "material": "wood"
+   },
+   "drop": [
+    499
+   ],
+   "prop": 13
+  },
+  {
+   "model": "models/props_c17/oildrum001.mdl",
+   "at": [
+    -46.8916,
+    113.5243,
+    4.2288
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8512,
+   "skin": 3,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "health": 0.0,
+    "kind": "barrel",
+    "mass": 40.0,
+    "material": "metal"
+   },
+   "drop": [
+    500
+   ],
+   "prop": 14
+  },
+  {
+   "model": "models/props_c17/oildrum001.mdl",
+   "at": [
+    -46.3538,
+    113.5243,
+    4.871
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8512,
+   "skin": 2,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "health": 0.0,
+    "kind": "barrel",
+    "mass": 40.0,
+    "material": "metal"
+   },
+   "drop": [
+    501
+   ],
+   "prop": 15
   }
  ]
 }

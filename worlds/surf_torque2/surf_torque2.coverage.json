@@ -139,5 +139,9 @@
   "surfaces_opaque": 0,
   "gameplay_lost": 11
  },
- "prop_fit": {}
+ "prop_fit": {},
+ "collision": {
+  "props_without_collision": 0,
+  "undrawn_collision": 3
+ }
 }

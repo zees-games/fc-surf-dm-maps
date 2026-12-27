@@ -1421,14 +1421,14 @@
   }
  ],
  "collision": {
-  "hull_count": 444,
+  "hull_count": 470,
   "hull_offset": 600780,
-  "displacement_vertex_offset": 645948,
+  "displacement_vertex_offset": 648548,
   "displacement_vertex_count": 289,
-  "displacement_index_offset": 649416,
+  "displacement_index_offset": 652016,
   "displacement_index_count": 1536,
   "playerclip_hulls": 11,
-  "prop_hulls": 6,
+  "prop_hulls": 32,
   "hull_kinds": {
    "glass": [
     5,
@@ -1507,7 +1507,8 @@
     170,
     171
    ]
-  }
+  },
+  "stock_prop_hulls": 32
  },
  "skybox": null,
  "static_props": {
@@ -4142,6 +4143,77 @@
     -424.9
    ],
    "yaw": -90.0
+  }
+ ],
+ "phys_props": [
+  {
+   "model": "models/props_junk/watermelon01.mdl",
+   "at": [
+    27.2796,
+    143.8759,
+    1.0372
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.308,
+   "stretch": 1.35,
+   "stand_in": "lib/dm_watermelon",
+   "phys": {
+    "health": 5.0,
+    "kind": "debris",
+    "mass": 4.0,
+    "material": "other"
+   },
+   "drop": [
+    438
+   ],
+   "prop": 3
+  },
+  {
+   "model": "models/props_junk/watermelon01.mdl",
+   "at": [
+    27.2796,
+    143.8759,
+    -1.0668
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.308,
+   "stretch": 1.35,
+   "stand_in": "lib/dm_watermelon",
+   "phys": {
+    "health": 5.0,
+    "kind": "debris",
+    "mass": 4.0,
+    "material": "other"
+   },
+   "drop": [
+    439
+   ],
+   "prop": 4
+  },
+  {
+   "model": "models/props/cs_office/offinspb.mdl",
+   "at": [
+    -254.0763,
+    216.5126,
+    -17.254
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.9073,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_hanging_picture_frame_02",
+   "phys": {
+    "health": 0.0,
+    "kind": "generic",
+    "mass": 1.6,
+    "material": "other"
+   },
+   "drop": [
+    440
+   ],
+   "prop": 12
   }
  ]
 }

@@ -1185,14 +1185,14 @@
   }
  ],
  "collision": {
-  "hull_count": 388,
+  "hull_count": 436,
   "hull_offset": 1002348,
-  "displacement_vertex_offset": 1040188,
+  "displacement_vertex_offset": 1044988,
   "displacement_vertex_count": 0,
-  "displacement_index_offset": 1040188,
+  "displacement_index_offset": 1044988,
   "displacement_index_count": 0,
   "playerclip_hulls": 0,
-  "prop_hulls": 0,
+  "prop_hulls": 48,
   "hull_kinds": {
    "glass": [
     30,
@@ -1222,7 +1222,8 @@
    "fence": [
     387
    ]
-  }
+  },
+  "stock_prop_hulls": 48
  },
  "skybox": null,
  "static_props": {
@@ -2485,6 +2486,100 @@
     14647.9
    ],
    "yaw": -90.0
+  }
+ ],
+ "phys_props": [
+  {
+   "model": "models/props_c17/oildrum001.mdl",
+   "at": [
+    -89.3064,
+    -85.344,
+    232.5624
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.824,
+   "stretch": 1.15,
+   "stand_in": "lib/ph_barrel_03",
+   "phys": {
+    "health": 0.0,
+    "kind": "barrel",
+    "mass": 40.0,
+    "material": "metal"
+   },
+   "drop": [
+    388
+   ],
+   "prop": 0
+  },
+  {
+   "model": "models/props_c17/oildrum001.mdl",
+   "at": [
+    -88.6968,
+    -85.344,
+    232.5624
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.824,
+   "stretch": 1.15,
+   "stand_in": "lib/ph_barrel_03",
+   "phys": {
+    "health": 0.0,
+    "kind": "barrel",
+    "mass": 40.0,
+    "material": "metal"
+   },
+   "drop": [
+    389
+   ],
+   "prop": 1
+  },
+  {
+   "model": "models/props_c17/oildrum001.mdl",
+   "at": [
+    89.3064,
+    -85.344,
+    232.5624
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.824,
+   "stretch": 1.15,
+   "stand_in": "lib/ph_barrel_03",
+   "phys": {
+    "health": 0.0,
+    "kind": "barrel",
+    "mass": 40.0,
+    "material": "metal"
+   },
+   "drop": [
+    390
+   ],
+   "prop": 2
+  },
+  {
+   "model": "models/props_c17/oildrum001.mdl",
+   "at": [
+    88.6968,
+    -85.344,
+    232.5624
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.824,
+   "stretch": 1.15,
+   "stand_in": "lib/ph_barrel_03",
+   "phys": {
+    "health": 0.0,
+    "kind": "barrel",
+    "mass": 40.0,
+    "material": "metal"
+   },
+   "drop": [
+    391
+   ],
+   "prop": 3
   }
  ]
 }

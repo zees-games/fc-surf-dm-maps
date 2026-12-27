@@ -849,14 +849,14 @@
   }
  ],
  "collision": {
-  "hull_count": 1174,
+  "hull_count": 1305,
   "hull_offset": 1244140,
-  "displacement_vertex_offset": 1371548,
+  "displacement_vertex_offset": 1384648,
   "displacement_vertex_count": 0,
-  "displacement_index_offset": 1371548,
+  "displacement_index_offset": 1384648,
   "displacement_index_count": 0,
   "playerclip_hulls": 0,
-  "prop_hulls": 0,
+  "prop_hulls": 131,
   "hull_kinds": {
    "glass": [
     0,
@@ -1129,7 +1129,8 @@
     1102,
     1163
    ]
-  }
+  },
+  "stock_prop_hulls": 131
  },
  "skybox": null,
  "static_props": {
@@ -6957,6 +6958,31 @@
     44.9
    ],
    "yaw": 22.5
+  }
+ ],
+ "phys_props": [
+  {
+   "model": "models/props/cs_office/trash_can_p7.mdl",
+   "at": [
+    53.0938,
+    35.8521,
+    44.6138
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.401,
+   "stretch": 1.15,
+   "stand_in": "lib/kenney_furniture-kit_trashcan",
+   "phys": {
+    "health": 0.0,
+    "kind": "debris",
+    "mass": 12.0,
+    "material": "metal"
+   },
+   "drop": [
+    1252
+   ],
+   "prop": 38
   }
  ]
 }

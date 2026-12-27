@@ -198,5 +198,9 @@
   "rescaled_upright": 1,
   "fits": 10,
   "unmeasured": 10
+ },
+ "collision": {
+  "props_without_collision": 1,
+  "undrawn_collision": 0
  }
 }

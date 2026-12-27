@@ -18,10 +18,10 @@
  },
  "collision": {
   "displacement_index_count": 4608,
-  "displacement_index_offset": 6905256,
+  "displacement_index_offset": 6961856,
   "displacement_vertex_count": 843,
-  "displacement_vertex_offset": 6895140,
-  "hull_count": 4488,
+  "displacement_vertex_offset": 6951740,
+  "hull_count": 5054,
   "hull_kinds": {
    "clip": [
     32,
@@ -502,7 +502,8 @@
   },
   "hull_offset": 6337140,
   "playerclip_hulls": 113,
-  "prop_hulls": 40
+  "prop_hulls": 606,
+  "stock_prop_hulls": 566
  },
  "id": "surf_fruits",
  "kind": "arena",

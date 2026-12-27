@@ -703,14 +703,14 @@
   }
  ],
  "collision": {
-  "hull_count": 2409,
+  "hull_count": 2690,
   "hull_offset": 3971328,
-  "displacement_vertex_offset": 4212312,
+  "displacement_vertex_offset": 4240412,
   "displacement_vertex_count": 0,
-  "displacement_index_offset": 4212312,
+  "displacement_index_offset": 4240412,
   "displacement_index_count": 0,
   "playerclip_hulls": 12,
-  "prop_hulls": 0,
+  "prop_hulls": 281,
   "hull_kinds": {
    "glass": [
     3,
@@ -1075,7 +1075,8 @@
     947,
     948
    ]
-  }
+  },
+  "stock_prop_hulls": 281
  },
  "skybox": null,
  "static_props": {
@@ -146088,5 +146089,35 @@
   "ffa",
   "tdm",
   "gungame"
+ ],
+ "phys_props": [
+  {
+   "model": "models/props_junk/watermelon01.mdl",
+   "at": [
+    245.7831,
+    -197.4811,
+    -214.5792
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.308,
+   "stretch": 1.35,
+   "stand_in": "lib/dm_watermelon",
+   "phys": {
+    "explode": {
+     "damage": 200.0,
+     "force": 16.0,
+     "radius": 8.0
+    },
+    "health": 5.0,
+    "kind": "debris",
+    "mass": 16.0,
+    "material": "other"
+   },
+   "drop": [
+    2416
+   ],
+   "prop": 10
+  }
  ]
 }

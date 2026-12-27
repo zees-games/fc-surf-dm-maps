@@ -971,14 +971,14 @@
   }
  ],
  "collision": {
-  "hull_count": 1684,
+  "hull_count": 2163,
   "hull_offset": 3134840,
-  "displacement_vertex_offset": 3359172,
+  "displacement_vertex_offset": 3407072,
   "displacement_vertex_count": 0,
-  "displacement_index_offset": 3359172,
+  "displacement_index_offset": 3407072,
   "displacement_index_count": 0,
   "playerclip_hulls": 71,
-  "prop_hulls": 0,
+  "prop_hulls": 479,
   "hull_kinds": {
    "glass": [
     0,
@@ -1375,7 +1375,8 @@
     1674,
     1675
    ]
-  }
+  },
+  "stock_prop_hulls": 479
  },
  "skybox": null,
  "static_props": {
@@ -6923,6 +6924,139 @@
     -431.9
    ],
    "yaw": 135.0
+  }
+ ],
+ "phys_props": [
+  {
+   "model": "models/props_junk/garbage_glassbottle003a.mdl",
+   "at": [
+    -21.4313,
+    9.8799,
+    -26.0465
+   ],
+   "yaw": 75.0,
+   "angles": [
+    -90.0,
+    75.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "size": 0.2659,
+   "stand_in": "lib/ph_bleach_bottle",
+   "phys": {
+    "health": 1.0,
+    "kind": "debris",
+    "mass": 1.0,
+    "material": "glass"
+   },
+   "drop": [],
+   "prop": 0
+  },
+  {
+   "model": "models/props_junk/garbage_glassbottle003a.mdl",
+   "at": [
+    -20.4997,
+    10.3062,
+    -27.7507
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.2659,
+   "stand_in": "lib/ph_bleach_bottle",
+   "phys": {
+    "health": 1.0,
+    "kind": "debris",
+    "mass": 1.0,
+    "material": "glass"
+   },
+   "drop": [],
+   "prop": 1
+  },
+  {
+   "model": "models/props_junk/garbage_glassbottle003a.mdl",
+   "at": [
+    -20.5256,
+    10.3062,
+    -28.3818
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.2659,
+   "stand_in": "lib/ph_bleach_bottle",
+   "phys": {
+    "health": 1.0,
+    "kind": "debris",
+    "mass": 1.0,
+    "material": "glass"
+   },
+   "drop": [],
+   "prop": 2
+  },
+  {
+   "model": "models/props_junk/garbage_glassbottle003a.mdl",
+   "at": [
+    -20.4887,
+    10.3062,
+    -29.1204
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.2659,
+   "stand_in": "lib/ph_bleach_bottle",
+   "phys": {
+    "health": 1.0,
+    "kind": "debris",
+    "mass": 1.0,
+    "material": "glass"
+   },
+   "drop": [],
+   "prop": 3
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    -20.9741,
+    9.4679,
+    -31.2662
+   ],
+   "yaw": 322.0,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "health": 120.0,
+    "kind": "furniture",
+    "mass": 55.0,
+    "material": "wood"
+   },
+   "drop": [
+    1754
+   ],
+   "prop": 20
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    -21.5456,
+    9.4679,
+    -25.5702
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "health": 120.0,
+    "kind": "furniture",
+    "mass": 55.0,
+    "material": "wood"
+   },
+   "drop": [
+    1772
+   ],
+   "prop": 38
   }
  ]
 }

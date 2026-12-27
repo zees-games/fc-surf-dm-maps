@@ -683,14 +683,14 @@
   }
  ],
  "collision": {
-  "hull_count": 851,
+  "hull_count": 878,
   "hull_offset": 1333296,
-  "displacement_vertex_offset": 1430384,
+  "displacement_vertex_offset": 1433084,
   "displacement_vertex_count": 0,
-  "displacement_index_offset": 1430384,
+  "displacement_index_offset": 1433084,
   "displacement_index_count": 0,
   "playerclip_hulls": 8,
-  "prop_hulls": 0,
+  "prop_hulls": 27,
   "hull_kinds": {
    "glass": [
     0,
@@ -817,7 +817,8 @@
     222,
     223
    ]
-  }
+  },
+  "stock_prop_hulls": 27
  },
  "skybox": null,
  "static_props": {
@@ -3216,6 +3217,451 @@
     -152.4
    ],
    "yaw": -90.0
+  }
+ ],
+ "phys_props": [
+  {
+   "model": "models/props_junk/watermelon01.mdl",
+   "at": [
+    97.7398,
+    -41.4457,
+    -1.4478
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.308,
+   "stretch": 1.35,
+   "stand_in": "lib/dm_watermelon",
+   "phys": {
+    "health": 5.0,
+    "kind": "debris",
+    "mass": 4.0,
+    "material": "other"
+   },
+   "drop": [
+    851
+   ],
+   "prop": 0
+  },
+  {
+   "model": "models/props_junk/watermelon01.mdl",
+   "at": [
+    97.7398,
+    -41.4457,
+    1.4478
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.308,
+   "stretch": 1.35,
+   "stand_in": "lib/dm_watermelon",
+   "phys": {
+    "health": 5.0,
+    "kind": "debris",
+    "mass": 4.0,
+    "material": "other"
+   },
+   "drop": [
+    852
+   ],
+   "prop": 1
+  },
+  {
+   "model": "models/props_c17/canister02a.mdl",
+   "at": [
+    -119.0435,
+    44.5474,
+    -55.3229
+   ],
+   "yaw": 45.0,
+   "scale": 1.0,
+   "size": 1.1536,
+   "stand_in": "lib/ph_propane_torch_02",
+   "phys": {
+    "explode": {
+     "damage": 120.0,
+     "force": 10.0,
+     "radius": 5.0
+    },
+    "health": 20.0,
+    "kind": "barrel",
+    "mass": 30.0,
+    "material": "metal"
+   },
+   "drop": [
+    853
+   ],
+   "prop": 2
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -118.6815,
+    44.4954,
+    -55.0736
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "explode": {
+     "damage": 150.0,
+     "force": 12.0,
+     "radius": 6.0
+    },
+    "health": 25.0,
+    "kind": "barrel",
+    "mass": 45.0,
+    "material": "metal"
+   },
+   "drop": [
+    854
+   ],
+   "prop": 3
+  },
+  {
+   "model": "models/props_c17/canister02a.mdl",
+   "at": [
+    -119.3292,
+    44.5474,
+    -55.1688
+   ],
+   "yaw": 45.0,
+   "scale": 1.0,
+   "size": 1.1536,
+   "stand_in": "lib/ph_propane_torch_02",
+   "phys": {
+    "explode": {
+     "damage": 120.0,
+     "force": 10.0,
+     "radius": 5.0
+    },
+    "health": 20.0,
+    "kind": "barrel",
+    "mass": 30.0,
+    "material": "metal"
+   },
+   "drop": [
+    855
+   ],
+   "prop": 4
+  },
+  {
+   "model": "models/props_c17/canister02a.mdl",
+   "at": [
+    -119.1006,
+    44.5474,
+    -54.9974
+   ],
+   "yaw": 45.0,
+   "scale": 1.0,
+   "size": 1.1536,
+   "stand_in": "lib/ph_propane_torch_02",
+   "phys": {
+    "explode": {
+     "damage": 120.0,
+     "force": 10.0,
+     "radius": 5.0
+    },
+    "health": 20.0,
+    "kind": "barrel",
+    "mass": 30.0,
+    "material": "metal"
+   },
+   "drop": [
+    856
+   ],
+   "prop": 5
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -119.6531,
+    44.4954,
+    -54.9212
+   ],
+   "yaw": 69.5,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "explode": {
+     "damage": 150.0,
+     "force": 12.0,
+     "radius": 6.0
+    },
+    "health": 25.0,
+    "kind": "barrel",
+    "mass": 45.0,
+    "material": "metal"
+   },
+   "drop": [
+    857
+   ],
+   "prop": 6
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -125.8127,
+    44.5007,
+    -54.0852
+   ],
+   "yaw": 69.5,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "explode": {
+     "damage": 150.0,
+     "force": 12.0,
+     "radius": 6.0
+    },
+    "health": 25.0,
+    "kind": "barrel",
+    "mass": 45.0,
+    "material": "metal"
+   },
+   "drop": [
+    858
+   ],
+   "prop": 7
+  },
+  {
+   "model": "models/props_c17/canister02a.mdl",
+   "at": [
+    -125.9567,
+    44.4962,
+    -54.5522
+   ],
+   "yaw": 45.0,
+   "scale": 1.0,
+   "size": 1.1536,
+   "stand_in": "lib/ph_propane_torch_02",
+   "phys": {
+    "explode": {
+     "damage": 120.0,
+     "force": 10.0,
+     "radius": 5.0
+    },
+    "health": 20.0,
+    "kind": "barrel",
+    "mass": 30.0,
+    "material": "metal"
+   },
+   "drop": [
+    859
+   ],
+   "prop": 8
+  },
+  {
+   "model": "models/props_c17/canister02a.mdl",
+   "at": [
+    -125.3311,
+    44.4962,
+    -54.0445
+   ],
+   "yaw": 45.0,
+   "scale": 1.0,
+   "size": 1.1536,
+   "stand_in": "lib/ph_propane_torch_02",
+   "phys": {
+    "explode": {
+     "damage": 120.0,
+     "force": 10.0,
+     "radius": 5.0
+    },
+    "health": 20.0,
+    "kind": "barrel",
+    "mass": 30.0,
+    "material": "metal"
+   },
+   "drop": [
+    860
+   ],
+   "prop": 9
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -125.2538,
+    44.5007,
+    -53.5686
+   ],
+   "yaw": 69.5,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "explode": {
+     "damage": 150.0,
+     "force": 12.0,
+     "radius": 6.0
+    },
+    "health": 25.0,
+    "kind": "barrel",
+    "mass": 45.0,
+    "material": "metal"
+   },
+   "drop": [
+    861
+   ],
+   "prop": 10
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -125.7923,
+    44.5007,
+    -54.9848
+   ],
+   "yaw": 69.5,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "explode": {
+     "damage": 150.0,
+     "force": 12.0,
+     "radius": 6.0
+    },
+    "health": 25.0,
+    "kind": "barrel",
+    "mass": 45.0,
+    "material": "metal"
+   },
+   "drop": [
+    862
+   ],
+   "prop": 11
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -119.1006,
+    44.5007,
+    -54.5592
+   ],
+   "yaw": 69.5,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "explode": {
+     "damage": 150.0,
+     "force": 12.0,
+     "radius": 6.0
+    },
+    "health": 25.0,
+    "kind": "barrel",
+    "mass": 45.0,
+    "material": "metal"
+   },
+   "drop": [
+    863
+   ],
+   "prop": 12
+  },
+  {
+   "model": "models/props_junk/watermelon01.mdl",
+   "at": [
+    150.5902,
+    -8.0701,
+    0.5715
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.308,
+   "stretch": 1.35,
+   "stand_in": "lib/dm_watermelon",
+   "phys": {
+    "health": 5.0,
+    "kind": "debris",
+    "mass": 4.0,
+    "material": "other"
+   },
+   "drop": [
+    864
+   ],
+   "prop": 13
+  },
+  {
+   "model": "models/props_junk/watermelon01.mdl",
+   "at": [
+    150.6664,
+    -7.6859,
+    -0.0
+   ],
+   "yaw": 0.0,
+   "angles": [
+    0.0,
+    0.0,
+    80.5
+   ],
+   "scale": 1.0,
+   "size": 0.308,
+   "stand_in": "lib/dm_watermelon",
+   "phys": {
+    "health": 5.0,
+    "kind": "debris",
+    "mass": 4.0,
+    "material": "other"
+   },
+   "drop": [
+    865
+   ],
+   "prop": 14
+  },
+  {
+   "model": "models/props_junk/watermelon01.mdl",
+   "at": [
+    150.6026,
+    -8.0701,
+    -0.5911
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.308,
+   "stretch": 1.35,
+   "stand_in": "lib/dm_watermelon",
+   "phys": {
+    "health": 5.0,
+    "kind": "debris",
+    "mass": 4.0,
+    "material": "other"
+   },
+   "drop": [
+    866
+   ],
+   "prop": 15
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -124.9787,
+    44.5007,
+    -54.6423
+   ],
+   "yaw": 69.5,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "explode": {
+     "damage": 150.0,
+     "force": 12.0,
+     "radius": 6.0
+    },
+    "health": 25.0,
+    "kind": "barrel",
+    "mass": 45.0,
+    "material": "metal"
+   },
+   "drop": [
+    867
+   ],
+   "prop": 16
   }
  ]
 }

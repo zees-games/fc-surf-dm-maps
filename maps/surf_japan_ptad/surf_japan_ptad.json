@@ -1131,14 +1131,14 @@
   }
  ],
  "collision": {
-  "hull_count": 873,
+  "hull_count": 884,
   "hull_offset": 1218604,
-  "displacement_vertex_offset": 1309120,
+  "displacement_vertex_offset": 1310220,
   "displacement_vertex_count": 435,
-  "displacement_index_offset": 1314340,
+  "displacement_index_offset": 1315440,
   "displacement_index_count": 2496,
   "playerclip_hulls": 17,
-  "prop_hulls": 0,
+  "prop_hulls": 11,
   "hull_kinds": {
    "clip": [
     100,
@@ -1194,7 +1194,8 @@
     782,
     871
    ]
-  }
+  },
+  "stock_prop_hulls": 11
  },
  "skybox": null,
  "static_props": {
@@ -5688,6 +5689,31 @@
     -324.9
    ],
    "yaw": 112.5
+  }
+ ],
+ "phys_props": [
+  {
+   "model": "models/props_junk/watermelon01.mdl",
+   "at": [
+    45.4152,
+    5.3443,
+    -8.8392
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.308,
+   "stretch": 1.35,
+   "stand_in": "lib/dm_watermelon",
+   "phys": {
+    "health": 5.0,
+    "kind": "debris",
+    "mass": 4.0,
+    "material": "other"
+   },
+   "drop": [
+    883
+   ],
+   "prop": 10
   }
  ]
 }

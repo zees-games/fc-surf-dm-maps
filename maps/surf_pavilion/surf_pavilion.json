@@ -2562,14 +2562,14 @@
   }
  ],
  "collision": {
-  "hull_count": 3105,
+  "hull_count": 3144,
   "hull_offset": 3956588,
-  "displacement_vertex_offset": 4288448,
+  "displacement_vertex_offset": 4292348,
   "displacement_vertex_count": 0,
-  "displacement_index_offset": 4288448,
+  "displacement_index_offset": 4292348,
   "displacement_index_count": 0,
   "playerclip_hulls": 19,
-  "prop_hulls": 19,
+  "prop_hulls": 58,
   "hull_kinds": {
    "glass": [
     2,
@@ -3023,7 +3023,8 @@
     2511,
     2512
    ]
-  }
+  },
+  "stock_prop_hulls": 58
  },
  "skybox": null,
  "static_props": {
@@ -26227,6 +26228,418 @@
     2065.8
    ],
    "yaw": 135.0
+  }
+ ],
+ "phys_props": [
+  {
+   "model": "models/props_c17/chair_stool01a.mdl",
+   "at": [
+    -171.2214,
+    258.5888,
+    50.2158
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.6292,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_bar_chair_round_01",
+   "phys": {
+    "health": 30.0,
+    "kind": "furniture",
+    "mass": 7.0,
+    "material": "wood"
+   },
+   "drop": [
+    3086
+   ],
+   "prop": 0
+  },
+  {
+   "model": "models/props_c17/chair_stool01a.mdl",
+   "at": [
+    -171.6595,
+    258.5888,
+    46.9773
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.6292,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_bar_chair_round_01",
+   "phys": {
+    "health": 30.0,
+    "kind": "furniture",
+    "mass": 7.0,
+    "material": "wood"
+   },
+   "drop": [
+    3087
+   ],
+   "prop": 1
+  },
+  {
+   "model": "models/props_c17/chair_stool01a.mdl",
+   "at": [
+    -171.0881,
+    258.5888,
+    43.5674
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.6292,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_bar_chair_round_01",
+   "phys": {
+    "health": 30.0,
+    "kind": "furniture",
+    "mass": 7.0,
+    "material": "wood"
+   },
+   "drop": [
+    3088
+   ],
+   "prop": 2
+  },
+  {
+   "model": "models/props_c17/chair_stool01a.mdl",
+   "at": [
+    -171.4881,
+    258.5888,
+    40.2908
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.6292,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_bar_chair_round_01",
+   "phys": {
+    "health": 30.0,
+    "kind": "furniture",
+    "mass": 7.0,
+    "material": "wood"
+   },
+   "drop": [
+    3089
+   ],
+   "prop": 3
+  },
+  {
+   "model": "models/props_c17/chair_stool01a.mdl",
+   "at": [
+    -171.1833,
+    258.5888,
+    36.8999
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.6292,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_bar_chair_round_01",
+   "phys": {
+    "health": 30.0,
+    "kind": "furniture",
+    "mass": 7.0,
+    "material": "wood"
+   },
+   "drop": [
+    3090
+   ],
+   "prop": 4
+  },
+  {
+   "model": "models/props_c17/chair_stool01a.mdl",
+   "at": [
+    -171.4309,
+    258.5888,
+    33.4518
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.6292,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_bar_chair_round_01",
+   "phys": {
+    "health": 30.0,
+    "kind": "furniture",
+    "mass": 7.0,
+    "material": "wood"
+   },
+   "drop": [
+    3091
+   ],
+   "prop": 5
+  },
+  {
+   "model": "models/props_c17/chair_stool01a.mdl",
+   "at": [
+    -169.6783,
+    258.5888,
+    53.3972
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.6292,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_bar_chair_round_01",
+   "phys": {
+    "health": 30.0,
+    "kind": "furniture",
+    "mass": 7.0,
+    "material": "wood"
+   },
+   "drop": [
+    3092
+   ],
+   "prop": 6
+  },
+  {
+   "model": "models/props_c17/chair_stool01a.mdl",
+   "at": [
+    -167.3924,
+    258.5888,
+    53.5305
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.6292,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_bar_chair_round_01",
+   "phys": {
+    "health": 30.0,
+    "kind": "furniture",
+    "mass": 7.0,
+    "material": "wood"
+   },
+   "drop": [
+    3093
+   ],
+   "prop": 7
+  },
+  {
+   "model": "models/props_c17/chair_stool01a.mdl",
+   "at": [
+    -165.8493,
+    258.5888,
+    53.5305
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.6292,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_bar_chair_round_01",
+   "phys": {
+    "health": 30.0,
+    "kind": "furniture",
+    "mass": 7.0,
+    "material": "wood"
+   },
+   "drop": [
+    3094
+   ],
+   "prop": 8
+  },
+  {
+   "model": "models/props_c17/chair_stool01a.mdl",
+   "at": [
+    -164.8397,
+    258.5888,
+    55.5117
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.6292,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_bar_chair_round_01",
+   "phys": {
+    "health": 30.0,
+    "kind": "furniture",
+    "mass": 7.0,
+    "material": "wood"
+   },
+   "drop": [
+    3095
+   ],
+   "prop": 9
+  },
+  {
+   "model": "models/props_c17/chair_stool01a.mdl",
+   "at": [
+    -167.3162,
+    258.5888,
+    55.8737
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.6292,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_bar_chair_round_01",
+   "phys": {
+    "health": 30.0,
+    "kind": "furniture",
+    "mass": 7.0,
+    "material": "wood"
+   },
+   "drop": [
+    3096
+   ],
+   "prop": 10
+  },
+  {
+   "model": "models/props/de_dust/du_crate_64x64.mdl",
+   "at": [
+    -183.3944,
+    260.9796,
+    55.0926
+   ],
+   "yaw": 337.0,
+   "scale": 1.0,
+   "size": 1.2545,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "health": 80.0,
+    "kind": "crate",
+    "mass": 60.0,
+    "material": "wood"
+   },
+   "drop": [
+    3121
+   ],
+   "prop": 41
+  },
+  {
+   "model": "models/props/de_dust/du_crate_64x64.mdl",
+   "at": [
+    -182.2704,
+    260.9796,
+    56.1023
+   ],
+   "yaw": 269.0,
+   "scale": 1.0,
+   "size": 1.2545,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "health": 80.0,
+    "kind": "crate",
+    "mass": 60.0,
+    "material": "wood"
+   },
+   "drop": [
+    3122
+   ],
+   "prop": 42
+  },
+  {
+   "model": "models/props/de_dust/du_crate_64x64.mdl",
+   "at": [
+    -182.7657,
+    262.1988,
+    55.988
+   ],
+   "yaw": 269.0,
+   "scale": 1.0,
+   "size": 1.2545,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "health": 80.0,
+    "kind": "crate",
+    "mass": 60.0,
+    "material": "wood"
+   },
+   "drop": [
+    3123
+   ],
+   "prop": 43
+  },
+  {
+   "model": "models/props/de_dust/du_crate_64x64.mdl",
+   "at": [
+    -180.8988,
+    260.9796,
+    55.7784
+   ],
+   "yaw": 288.0,
+   "scale": 1.0,
+   "size": 1.2545,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "health": 80.0,
+    "kind": "crate",
+    "mass": 60.0,
+    "material": "wood"
+   },
+   "drop": [
+    3125
+   ],
+   "prop": 45
+  },
+  {
+   "model": "models/props_wasteland/controlroom_monitor001a.mdl",
+   "at": [
+    -170.1737,
+    260.7454,
+    52.7718
+   ],
+   "yaw": 360.0,
+   "scale": 1.0,
+   "size": 0.8247,
+   "stretch": 1.35,
+   "stand_in": "lib/dm_controlmonitor",
+   "phys": {
+    "health": 15.0,
+    "kind": "debris",
+    "mass": 10.0,
+    "material": "glass"
+   },
+   "drop": [
+    3130
+   ],
+   "prop": 50
+  },
+  {
+   "model": "models/props_wasteland/controlroom_monitor001b.mdl",
+   "at": [
+    -168.3068,
+    260.7454,
+    52.7685
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.6994,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_television_02",
+   "phys": {
+    "health": 15.0,
+    "kind": "debris",
+    "mass": 10.0,
+    "material": "glass"
+   },
+   "drop": [
+    3131
+   ],
+   "prop": 51
+  },
+  {
+   "model": "models/props_wasteland/controlroom_monitor001b.mdl",
+   "at": [
+    -165.7984,
+    260.7454,
+    52.7687
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.6994,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_television_02",
+   "phys": {
+    "health": 15.0,
+    "kind": "debris",
+    "mass": 10.0,
+    "material": "glass"
+   },
+   "drop": [
+    3132
+   ],
+   "prop": 52
   }
  ]
 }

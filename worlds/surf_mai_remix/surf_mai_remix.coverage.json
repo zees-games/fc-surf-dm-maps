@@ -87,5 +87,9 @@
  "prop_fit": {
   "rescaled": 11,
   "fits": 17
+ },
+ "collision": {
+  "props_without_collision": 0,
+  "undrawn_collision": 0
  }
 }

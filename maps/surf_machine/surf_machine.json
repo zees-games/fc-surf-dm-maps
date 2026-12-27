@@ -1051,14 +1051,14 @@
   }
  ],
  "collision": {
-  "hull_count": 342,
+  "hull_count": 389,
   "hull_offset": 489748,
-  "displacement_vertex_offset": 524140,
+  "displacement_vertex_offset": 528840,
   "displacement_vertex_count": 0,
-  "displacement_index_offset": 524140,
+  "displacement_index_offset": 528840,
   "displacement_index_count": 0,
   "playerclip_hulls": 0,
-  "prop_hulls": 0,
+  "prop_hulls": 47,
   "hull_kinds": {
    "glass": [
     10,
@@ -1158,7 +1158,8 @@
     177,
     178
    ]
-  }
+  },
+  "stock_prop_hulls": 47
  },
  "skybox": null,
  "static_props": {
@@ -2697,6 +2698,292 @@
     147.6
    ],
    "yaw": -90.0
+  }
+ ],
+ "phys_props": [
+  {
+   "model": "models/props_junk/watermelon01.mdl",
+   "at": [
+    97.7646,
+    -41.3663,
+    -1.4478
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.308,
+   "stretch": 1.35,
+   "stand_in": "lib/dm_watermelon",
+   "phys": {
+    "health": 5.0,
+    "kind": "debris",
+    "mass": 4.0,
+    "material": "other"
+   },
+   "drop": [
+    342
+   ],
+   "prop": 0
+  },
+  {
+   "model": "models/props_junk/watermelon01.mdl",
+   "at": [
+    97.7646,
+    -41.3663,
+    1.4478
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.308,
+   "stretch": 1.35,
+   "stand_in": "lib/dm_watermelon",
+   "phys": {
+    "health": 5.0,
+    "kind": "debris",
+    "mass": 4.0,
+    "material": "other"
+   },
+   "drop": [
+    343
+   ],
+   "prop": 1
+  },
+  {
+   "model": "models/props_junk/garbage_metalcan002a.mdl",
+   "at": [
+    112.8667,
+    -52.2803,
+    -2.2715
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.1511,
+   "stand_in": "lib/ph_can_rusted",
+   "phys": {
+    "health": 0.0,
+    "kind": "debris",
+    "mass": 3.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 2
+  },
+  {
+   "model": "models/props_junk/garbage_glassbottle003a.mdl",
+   "at": [
+    112.6381,
+    -52.2494,
+    -2.2715
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.2659,
+   "stand_in": "lib/ph_bleach_bottle",
+   "phys": {
+    "health": 1.0,
+    "kind": "debris",
+    "mass": 1.0,
+    "material": "glass"
+   },
+   "drop": [],
+   "prop": 3
+  },
+  {
+   "model": "models/props_junk/garbage_glassbottle001a_chunk02.mdl",
+   "at": [
+    112.9358,
+    -52.2857,
+    -1.905
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.1929,
+   "stand_in": "lib/sf_a_cologne_bottle_1da1c2",
+   "phys": {
+    "health": 1.0,
+    "kind": "debris",
+    "mass": 1.0,
+    "material": "glass"
+   },
+   "drop": [],
+   "prop": 4
+  },
+  {
+   "model": "models/props_junk/garbage_metalcan002a.mdl",
+   "at": [
+    112.7905,
+    -52.2803,
+    -2.0429
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.1511,
+   "stand_in": "lib/ph_can_rusted",
+   "phys": {
+    "health": 0.0,
+    "kind": "debris",
+    "mass": 3.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 5
+  },
+  {
+   "model": "models/props_junk/cardboard_box001a.mdl",
+   "at": [
+    113.3094,
+    -52.3545,
+    -1.9812
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.7609,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_cardboard_box_01",
+   "phys": {
+    "health": 10.0,
+    "kind": "crate",
+    "mass": 4.0,
+    "material": "other"
+   },
+   "drop": [
+    344
+   ],
+   "prop": 6
+  },
+  {
+   "model": "models/props_c17/furniturecouch002a.mdl",
+   "at": [
+    -125.9015,
+    44.5055,
+    -43.8912
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.3133,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_Sofa_01",
+   "phys": {
+    "health": 120.0,
+    "kind": "furniture",
+    "mass": 55.0,
+    "material": "wood"
+   },
+   "drop": [
+    345,
+    346,
+    347,
+    348,
+    349,
+    350,
+    351,
+    352,
+    353,
+    354,
+    355,
+    356,
+    357,
+    358,
+    359,
+    360,
+    361,
+    362
+   ],
+   "prop": 7
+  },
+  {
+   "model": "models/props_c17/canister02a.mdl",
+   "at": [
+    -119.0435,
+    44.5474,
+    -55.3229
+   ],
+   "yaw": 45.0,
+   "scale": 1.0,
+   "size": 1.1536,
+   "stand_in": "lib/ph_propane_torch_02",
+   "phys": {
+    "explode": {
+     "damage": 120.0,
+     "force": 10.0,
+     "radius": 5.0
+    },
+    "health": 20.0,
+    "kind": "barrel",
+    "mass": 30.0,
+    "material": "metal"
+   },
+   "drop": [
+    363
+   ],
+   "prop": 8
+  },
+  {
+   "model": "models/props_c17/furniturecouch002a.mdl",
+   "at": [
+    -125.9015,
+    44.5055,
+    -42.672
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.3133,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_Sofa_01",
+   "phys": {
+    "health": 120.0,
+    "kind": "furniture",
+    "mass": 55.0,
+    "material": "wood"
+   },
+   "drop": [
+    364,
+    365,
+    366,
+    367,
+    368,
+    369,
+    370,
+    371,
+    372,
+    373,
+    374,
+    375,
+    376,
+    377,
+    378,
+    379,
+    380,
+    381
+   ],
+   "prop": 9
+  },
+  {
+   "model": "models/props_c17/canister01a.mdl",
+   "at": [
+    -118.607,
+    44.539,
+    -55.3229
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.1134,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_propane_torch_02",
+   "phys": {
+    "explode": {
+     "damage": 120.0,
+     "force": 10.0,
+     "radius": 5.0
+    },
+    "health": 20.0,
+    "kind": "barrel",
+    "mass": 30.0,
+    "material": "metal"
+   },
+   "drop": [
+    382
+   ],
+   "prop": 10
   }
  ]
 }

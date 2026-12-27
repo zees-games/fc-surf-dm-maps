@@ -137,5 +137,9 @@
   "rescaled": 6,
   "fitted_in": 6,
   "fits": 6
+ },
+ "collision": {
+  "props_without_collision": 0,
+  "undrawn_collision": 3
  }
 }
