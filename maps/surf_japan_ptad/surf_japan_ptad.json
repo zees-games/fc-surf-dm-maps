@@ -1131,14 +1131,14 @@
   }
  ],
  "collision": {
-  "hull_count": 873,
+  "hull_count": 884,
   "hull_offset": 1218604,
-  "displacement_vertex_offset": 1309120,
+  "displacement_vertex_offset": 1310220,
   "displacement_vertex_count": 435,
-  "displacement_index_offset": 1314340,
+  "displacement_index_offset": 1315440,
   "displacement_index_count": 2496,
   "playerclip_hulls": 17,
-  "prop_hulls": 0,
+  "prop_hulls": 11,
   "hull_kinds": {
    "clip": [
     100,
@@ -1194,7 +1194,8 @@
     782,
     871
    ]
-  }
+  },
+  "stock_prop_hulls": 11
  },
  "skybox": null,
  "static_props": {
