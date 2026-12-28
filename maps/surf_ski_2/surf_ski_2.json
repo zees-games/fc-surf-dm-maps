@@ -1088,14 +1088,14 @@
   }
  ],
  "collision": {
-  "hull_count": 1132,
+  "hull_count": 1128,
   "hull_offset": 1630544,
-  "displacement_vertex_offset": 1752396,
+  "displacement_vertex_offset": 1751996,
   "displacement_vertex_count": 0,
-  "displacement_index_offset": 1752396,
+  "displacement_index_offset": 1751996,
   "displacement_index_count": 0,
   "playerclip_hulls": 0,
-  "prop_hulls": 123,
+  "prop_hulls": 119,
   "hull_kinds": {
    "fence": [
     175,
@@ -1170,7 +1170,7 @@
     418
    ]
   },
-  "stock_prop_hulls": 123
+  "stock_prop_hulls": 119
  },
  "skybox": null,
  "static_props": {
@@ -4193,9 +4193,7 @@
     1103,
     1104,
     1105,
-    1106,
-    1107,
-    1108
+    1106
    ],
    "prop": 22
   },
@@ -4218,6 +4216,8 @@
     "material": "wood"
    },
    "drop": [
+    1107,
+    1108,
     1109,
     1110,
     1111,
@@ -4231,11 +4231,7 @@
     1119,
     1120,
     1121,
-    1122,
-    1123,
-    1124,
-    1125,
-    1126
+    1122
    ],
    "prop": 23
   },
@@ -4258,7 +4254,7 @@
     "material": "wood"
    },
    "drop": [
-    1127
+    1123
    ],
    "prop": 24
   },
@@ -4281,7 +4277,7 @@
     "material": "wood"
    },
    "drop": [
-    1128
+    1124
    ],
    "prop": 25
   },
@@ -4304,7 +4300,7 @@
     "material": "wood"
    },
    "drop": [
-    1129
+    1125
    ],
    "prop": 26
   },
@@ -4327,7 +4323,7 @@
     "material": "plastic"
    },
    "drop": [
-    1130
+    1126
    ],
    "prop": 27
   },
@@ -4370,7 +4366,7 @@
     "material": "other"
    },
    "drop": [
-    1131
+    1127
    ],
    "prop": 29
   }
