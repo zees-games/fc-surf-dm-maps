@@ -109,6 +109,7 @@ All maps are credited here and on screen. They are published under the credited-
 | `surf_akai_final` | akai | https://gamebanana.com/mods/121606 | None stated on the source page |
 | `surf_bathroom_final` | smooth | https://gamebanana.com/mods/121698 | None stated on the source page |
 | `surf_buck_wild` | buck nasty | https://gamebanana.com/mods/121787 | None stated on the source page |
+| `surf_construction` | Lightning. (GameBanana 121859) | https://gamebanana.com/mods/121859 | None stated on the source page |
 | `surf_dust2_2008_final` | Matrix Hetman, Karatekäfer | https://gamebanana.com/mods/121962 | None stated on the source page |
 | `surf_fastspiral_retro` | qdg, eintagsfliege (original) | https://gamebanana.com/mods/122039 | CC BY-NC-ND 4.0 |
 | `surf_forbidden_ways_2nd` | krusty | https://gamebanana.com/mods/122075 | None stated on the source page |
