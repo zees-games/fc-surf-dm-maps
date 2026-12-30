@@ -1,3 +1,5 @@
+<p align="right"><a href="../README.md">← Back to README</a></p>
+
 # Surf batch 2 (maps-surf-1)
 
 Community maps converted from the owner's Surf Combat list. Each is credited (author, GameBanana page, removal contact in `licence.json`), has modes ffa/tdm/gungame, free/own textures and models in the delivered pack, and an internal unedited `_orig` replica kept outside git.

@@ -86,6 +86,10 @@ None of these maps has default vehicle spawns: surf is about riding the ramps, n
 
 The models, textures, animations, sounds and maps in this pack are improved automatically and recursively by AI agents. [Nightly](https://github.com/gamemann/nightly) keeps a board of improvement items. Agents pick up an item, make the change, render fresh frames and check them with a visual judge. Judge findings become new items, and the loop repeats until the result is production quality. Improvements ship as new pack versions, and the screenshots in this README are re-shot each time. Some assets are still low quality today.
 
+## Documentation
+
+- [`docs/surf-batch-2.md`](docs/surf-batch-2.md): Community maps converted from the owner's Surf Combat list.
+
 ## Status
 
 - This pack is still a big work in progress and in development. A lot of it works, but it is not ready for general release or use yet.
